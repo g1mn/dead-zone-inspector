@@ -1,0 +1,85 @@
+
+ Build hybrid and on-device experiences with Firebase AI Logic  |  Firebase AI Logic
+ Skip to main content
+ /
+ English
+ Deutsch
+ Español – América Latina
+ Français
+ Indonesia
+ Italiano
+ Polski
+ Português – Brasil
+ Tiếng Việt
+ Türkçe
+ Русский
+ עברית
+ العربيّة
+ فارسی
+ हिंदी
+ বাংলা
+ ภาษาไทย
+ 中文 – 简体
+ 中文 – 繁體
+ 日本語
+ 한국어
+ Blog
+ Go to console
+ Sign in
+ Documentation
+ Firebase AI Logic
+ Starting November 2, 2026, Firebase App Check enforcement will be required to use Firebase AI Logic. Learn more. 
+ Model updates: 
+ Gemini 4 Argon is now available to use with
+ Firebase AI Logic!
+ Learn more.
+ Gemini 2.5 models are deprecated or shut down. For the
+ Agent Platform Gemini API, all general-use Gemini 2.5 models
+ have shut down. For the Gemini Developer API, starting
+ December 1, 2026, requests to the general-use
+ Gemini 2.5 Flash and Pro models will be automatically routed to newer
+ models (which may cause breaking changes;
+ learn more).
+ To avoid service disruptions, update to a newer model (like
+ gemini-4-argon,
+ gemini-3.8-flash,
+ gemini-3.5-flash-lite, or
+ gemini-nano-banana-2.1).
+ Learn more.
+ Firebase
+ Documentation
+ Firebase AI Logic
+ AI
+ Send feedback
+ Build hybrid and on-device experiences with Firebase AI Logic
+ Stay organized with collections
+ Save and categorize content based on your preferences.
+You can build AI-powered Apple, Android, and Web apps and features with hybrid
+inference using Firebase AI Logic. Hybrid inference enables running
+inference using on-device models when available and seamlessly falling back to
+cloud-hosted models otherwise (and vice versa).
+Using an on-device model for inference offers:
+Enhanced privacy
+Local context
+Inference at no-cost
+Offline functionality
+Using hybrid functionality offers:
+Reach more of your audience by accommodating on-device model availability
+and internet connectivity
+Follow our get started guides
+These guides provide step-by-step instructions to set up hybrid experiences
+in your apps.
+ plat_ios
+ iOS+
+Get Started guide
+ plat_android
+ Android
+Get Started guide
+ plat_web
+ Web
+Get Started guide
+ Send feedback
+ Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+ Last updated 2026-11-05 UTC.
+ Need to tell us more?
+ [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-11-05 UTC."],[],[]]
