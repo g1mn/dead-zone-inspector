@@ -24,6 +24,7 @@
 - Requirements(제출 요건) — 현재 칸 내용이 "This is a test."
 - **영상 길이·형식, 저장소 공개 의무, Firebase AI Logic 하이브리드 필수 여부(문서화된 의무), 배점, 부가 상(prizes), bonus challenges, 제외 국가 목록, 팀 인원 상한** — 전부 미공개.
 - Updates·Discussions — 비어 있음.
+- 11-10 02:07 KST 재확인(raw/recheck-1110-0207): /rules 는 여전히 "The Official Rules for the Hackathon are not yet available." 바뀐 것은 마감 표기("Deadline: Nov 30, 2026 @ 2:00pm PST", KST 12/1 07:00 그대로)와 참가자 976 → 1169뿐. 미공개 칸 그대로, G0 재채점 보류.
 - 추정(확정 아님): 심사 기준 ①이 "hybrid inference as part of the solution"을 묻는 만큼 하이브리드를 핵심 흐름에 쓰는 것이 사실상 필수.
 
 ## 기술 제약 (공식 문서 원문 — 아이디어 선택에 직접 영향)
