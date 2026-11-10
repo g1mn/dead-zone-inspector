@@ -1,3 +1,5 @@
+> ⛔ 11-10 14:07: 제출·규정 공개가 11/11(PT)로 밀렸다. 코드 작성·Firebase 프로젝트 생성은 KST 11/12 02:00 뒤에만(그전엔 조사·설계·대본).
+
 # BuildHybridAI 2026 — 규정·요건 원문 정리 (수집 2026-11-08 13:06 KST, curl)
 
 원문 저장: raw/page_*.html + raw/text_*.txt (Devpost https://firebasehybridaihackathon.devpost.com/ 의 개요·details/dates·rules·resources·updates·forum_topics). 공식 문서 raw/docs_hybrid*.html, raw/chrome_prompt_api.html, raw/luma.html.
@@ -24,6 +26,7 @@
 - Requirements(제출 요건) — 현재 칸 내용이 "This is a test."
 - **영상 길이·형식, 저장소 공개 의무, Firebase AI Logic 하이브리드 필수 여부(문서화된 의무), 배점, 부가 상(prizes), bonus challenges, 제외 국가 목록, 팀 인원 상한** — 전부 미공개.
 - Updates·Discussions — 비어 있음.
+- 11-10 14:07 KST 재확인(raw/recheck-1110-1407): ⛔ 일정이 이틀 밀렸다. 원문 "Submissions open Monday, November 11, 2026 and close Monday, November 30, 2026 at 2:00 PM PT", "Full rules, submission requirements, judging criteria, prizes and bonus challenges go live on November 11", 기간 표기 "Nov 11 – 30, 2026"(11/11은 수요일인데 원문은 Monday라 적음). 마감은 그대로(KST 12/1 07:00). /rules 는 아직 미공개, 참가자 1,169 → 1,261. 개발 시작 제한이 11/11로 따라 밀렸을 수 있으니, 코드 작성·Firebase 프로젝트 생성은 KST 11/12 02:00(11/11 09:00 PT) 뒤로 미룬다(그전엔 조사·설계·대본만). 다음 확인 11/12 08:07.
 - 11-10 02:07 KST 재확인(raw/recheck-1110-0207): /rules 는 여전히 "The Official Rules for the Hackathon are not yet available." 바뀐 것은 마감 표기("Deadline: Nov 30, 2026 @ 2:00pm PST", KST 12/1 07:00 그대로)와 참가자 976 → 1169뿐. 미공개 칸 그대로, G0 재채점 보류.
 - 추정(확정 아님): 심사 기준 ①이 "hybrid inference as part of the solution"을 묻는 만큼 하이브리드를 핵심 흐름에 쓰는 것이 사실상 필수.
 
