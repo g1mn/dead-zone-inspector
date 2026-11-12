@@ -1,0 +1,126 @@
+[
+ {
+  "name": "cast.start",
+  "ts": 1794443900.842
+ },
+ {
+  "name": "hook.add",
+  "ts": 1794443900.843,
+  "ids": [
+   "q-exit-6"
+  ]
+ },
+ {
+  "name": "hook.result",
+  "ts": 1794443912.867,
+  "wait_ms": 12012
+ },
+ {
+  "name": "hook.end",
+  "ts": 1794443922.275
+ },
+ {
+  "name": "device.add",
+  "ts": 1794443922.275,
+  "ids": [
+   "q2-crack-5"
+  ]
+ },
+ {
+  "name": "device.result",
+  "ts": 1794443948.348,
+  "wait_ms": 26064
+ },
+ {
+  "name": "device.steps",
+  "ts": 1794443951.921
+ },
+ {
+  "name": "device.end",
+  "ts": 1794443959.424
+ },
+ {
+  "name": "three.add",
+  "ts": 1794443959.427,
+  "ids": [
+   "q2-leak-2",
+   "drain-5",
+   "q-passage-1"
+  ]
+ },
+ {
+  "name": "three.result.1",
+  "ts": 1794443991.204,
+  "wait_ms": 31767
+ },
+ {
+  "name": "three.result.2",
+  "ts": 1794444005.056,
+  "wait_ms": 13852
+ },
+ {
+  "name": "three.result.3",
+  "ts": 1794444018.275,
+  "wait_ms": 13219
+ },
+ {
+  "name": "three.end",
+  "ts": 1794444023.58
+ },
+ {
+  "name": "log.start",
+  "ts": 1794444023.596
+ },
+ {
+  "name": "log.end",
+  "ts": 1794444037.242
+ },
+ {
+  "name": "report.start",
+  "ts": 1794444037.26
+ },
+ {
+  "name": "lang.ko",
+  "ts": 1794444041.04
+ },
+ {
+  "name": "lang.ja",
+  "ts": 1794444041.898
+ },
+ {
+  "name": "lang.zh-CN",
+  "ts": 1794444042.759
+ },
+ {
+  "name": "lang.zh-TW",
+  "ts": 1794444043.617
+ },
+ {
+  "name": "lang.es",
+  "ts": 1794444044.475
+ },
+ {
+  "name": "lang.fr",
+  "ts": 1794444045.331
+ },
+ {
+  "name": "lang.de",
+  "ts": 1794444046.189
+ },
+ {
+  "name": "lang.pt-BR",
+  "ts": 1794444047.047
+ },
+ {
+  "name": "lang.vi",
+  "ts": 1794444047.906
+ },
+ {
+  "name": "lang.en",
+  "ts": 1794444048.763
+ },
+ {
+  "name": "report.end",
+  "ts": 1794444050.765
+ }
+]

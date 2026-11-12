@@ -1,0 +1,165 @@
+{
+ "q-exit-6": {
+  "item": "Exit sign covered or damaged",
+  "status": "Problem",
+  "risk": "High",
+  "risk_key": "high",
+  "ran": "On device",
+  "pending": "needs_network",
+  "pending_text": "Awaiting check",
+  "reasons": [
+   "Device first",
+   "Offline, queued",
+   "High risk",
+   "Item not reliable on device"
+  ],
+  "steps": [
+   {
+    "target": "device",
+    "prompt": "a",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 11875,
+    "bytesOutImage": 0
+   },
+   {
+    "target": "cloud_light",
+    "prompt": "a",
+    "reason": "offline_queued",
+    "ranOn": "none",
+    "latencyMs": null,
+    "bytesOutImage": 0
+   }
+  ],
+  "note": "The exit sign is covered, potentially obstructing evacuation."
+ },
+ "q2-crack-5": {
+  "item": "Crack",
+  "status": "Problem",
+  "risk": "Medium",
+  "risk_key": "medium",
+  "ran": "On device",
+  "pending": "none",
+  "pending_text": "Done",
+  "reasons": [
+   "Device first"
+  ],
+  "steps": [
+   {
+    "target": "device",
+    "prompt": "a",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 13109,
+    "bytesOutImage": 0
+   },
+   {
+    "target": "device",
+    "prompt": "b",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 12856,
+    "bytesOutImage": 0
+   }
+  ],
+  "note": "A noticeable crack runs across the concrete surface with spalling areas near it."
+ },
+ "q2-leak-2": {
+  "item": "Water stain or leak",
+  "status": "Problem",
+  "risk": "Low",
+  "risk_key": "low",
+  "ran": "On device",
+  "pending": "none",
+  "pending_text": "Done",
+  "reasons": [
+   "Device first"
+  ],
+  "steps": [
+   {
+    "target": "device",
+    "prompt": "a",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 16077,
+    "bytesOutImage": 0
+   },
+   {
+    "target": "device",
+    "prompt": "b",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 15396,
+    "bytesOutImage": 0
+   }
+  ],
+  "note": "Large water stains are visible on the brick wall, indicating a significant leak."
+ },
+ "drain-5": {
+  "item": "Clogged drain",
+  "status": "Problem",
+  "risk": "Medium",
+  "risk_key": "medium",
+  "ran": "On device",
+  "pending": "needs_network",
+  "pending_text": "Awaiting check",
+  "reasons": [
+   "Device first",
+   "Offline, queued",
+   "Item not reliable on device"
+  ],
+  "steps": [
+   {
+    "target": "device",
+    "prompt": "a",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 13926,
+    "bytesOutImage": 0
+   },
+   {
+    "target": "cloud_light",
+    "prompt": "a",
+    "reason": "offline_queued",
+    "ranOn": "none",
+    "latencyMs": null,
+    "bytesOutImage": 0
+   }
+  ],
+  "note": "Trash and debris are blocking the drain cover, impeding drainage."
+ },
+ "q-passage-1": {
+  "item": "Blocked passage",
+  "status": "Problem",
+  "risk": "High",
+  "risk_key": "high",
+  "ran": "On device",
+  "pending": "needs_network",
+  "pending_text": "Awaiting check",
+  "reasons": [
+   "Device first",
+   "Offline, queued",
+   "High risk",
+   "Item not reliable on device"
+  ],
+  "steps": [
+   {
+    "target": "device",
+    "prompt": "a",
+    "reason": "device_first",
+    "ranOn": "device",
+    "latencyMs": 13167,
+    "bytesOutImage": 0
+   },
+   {
+    "target": "cloud_light",
+    "prompt": "a",
+    "reason": "offline_queued",
+    "ranOn": "none",
+    "latencyMs": null,
+    "bytesOutImage": 0
+   }
+  ],
+  "note": "Motorcycles are parked on the corridor, blocking the egress path. "
+ }
+}

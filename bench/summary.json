@@ -1,0 +1,397 @@
+{
+ "schema": "dzi-bench-summary/1",
+ "made": "2026-11-11T23:55:51Z",
+ "inputs": [
+  {
+   "path": "bench/results/fb11/device_only-test-r1-20261112-0806.json",
+   "sha256": "1a4a579bd875bfd36add5f4dcf4249798bc0740b42968b0135eec3a967c24dd5",
+   "run_id": "20261112-0806-test",
+   "started": "2026-11-11T23:07:56.548Z",
+   "condition": "device_only",
+   "dataset": "public-cc",
+   "rep": 1,
+   "rows": 36,
+   "machine": {
+    "cpu": "unknown x4",
+    "ram_gb": 25.8,
+    "os": "Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64",
+    "chrome": "Chrome/157.0.8103.50"
+   },
+   "models": {
+    "device": "gemini-nano (chrome)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "sample": false
+  },
+  {
+   "path": "bench/results/fb11/device_only-test-r2-20261112-0806.json",
+   "sha256": "0fe1355f7acb5d380059130af9b75c171d308827f1ff1eeba40311fe40bcef80",
+   "run_id": "20261112-0806-test",
+   "started": "2026-11-11T23:14:20.725Z",
+   "condition": "device_only",
+   "dataset": "public-cc",
+   "rep": 2,
+   "rows": 36,
+   "machine": {
+    "cpu": "unknown x4",
+    "ram_gb": 25.8,
+    "os": "Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64",
+    "chrome": "Chrome/157.0.8103.50"
+   },
+   "models": {
+    "device": "gemini-nano (chrome)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "sample": false
+  },
+  {
+   "path": "bench/results/fb11/device_only-test-r3-20261112-0806.json",
+   "sha256": "00df61266e333c85bfb17372837c5f005c738f7cf5b7aac941976acb65b827ef",
+   "run_id": "20261112-0806-test",
+   "started": "2026-11-11T23:21:14.715Z",
+   "condition": "device_only",
+   "dataset": "public-cc",
+   "rep": 3,
+   "rows": 36,
+   "machine": {
+    "cpu": "unknown x4",
+    "ram_gb": 25.8,
+    "os": "Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64",
+    "chrome": "Chrome/157.0.8103.50"
+   },
+   "models": {
+    "device": "gemini-nano (chrome)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "sample": false
+  }
+ ],
+ "split": {
+  "path": "field/public-cc/split.json",
+  "test_sha256": "74c67d2a974be3c872abff1e9ba1af83a9b6e9adbbc1300a01f3b3364f4e493b",
+  "test": 36,
+  "walk": 0
+ },
+ "conditions": {
+  "device_only": {
+   "reps": [
+    1,
+    2,
+    3
+   ],
+   "test": {
+    "n": 108,
+    "photos": 36,
+    "item_acc": {
+     "k": 83,
+     "n": 108,
+     "rate": 0.768519,
+     "ci95": [
+      0.6806,
+      0.838
+     ]
+    },
+    "status_acc": {
+     "k": 69,
+     "n": 108,
+     "rate": 0.638889,
+     "ci95": [
+      0.545,
+      0.7233
+     ]
+    },
+    "risk_acc": {
+     "k": 63,
+     "n": 108,
+     "rate": 0.583333,
+     "ci95": [
+      0.4891,
+      0.6719
+     ]
+    },
+    "full_match": {
+     "k": 54,
+     "n": 108,
+     "rate": 0.5,
+     "ci95": [
+      0.4073,
+      0.5927
+     ]
+    },
+    "high_risk_missed": {
+     "k": 1,
+     "n": 15,
+     "rate": 0.066667
+    },
+    "problem_as_ok": {
+     "k": 1,
+     "n": 45,
+     "rate": 0.022222
+    },
+    "false_alarm": {
+     "k": 38,
+     "n": 63,
+     "rate": 0.603175
+    },
+    "no_verdict": {
+     "k": 0,
+     "n": 108,
+     "rate": 0.0
+    },
+    "cloud_calls": {
+     "sum": 0,
+     "photos_with_call": 0
+    },
+    "image_bytes_out": {
+     "sum": 0,
+     "median_per_photo": 0.0
+    },
+    "text_bytes_out": {
+     "sum": 0
+    },
+    "latency_ms": {
+     "count": 108,
+     "median": 11245.5,
+     "p90": 12166,
+     "max": 13118
+    },
+    "offline_complete": {
+     "k": 108,
+     "n": 108,
+     "rate": 1.0
+    },
+    "ran_on": {
+     "device": 108
+    },
+    "per_item": {
+     "water_leak": {
+      "n": 15,
+      "item_k": 6,
+      "status_k": 14
+     },
+     "crack": {
+      "n": 12,
+      "item_k": 12,
+      "status_k": 12
+     },
+     "passage": {
+      "n": 21,
+      "item_k": 11,
+      "status_k": 10
+     },
+     "fire_door": {
+      "n": 9,
+      "item_k": 7,
+      "status_k": 4
+     },
+     "extinguisher_access": {
+      "n": 24,
+      "item_k": 20,
+      "status_k": 10
+     },
+     "exit_sign": {
+      "n": 15,
+      "item_k": 15,
+      "status_k": 11
+     },
+     "drain": {
+      "n": 9,
+      "item_k": 9,
+      "status_k": 8
+     },
+     "extinguisher_gauge": {
+      "n": 3,
+      "item_k": 3,
+      "status_k": 0
+     }
+    },
+    "by_rep": {
+     "1": {
+      "n": 36,
+      "item_acc": {
+       "k": 28,
+       "n": 36,
+       "rate": 0.777778
+      },
+      "status_acc": {
+       "k": 22,
+       "n": 36,
+       "rate": 0.611111
+      },
+      "high_risk_missed": {
+       "k": 1,
+       "n": 5,
+       "rate": 0.2
+      },
+      "problem_as_ok": {
+       "k": 1,
+       "n": 15,
+       "rate": 0.066667
+      },
+      "cloud_calls": {
+       "sum": 0,
+       "photos_with_call": 0
+      },
+      "image_bytes_out": {
+       "sum": 0,
+       "median_per_photo": 0.0
+      },
+      "latency_ms": {
+       "count": 36,
+       "median": 10671.0,
+       "p90": 11255,
+       "max": 12571
+      },
+      "offline_complete": {
+       "k": 36,
+       "n": 36,
+       "rate": 1.0
+      }
+     },
+     "2": {
+      "n": 36,
+      "item_acc": {
+       "k": 28,
+       "n": 36,
+       "rate": 0.777778
+      },
+      "status_acc": {
+       "k": 23,
+       "n": 36,
+       "rate": 0.638889
+      },
+      "high_risk_missed": {
+       "k": 0,
+       "n": 5,
+       "rate": 0.0
+      },
+      "problem_as_ok": {
+       "k": 0,
+       "n": 15,
+       "rate": 0.0
+      },
+      "cloud_calls": {
+       "sum": 0,
+       "photos_with_call": 0
+      },
+      "image_bytes_out": {
+       "sum": 0,
+       "median_per_photo": 0.0
+      },
+      "latency_ms": {
+       "count": 36,
+       "median": 11467.5,
+       "p90": 12194,
+       "max": 13118
+      },
+      "offline_complete": {
+       "k": 36,
+       "n": 36,
+       "rate": 1.0
+      }
+     },
+     "3": {
+      "n": 36,
+      "item_acc": {
+       "k": 27,
+       "n": 36,
+       "rate": 0.75
+      },
+      "status_acc": {
+       "k": 24,
+       "n": 36,
+       "rate": 0.666667
+      },
+      "high_risk_missed": {
+       "k": 0,
+       "n": 5,
+       "rate": 0.0
+      },
+      "problem_as_ok": {
+       "k": 0,
+       "n": 15,
+       "rate": 0.0
+      },
+      "cloud_calls": {
+       "sum": 0,
+       "photos_with_call": 0
+      },
+      "image_bytes_out": {
+       "sum": 0,
+       "median_per_photo": 0.0
+      },
+      "latency_ms": {
+       "count": 36,
+       "median": 11381.5,
+       "p90": 12382,
+       "max": 12747
+      },
+      "offline_complete": {
+       "k": 36,
+       "n": 36,
+       "rate": 1.0
+      }
+     }
+    }
+   },
+   "walk": null,
+   "missing_test_ids": {
+    "count": 0,
+    "by_rep": {}
+   }
+  }
+ },
+ "not_measured": [
+  "cloud_only",
+  "router"
+ ],
+ "previews": [
+  {
+   "path": "bench/results/fb11-preview/router-test-r1-20261112-0802.json",
+   "sha256": "7d2a12832850adb47f821a9db10a8919164dcfe9b5eb715ff43ac010ebc40b87",
+   "run_id": "20261112-0802-test",
+   "started": "2026-11-11T23:02:47.256Z",
+   "condition": "router",
+   "dataset": "public-cc",
+   "machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/157.0.8103.52"
+   },
+   "models": {
+    "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "note": "Routing preview, not a measurement: recorded on-device answers, cloud switched off. Shows where the router sends each photo; accuracy of cloud answers is not in it.",
+   "photos": 36,
+   "stay_on_device": {
+    "k": 5,
+    "n": 36,
+    "rate": 0.138889
+   },
+   "stay_on_device_item_right": {
+    "k": 5,
+    "n": 5,
+    "rate": 1.0
+   },
+   "stay_on_device_true_high_risk_problem": 0,
+   "escalate": {
+    "k": 31,
+    "n": 36,
+    "rate": 0.861111
+   },
+   "escalate_reasons": {
+    "high_risk": 20,
+    "low_item_accuracy": 29,
+    "mismatch": 2
+   }
+  }
+ ],
+ "warnings": [],
+ "ci_note": "Wilson 95% intervals treat every judgment as independent. Repeated runs reuse the same photos, so the real uncertainty is wider than the pooled interval."
+}

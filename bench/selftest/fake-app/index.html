@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>fake app (FB09 tool selftest)</title>
+<style>
+:root { --bg: #111; --fg: #eee; }
+body { background: var(--bg); color: var(--fg); font-family: system-ui, sans-serif; margin: 16px; }
+</style>
+</head>
+<body>
+<!-- FB09 측정 도구 자기 시험용 가짜 앱. 실제 앱이 아니다. window.__bench 계약, 언어 고르기, #/judge 기록 줄, 서비스 워커만 흉내 낸다 -->
+<header><select id="lang" aria-label="language"></select></header>
+<main id="main"></main>
+<script>
+const LOCALES = ['en', 'ko', 'ja', 'zh-CN', 'zh-TW', 'es', 'fr', 'de', 'pt-BR', 'vi'];
+const DICT = {
+  en: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'Judge mode replays a recorded run.' },
+  ko: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': '심사용 모드는 기록된 실행을 재생합니다.' },
+  ja: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': '審査モードは記録した実行を再生します。' },
+  'zh-CN': { 'app.name': 'Dead-Zone Inspector', 'judge.intro': '评审模式回放记录的运行。' },
+  'zh-TW': { 'app.name': 'Dead-Zone Inspector', 'judge.intro': '評審模式重播記錄的執行。' },
+  es: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'El modo jurado reproduce una ejecución grabada.' },
+  fr: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'Le mode jury rejoue une exécution enregistrée.' },
+  de: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'Der Jurymodus spielt einen aufgezeichneten Lauf ab.' },
+  'pt-BR': { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'O modo jurado reproduz uma execução gravada.' },
+  vi: { 'app.name': 'Dead-Zone Inspector', 'judge.intro': 'Chế độ giám khảo phát lại một lần chạy đã ghi.' },
+};
+const BUG = new URLSearchParams(location.search).has('bug');
+let lang = 'en';
+const t = (k) => (BUG && lang === 'vi' && k === 'judge.intro' ? k : (DICT[lang] || DICT.en)[k]);
+const sel = document.getElementById('lang');
+for (const l of LOCALES) { const o = document.createElement('option'); o.value = l; o.textContent = l; sel.append(o); }
+sel.addEventListener('change', () => { lang = sel.value; document.documentElement.lang = lang; render(); });
+async function render() {
+  const main = document.getElementById('main');
+  const route = location.hash || '#/';
+  main.replaceChildren();
+  const h = document.createElement('h1'); h.textContent = t('app.name'); main.append(h);
+  if (route.startsWith('#/judge')) {
+    const p = document.createElement('p'); p.textContent = t('judge.intro'); main.append(p);
+    const r = await fetch('/replay/sample.json');
+    const j = await r.json();
+    for (const x of j.results) { const d = document.createElement('div'); d.dataset.testid = 'result-row'; d.textContent = x.photoId; main.append(d); }
+  } else if (route.startsWith('#/bench')) {
+    const b = document.createElement('button'); b.id = 'bench-init'; b.textContent = 'init'; main.append(b);
+  }
+}
+window.addEventListener('hashchange', render);
+render();
+if ('serviceWorker' in navigator && !new URLSearchParams(location.search).has('nosw')) navigator.serviceWorker.register('/sw.js');
+
+// window.__bench 가짜(정해 둔 표로 답한다)
+const TABLE = {
+  's-crack': { item: 'crack', status: 'problem', risk: 'medium', keep: true },
+  's-door': { item: 'fire_door', status: 'ok', risk: 'none', keep: true },
+  's-garage': { item: 'passage', status: 'problem', risk: 'high', keep: false },
+  's-test-x': { item: 'drain', status: 'ok', risk: 'none', keep: true },
+};
+const size = {};
+const step = (id, target, prompt, reason, ranOn, bytes, v, reasons) => ({ ts: new Date().toISOString(), photoId: id, target, prompt, reason, ranOn, model: ranOn === 'cloud' ? 'fake-light' : 'fake-nano', latencyMs: ranOn === 'none' ? null : 5, bytesOutImage: bytes, bytesOutText: 0, verdict: v, error: null, ...(reasons ? { reasons } : {}) });
+const res = (id, final, finalFrom, pending, steps, offlineComplete) => ({ photoId: id, final, finalFrom, pending, steps, cloudCalls: steps.filter((s) => s.ranOn === 'cloud').length, bytesOutImage: steps.reduce((a, s) => a + s.bytesOutImage, 0), bytesOutText: 0, offlineComplete });
+window.__bench = {
+  ready: true, version: 'fake',
+  async configure() { return { deviceRecord: null }; },
+  async status() { return { device: 'available', cloudEnabled: true, online: navigator.onLine, models: { device: 'fake-nano', cloudLight: 'fake-light', cloudStrong: 'fake-strong' }, backend: 'fake', router: 'fake_self_check', deviceRecord: null }; },
+  async initDevice() { return { ok: true, ms: 0, error: null }; },
+  async load(id, url) { const r = await fetch(url); if (!r.ok) throw new Error('photo ' + r.status); size[id] = (await r.arrayBuffer()).byteLength; return { id, bytes: size[id] }; },
+  async judge(id, cfg) {
+    if (id === 's-hang') await new Promise(() => {}); // FB11 멈춤 시험: 답하지 않는다
+    const t0 = performance.now();
+    const x = TABLE[id];
+    const v = { item: x.item, status: x.status, risk: x.risk, note: 'fake' };
+    let out;
+    if (cfg.condition === 'device') out = res(id, v, 'device', 'none', [step(id, 'device', 'a', 'mode_device_only', 'device', 0, v)], true);
+    else if (cfg.condition === 'cloud') {
+      out = cfg.online ? res(id, v, 'cloud', 'none', [step(id, 'cloud_light', 'a', 'mode_cloud_only', 'cloud', size[id], v)], false)
+        : res(id, null, 'none', 'needs_network', [step(id, 'cloud_light', 'a', 'offline_queued', 'none', 0, null, ['mode_cloud_only'])], false);
+    } else if (x.keep) out = res(id, v, 'device', 'none', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'device', 'b', 'device_first', 'device', 0, v)], true);
+    else if (!cfg.online) out = res(id, v, 'device', 'needs_network', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'cloud_light', 'a', 'offline_queued', 'none', 0, null, ['high_risk'])], false);
+    else out = res(id, v, 'cloud', 'none', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'device', 'privacy', 'high_risk', 'device', 0, null, ['high_risk']), step(id, 'cloud_light', 'a', 'high_risk', 'cloud', size[id], v, ['high_risk'])], false);
+    document.getElementById('main').textContent = cfg.condition + ' ' + id + ' ' + (out.final ? out.final.item : out.pending);
+    await new Promise((r) => setTimeout(r, 30));
+    return { result: out, wallMs: Math.round(performance.now() - t0), opts: { mode: cfg.condition, online: cfg.online, cloudEnabled: true }, backend: 'fake', router: 'fake_self_check' };
+  },
+  forget() {},
+};
+</script>
+</body>
+</html>

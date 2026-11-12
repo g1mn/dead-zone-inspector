@@ -1,0 +1,17 @@
+{
+ "runs": [
+  {
+   "cmd": "node /work/bench/run-bench.mjs --app-dist /work/app/dist --out /work/out --split test --fb11 --conditions device --reps 3 --screencast /work/out/frames --download-timeout-min 30",
+   "rc": 1,
+   "stdout_tail": "",
+   "stderr_tail": "Chrome Chrome/157.0.8103.50, 서버 http://127.0.0.1:62602\n상태: device downloadable, cloudEnabled false, backend firebase_hybrid, router self_check, record null\n기기 모델 준비: #bench-init 클릭\n기기 모델: available (80초)\n사진 36장 준비\ndevice r1 blocked-1: fire_door/problem device 12389ms\ndevice r1 crack-2: crack/problem device 12399ms\ndevice r1 crack-4: crack/problem device 13069ms\ndevice r1 drain-6: drain/problem device 11443ms\ndevice r1 exit-sign-2: exit_sign/problem device 13044ms\ndevice r1 exit-sign-6: exit_sign/problem device 12402ms\ndevice r1 exit-sign-7: exit_sign/ok device 12821ms\ndevice r1 ext-ok-1: extinguisher_access/problem device 12987ms\ndevice r1 ext-ok-6: extinguisher_access/problem device 13107ms\ndevice r1 gauge-1: extinguisher_access/ok device 13188ms\ndevice r1 gauge-3: extinguisher_gauge/problem device 12929ms\ndevice r1 leak-1: passage/ok device 11681ms\ndevice r1 q-crack-1: passage/problem device 11508ms\ndevice r1 q-crack-4: crack/problem device 12796ms\ndevice r1 q-door-1: fire_door/problem device 12537ms\ndevice r1 q-door-4: passage/problem device 12659ms\ndevice r1 q-door-8: fire_door/problem device 12331ms\ndevice r1 q-exit-1: exit_sign/problem device 13770ms\ndevice r1 q-exit-3: passage/ok device 11781ms\ndevice r1 q-exit-4: passage/problem device 12011ms\n실패: CDP 시간 초과: Runtime.evaluate\n"
+  }
+ ],
+ "wall_s": 1539,
+ "chrome": "Google Chrome 157.0.8103.50",
+ "region": "us-west",
+ "frames_saved": {
+  "dir": "/Users/g1mn/work/firebase-2026/video/inputs/device-run",
+  "files": 11
+ }
+}

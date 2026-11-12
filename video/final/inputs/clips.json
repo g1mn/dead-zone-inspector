@@ -1,0 +1,101 @@
+{
+ "app-hook": {
+  "segments": [
+   {
+    "src_a": 11.875,
+    "src_b": 21.333,
+    "clip_at": 0.0
+   }
+  ],
+  "content_s": 9.46,
+  "padded_to": 14.5,
+  "waits_cut_s": 0.0
+ },
+ "device": {
+  "segments": [
+   {
+    "src_a": 21.133,
+    "src_b": 22.933,
+    "clip_at": 0.0
+   },
+   {
+    "src_a": 47.206,
+    "src_b": 58.582,
+    "clip_at": 1.8
+   }
+  ],
+  "content_s": 13.18,
+  "padded_to": 20.0,
+  "waits_cut_s": 24.3
+ },
+ "three": {
+  "segments": [
+   {
+    "src_a": 58.285,
+    "src_b": 59.785,
+    "clip_at": 0.0
+   },
+   {
+    "src_a": 90.062,
+    "src_b": 91.962,
+    "clip_at": 1.5
+   },
+   {
+    "src_a": 103.914,
+    "src_b": 105.814,
+    "clip_at": 3.4
+   },
+   {
+    "src_a": 117.133,
+    "src_b": 122.738,
+    "clip_at": 5.3
+   }
+  ],
+  "content_s": 10.9,
+  "padded_to": 16.0,
+  "waits_cut_s": 53.5
+ },
+ "log": {
+  "segments": [
+   {
+    "src_a": 122.754,
+    "src_b": 136.4,
+    "clip_at": 0.0
+   }
+  ],
+  "content_s": 13.65,
+  "padded_to": 26.0,
+  "waits_cut_s": 0.0
+ },
+ "report": {
+  "segments": [
+   {
+    "src_a": 136.418,
+    "src_b": 149.923,
+    "clip_at": 0.0
+   }
+  ],
+  "content_s": 13.51,
+  "padded_to": 16.0,
+  "waits_cut_s": 0.0
+ },
+ "hook": {
+  "background": "q-garage-4",
+  "app_rect_px": [
+   592,
+   190,
+   1280,
+   720
+  ],
+  "from": "app-hook.mp4"
+ },
+ "broll-01": {
+  "photos": [
+   "q-garage-5",
+   "q2-leak-5",
+   "q-door-4"
+  ],
+  "each_s": 4.5,
+  "xfade_s": 0.5
+ }
+}

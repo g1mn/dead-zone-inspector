@@ -1,0 +1,12 @@
+# FB14 최종 영상: 렌더 결과·중간물·음성·카드 그림은 추적하지 않는다(modal_video.py 로 다시 만든다).
+# 추적: 스크립트, scenes.json, tts/lines*.json·result.json, render.json·render-v0.json·job.log, inputs/*.json, review/out/*/metrics.json·transcript.json
+out/
+build/
+inputs/*.mp4
+inputs/*.png
+inputs/cards-html/
+tts/*.wav
+review/out/*/frames/
+review/out/*/judge/
+review/out/*/audio.wav
+__pycache__/

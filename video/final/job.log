@@ -1,0 +1,155 @@
+[render.sh] start 2026-11-12T01:05:02+00:00 host modal args: 
+ffmpeg version N-128790-g9bee1e603c-20261111 Copyright (c) 2000-2026 the FFmpeg developers
+Google Chrome 157.0.8103.50 
+[render.sh] == cards 2026-11-12T01:05:02+00:00
+[cards] bench-table.png
+[cards] why-hybrid.png
+[cards] code-hybrid.png
+[cards] code-privacy.png
+[cards] end.png
+[cards] preview.png
+[cards] done
+[render.sh] == clips 2026-11-12T01:05:09+00:00
+[clips] app-hook: 9.5s 내용, 대기 잘림 0.0s
+[clips] device: 13.2s 내용, 대기 잘림 24.3s
+[clips] three: 10.9s 내용, 대기 잘림 53.5s
+[clips] log: 13.6s 내용, 대기 잘림 0.0s
+[clips] report: 13.5s 내용, 대기 잘림 0.0s
+[clips] hook 합성
+[clips] broll-01
+[render.sh] == prep 2026-11-12T01:05:34+00:00
+[prep] 숫자 18개, 결과 줄 32개, 내레이션 11줄
+[prep] L1: Basement garages have no signal. With the network off, the model inside Chrome still flags this exit sign. It is high risk, so it also waits in a queue for a cloud check.
+[prep] L2: Facility teams walk garages and plant rooms on a schedule. Their AI tools stop at the stairs, so the photos come back to the office and the report gets written twice.
+[prep] L3: Each photo goes to Gemini Nano through Firebase AI Logic, on-device only. It returns a checklist item, OK or problem, and a short note. What a photo cannot prove, like how wide a crack is, goes to a person.
+[prep] L4: We tested the device alone on photos it had never seen, 3 runs each. It called a real problem OK in 1 of 45 cases. But it flagged 38 of 63 fine photos. On its own, it is too jumpy for a report.
+[prep] L5: So the router asks the device twice. It sends a photo up when the answers differ, the item is high risk, or the device was weak on that item in calibration. Replaying the held-out photos, 5 of 36 stayed on the device, and 5 of 5 were right. No real high-risk problem stayed without a cloud check.
+[prep] L6: Back in signal, only the queued photos go up. A light Gemini model in the cloud reviews them, and a stronger one decides when they disagree.
+[prep] L7: If a person or a number plate may be in the frame, the photo stays on the device and only its text description goes up. We have not measured how well it spots them.
+[prep] L8: On-device checks need no network. All 108 in the test finished without a single network call. Escalations wait in the queue until there is signal.
+[prep] L9: One printable report for the building manager, in any of 10 interface languages.
+[prep] L10: Why hybrid? The device answers where there is no signal and keeps the photos local. The cloud checks only the photos the device should not settle alone.
+[prep] L11: Dead-Zone Inspector. Built with Firebase AI Logic.
+[render.sh] == tts 2026-11-12T01:05:34+00:00
+[tts] L1.wav af_heart 11.733s audio, 2.72s synth
+[tts] L2.wav af_heart 10.923s audio, 2.48s synth
+[tts] L3.wav af_heart 16.171s audio, 3.51s synth
+[tts] L4.wav af_heart 16.171s audio, 3.46s synth
+[tts] L5.wav af_heart 20.715s audio, 4.48s synth
+[tts] L6.wav af_heart 9.28s audio, 2.18s synth
+[tts] L7.wav af_heart 10.261s audio, 2.47s synth
+[tts] L8.wav af_heart 10.688s audio, 2.51s synth
+[tts] L9.wav af_heart 5.333s audio, 1.34s synth
+[tts] L10.wav af_heart 10.069s audio, 2.38s synth
+[tts] L11.wav af_heart 3.84s audio, 1.07s synth
+[tts] L1.wav 11.733333s
+[tts] L10.wav 10.069333s
+[tts] L11.wav 3.840000s
+[tts] L2.wav 10.922667s
+[tts] L3.wav 16.170667s
+[tts] L4.wav 16.170667s
+[tts] L5.wav 20.714667s
+[tts] L6.wav 9.280000s
+[tts] L7.wav 10.261333s
+[tts] L8.wav 10.688000s
+[tts] L9.wav 5.333333s
+[render.sh] == final 2026-11-12T01:06:05+00:00
+[render] s01_hook: 내레이션 때문에 10.0s -> 12.83s
+[render] s02_problem: 내레이션 때문에 12.0s -> 12.02s
+[render] s03_device: 내레이션 때문에 16.0s -> 17.37s
+[render] s04_device_numbers: 내레이션 때문에 17.0s -> 17.27s
+[render] 모드 final, 장면 11개, 합계 154.69s
+[render] s01_hook 12.88s 렌더 5.1s
+[render] s02_problem 12.07s 렌더 6.8s
+[render] s03_device 17.42s 렌더 6.9s
+[render] s04_device_numbers 17.32s 렌더 3.8s
+[render] s05_router 22.0s 렌더 4.4s
+[render] s06_cloud 14.0s 렌더 4.5s
+[render] s07_text_only 12.0s 렌더 4.1s
+[render] s08_offline 12.0s 렌더 2.5s
+[render] s09_report 12.0s 렌더 2.9s
+[render] s10_why_hybrid 14.0s 렌더 5.2s
+[render] s11_end 9.0s 렌더 2.1s
+[render] 완료 final.mp4: 154.69s 1920x1080 30/1 29.72MB, 통합 음량 -16.0 LUFS, 걸린 시간 64.1s
+[render.sh] == v0 2026-11-12T01:07:10+00:00
+[render] s01_hook: 내레이션 때문에 10.0s -> 12.83s
+[render] s02_problem: 내레이션 때문에 12.0s -> 12.02s
+[render] s03_device: 내레이션 때문에 16.0s -> 17.37s
+[render] s04_device_numbers: 내레이션 때문에 17.0s -> 17.27s
+[render] 모드 bare, 장면 11개, 합계 154.69s
+[render] s01_hook 12.88s 렌더 3.1s
+[render] s02_problem 12.07s 렌더 3.8s
+[render] s03_device 17.42s 렌더 3.3s
+[render] s04_device_numbers 17.32s 렌더 3.8s
+[render] s05_router 22.0s 렌더 4.6s
+[render] s06_cloud 14.0s 렌더 3.3s
+[render] s07_text_only 12.0s 렌더 2.7s
+[render] s08_offline 12.0s 렌더 2.2s
+[render] s09_report 12.0s 렌더 2.3s
+[render] s10_why_hybrid 14.0s 렌더 2.9s
+[render] s11_end 9.0s 렌더 2.0s
+[render] 완료 v0.mp4: 154.69s 1920x1080 30/1 17.74MB, 통합 음량 -70.0 LUFS, 걸린 시간 40.9s
+[render.sh] == review 2026-11-12T01:07:50+00:00
+v0 154.69 open 20 body 72 sheets 8 cuts 2
+v1 154.69 open 20 body 72 sheets 8 cuts 2
+[render.sh] == pwa 2026-11-12T01:08:22+00:00
+[pwa] start 2026-11-12T01:08:22+00:00 node v24.15.0
+[fixture] /tmp/pwa/build/fixtures/good /tmp/pwa/build/fixtures/bad
+[pwa] fixture-good: browser /tmp/chrome-ns, http :31456, cdp :50715
+[pwa] fixture-good 브라우저 cgroup(작업 scope: 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR):
+[pwa]   same 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[cdp] fixture-good ok=true installabilityErrors=0 sw=true offline=true
+[pwa] fixture-bad: browser /tmp/chrome-ns, http :37304, cdp :38169
+[pwa] fixture-bad 브라우저 cgroup(작업 scope: 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR):
+[pwa]   same 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[cdp] fixture-bad ok=true installabilityErrors=1 sw=false offline=false
+[pwa] app: browser /tmp/chrome-ns, http :48144, cdp :47109
+[pwa] app 브라우저 cgroup(작업 scope: 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR):
+[pwa]   same 7:pids:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   6:memory:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   5:job:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   4:devices:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   3:cpuset:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   2:cpuacct:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[pwa]   1:cpu:/ta-01M76MJQ3PC8B45QQEPV7DSMJR
+[cdp] app ok=true installabilityErrors=0 sw=true offline=true
+[pwa] selftest pass=True {'good_ran': True, 'good_installable': True, 'good_sw_registered': True, 'good_offline_reload': True, 'bad_ran': True, 'bad_detected': True, 'pass': True}
+[pwa] app installabilityErrors=0 sw=True offline=True
+[pwa] end 2026-11-12T01:08:57+00:00 rc 0
+[render.sh] pwa rc 0
+[render.sh] == sha 2026-11-12T01:08:57+00:00
+53dc3c1edc937f1edcf5a74e7fbfacb443e7d134db7373d0150674e92fbaa3aa  /tmp/final/out/final.mp4
+3ea83fe516f22b28e3c81f77d8541bb4aae23b963006e73ce25b35e865743fd8  /tmp/final/out/preview.png
+c928158eafdc1a45dbbff2fccaf9848518d421b0c7bbe3b5d3a8419ef5aed6a0  /tmp/final/out/v0.mp4
+[render.sh] end 2026-11-12T01:08:57+00:00
+exit 0

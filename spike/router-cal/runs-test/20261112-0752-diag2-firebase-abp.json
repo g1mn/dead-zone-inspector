@@ -1,0 +1,2359 @@
+{
+ "chrome_log": {
+  "lines_kept": 83,
+  "head": [
+   "[43:43:1111/223623.245195:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.249856:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.250135:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:51:1111/223623.250669:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[44:44:1111/223623.254233:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.520344:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520477:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520553:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520600:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.521792:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:58:1111/223623.524649:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:58:1111/223623.524869:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:49:1111/223623.525661:ERROR:net/base/address_tracker_linux.cc:243] Could not bind NETLINK socket: Operation not supported (95)",
+   "[29:58:1111/223623.525705:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.531449:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.589391:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[67:94:1111/223623.616430:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.668850:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.668881:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.774039:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.774314:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.774751:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.776579:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.779796:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.779824:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.779838:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.834829:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.835140:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:29:1111/223623.843342:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.844125:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.844178:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.845815:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.874349:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: ",
+   "[29:29:1111/223623.891773:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.892120:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.927031:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.927325:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.972377:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.597352:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.597390:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.597435:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.597470:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.597551:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.597570:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.597608:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.597619:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.646573:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.646993:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647155:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647401:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647512:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647570:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647695:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647745:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.669505:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.671042:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.673513:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.674742:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.704974:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.705037:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.705335:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.705396:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.771428:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.772116:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.773081:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.773155:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.816187:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.816227:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.816271:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.816304:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.816386:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.816405:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.816438:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.816450:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.849860:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.850067:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.850407:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.850596:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223747.255786:ERROR:components/optimization_guide/core/model_execution/manifest_broker/manifest_solution_factory.cc:846] Model recipe nano_v3_cpu_model has 0 max_tokens, using fallback value 10240",
+   "INFO: [environment.cc:36] Creating LiteRT environment with options",
+   "INFO: [environment.cc:36] Creating LiteRT environment with options",
+   "[1111/225245.430778:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:182] incorrect payload size 0",
+   "[1111/225245.432097:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:182] incorrect payload size 0"
+  ],
+  "tail": [
+   "[43:43:1111/223623.245195:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.249856:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.250135:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:51:1111/223623.250669:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[44:44:1111/223623.254233:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.520344:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520477:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520553:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.520600:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.521792:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:58:1111/223623.524649:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:58:1111/223623.524869:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:49:1111/223623.525661:ERROR:net/base/address_tracker_linux.cc:243] Could not bind NETLINK socket: Operation not supported (95)",
+   "[29:58:1111/223623.525705:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.531449:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.589391:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[67:94:1111/223623.616430:ERROR:base/files/file_path_watcher_inotify.cc:925] Failed to read /proc/sys/fs/inotify/max_user_watches",
+   "[29:54:1111/223623.668850:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.668881:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.774039:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.774314:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.774751:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.776579:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.779796:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.779824:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.779838:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223623.834829:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:54:1111/223623.835140:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory",
+   "[29:29:1111/223623.843342:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.844125:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223623.844178:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.845815:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.874349:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: ",
+   "[29:29:1111/223623.891773:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.892120:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.927031:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223623.927325:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223623.972377:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.597352:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.597390:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.597435:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.597470:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.597551:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.597570:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.597608:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.597619:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.646573:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.646993:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647155:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647401:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647512:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647570:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.647695:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.647745:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.669505:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.671042:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.673513:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.674742:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.704974:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.705037:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.705335:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.705396:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.771428:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.772116:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.773081:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.773155:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.816187:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.816227:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.816271:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.816304:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.816386:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:54:1111/223635.816405:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.816438:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223635.816450:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.849860:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.850067:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:54:1111/223635.850407:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")",
+   "[29:29:1111/223635.850596:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: ",
+   "[29:29:1111/223747.255786:ERROR:components/optimization_guide/core/model_execution/manifest_broker/manifest_solution_factory.cc:846] Model recipe nano_v3_cpu_model has 0 max_tokens, using fallback value 10240",
+   "INFO: [environment.cc:36] Creating LiteRT environment with options",
+   "INFO: [environment.cc:36] Creating LiteRT environment with options",
+   "[1111/225245.430778:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:182] incorrect payload size 0",
+   "[1111/225245.432097:ERROR:third_party/crashpad/crashpad/util/linux/socket.cc:182] incorrect payload size 0"
+  ]
+ },
+ "mode": "diag2",
+ "rc": 0,
+ "stdout_tail": "{\"out\":\"/work/spike/l0/results/l0-modal-20261112-0736.json\",\"verdict\":\"pass\",\"reason\":\"availability downloadable -> available, 응답 36/36(첫 시도 36, 오류면 2번까지 다시)\",\"summary\":{\"images\":36,\"responded\":36,\"label_match\":{\"item\":27,\"status\":22,\"risk\":12,\"note\":\"우리 라벨과 맞은 수. 시범 참고용, 증거 아님\"},\"latency_ms\":{\"median\":9594,\"p90\":9969,\"max\":10222},\"agree_ab\":12,\"responded_b\":36,\"memory_free_pct_min\":91,\"responded_first_try\":36}}\n",
+ "wall_s": 985,
+ "env_before": {
+  "at_utc": "2026-11-11T22:36:20Z",
+  "os_cpu_count": 4,
+  "sched_affinity": 4,
+  "cpuinfo_processors": 4,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       25165824 kB",
+   "MemFree:        25110456 kB",
+   "MemAvailable:   25110456 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks    Used    Available Use% Mounted on\nnone           549755813888 5820416 549749993472   1% /\nnone           549755813888 5820416 549749993472   1% /\nnone           549755813888 5820416 549749993472   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.380183] Creating bureaucratic processes...\n[    0.520880] Generating random numbers by fair dice roll...\n[    0.996974] Consulting tar man page...\n[    1.467245] Moving files to filing cabinet...\n[    1.820086] Letting the watchdogs out...\n[    2.084835] Deleting VFS and rebuilding it from scratch...\n[    2.483409] Waiting for children...\n[    2.564321] DeFUSEing fork bombs...\n[    2.889761] Searching for socket adapter...\n[    3.239360] Reading process obituaries...\n[    3.570453] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "us-central",
+  "modal_cloud": "CLOUD_PROVIDER_GCP"
+ },
+ "env_after": {
+  "at_utc": "2026-11-11T22:52:45Z",
+  "os_cpu_count": 4,
+  "sched_affinity": 4,
+  "cpuinfo_processors": 4,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       25165824 kB",
+   "MemFree:        24949176 kB",
+   "MemAvailable:   24949176 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks       Used    Available Use% Mounted on\nnone           549755813888 4637818880 545117995008   1% /\nnone           549755813888 4637818880 545117995008   1% /\nnone           549755813888 4637818880 545117995008   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.380183] Creating bureaucratic processes...\n[    0.520880] Generating random numbers by fair dice roll...\n[    0.996974] Consulting tar man page...\n[    1.467245] Moving files to filing cabinet...\n[    1.820086] Letting the watchdogs out...\n[    2.084835] Deleting VFS and rebuilding it from scratch...\n[    2.483409] Waiting for children...\n[    2.564321] DeFUSEing fork bombs...\n[    2.889761] Searching for socket adapter...\n[    3.239360] Reading process obituaries...\n[    3.570453] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "us-central",
+  "modal_cloud": "CLOUD_PROVIDER_GCP"
+ },
+ "chrome_left_after_probe": "",
+ "chrome_rss": {
+  "max_mb": 10808,
+  "timeline": [
+   {
+    "t_s": 10,
+    "chrome_rss_mb": 5383
+   },
+   {
+    "t_s": 70,
+    "chrome_rss_mb": 4218
+   },
+   {
+    "t_s": 130,
+    "chrome_rss_mb": 9888
+   },
+   {
+    "t_s": 190,
+    "chrome_rss_mb": 9917
+   },
+   {
+    "t_s": 250,
+    "chrome_rss_mb": 9915
+   },
+   {
+    "t_s": 310,
+    "chrome_rss_mb": 9924
+   },
+   {
+    "t_s": 371,
+    "chrome_rss_mb": 10378
+   },
+   {
+    "t_s": 431,
+    "chrome_rss_mb": 9945
+   },
+   {
+    "t_s": 491,
+    "chrome_rss_mb": 9939
+   },
+   {
+    "t_s": 551,
+    "chrome_rss_mb": 10203
+   },
+   {
+    "t_s": 611,
+    "chrome_rss_mb": 9951
+   },
+   {
+    "t_s": 671,
+    "chrome_rss_mb": 9950
+   },
+   {
+    "t_s": 731,
+    "chrome_rss_mb": 9967
+   },
+   {
+    "t_s": 791,
+    "chrome_rss_mb": 9984
+   },
+   {
+    "t_s": 851,
+    "chrome_rss_mb": 9988
+   },
+   {
+    "t_s": 911,
+    "chrome_rss_mb": 9982
+   },
+   {
+    "t_s": 971,
+    "chrome_rss_mb": 10037
+   }
+  ],
+  "how": "ps rss 합, 10초 간격(표는 60초마다)"
+ },
+ "service_rss": {
+  "how": "ps rss, 2초 간격, args에 on_device_model이 든 chrome 프로세스",
+  "service_pids": [
+   {
+    "pid": 224,
+    "first_t_s": 4.0,
+    "last_t_s": 6.0,
+    "max_rss_mb": 356,
+    "samples": 2
+   },
+   {
+    "pid": 453,
+    "first_t_s": 86.6,
+    "last_t_s": 982.9,
+    "max_rss_mb": 6178,
+    "samples": 446
+   },
+   {
+    "pid": 1266,
+    "first_t_s": 982.9,
+    "last_t_s": 982.9,
+    "max_rss_mb": 356,
+    "samples": 1
+   }
+  ],
+  "distinct_pids": 3,
+  "note": "pid 줄은 표본 순서대로 묶은 것이라 두 프로세스가 같이 있으면 번갈아 나온다. 크래시 수는 crash_dumps.count로 본다",
+  "rows": [
+   {
+    "t_s": 181.2,
+    "pid": 453,
+    "rss_mb": 5619
+   },
+   {
+    "t_s": 183.3,
+    "pid": 453,
+    "rss_mb": 5619
+   },
+   {
+    "t_s": 185.3,
+    "pid": 453,
+    "rss_mb": 5609
+   },
+   {
+    "t_s": 187.3,
+    "pid": 453,
+    "rss_mb": 5652
+   },
+   {
+    "t_s": 189.3,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 191.3,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 193.3,
+    "pid": 453,
+    "rss_mb": 5645
+   },
+   {
+    "t_s": 195.3,
+    "pid": 453,
+    "rss_mb": 5871
+   },
+   {
+    "t_s": 197.3,
+    "pid": 453,
+    "rss_mb": 5659
+   },
+   {
+    "t_s": 199.4,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 201.4,
+    "pid": 453,
+    "rss_mb": 5654
+   },
+   {
+    "t_s": 203.4,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 205.4,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 207.4,
+    "pid": 453,
+    "rss_mb": 5760
+   },
+   {
+    "t_s": 209.4,
+    "pid": 453,
+    "rss_mb": 5647
+   },
+   {
+    "t_s": 211.4,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 213.5,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 215.5,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 217.5,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 219.5,
+    "pid": 453,
+    "rss_mb": 6079
+   },
+   {
+    "t_s": 221.5,
+    "pid": 453,
+    "rss_mb": 5661
+   },
+   {
+    "t_s": 223.5,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 225.6,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 227.6,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 229.6,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 231.6,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 233.6,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 235.6,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 237.6,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 239.7,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 241.7,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 243.7,
+    "pid": 453,
+    "rss_mb": 5942
+   },
+   {
+    "t_s": 245.7,
+    "pid": 453,
+    "rss_mb": 5661
+   },
+   {
+    "t_s": 247.7,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 249.7,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 251.7,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 253.8,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 255.8,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 257.8,
+    "pid": 453,
+    "rss_mb": 5649
+   },
+   {
+    "t_s": 259.8,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 261.8,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 263.8,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 265.8,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 267.9,
+    "pid": 453,
+    "rss_mb": 5659
+   },
+   {
+    "t_s": 269.9,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 271.9,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 273.9,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 275.9,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 277.9,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 279.9,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 282.0,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 284.0,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 286.0,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 288.0,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 290.0,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 292.0,
+    "pid": 453,
+    "rss_mb": 5659
+   },
+   {
+    "t_s": 294.0,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 296.1,
+    "pid": 453,
+    "rss_mb": 5654
+   },
+   {
+    "t_s": 298.1,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 300.1,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 302.1,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 304.1,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 306.1,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 308.1,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 310.2,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 312.2,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 314.2,
+    "pid": 453,
+    "rss_mb": 5652
+   },
+   {
+    "t_s": 316.2,
+    "pid": 453,
+    "rss_mb": 6112
+   },
+   {
+    "t_s": 318.2,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 320.2,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 322.2,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 324.2,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 326.3,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 328.3,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 330.3,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 332.3,
+    "pid": 453,
+    "rss_mb": 5658
+   },
+   {
+    "t_s": 334.3,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 336.3,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 338.4,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 340.4,
+    "pid": 453,
+    "rss_mb": 5923
+   },
+   {
+    "t_s": 342.4,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 344.4,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 346.4,
+    "pid": 453,
+    "rss_mb": 5748
+   },
+   {
+    "t_s": 348.4,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 350.5,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 352.5,
+    "pid": 453,
+    "rss_mb": 5688
+   },
+   {
+    "t_s": 354.5,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 356.5,
+    "pid": 453,
+    "rss_mb": 5850
+   },
+   {
+    "t_s": 358.5,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 360.5,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 362.5,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 364.6,
+    "pid": 453,
+    "rss_mb": 6103
+   },
+   {
+    "t_s": 366.6,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 368.6,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 370.6,
+    "pid": 453,
+    "rss_mb": 5706
+   },
+   {
+    "t_s": 372.6,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 374.6,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 376.6,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 378.6,
+    "pid": 453,
+    "rss_mb": 5651
+   },
+   {
+    "t_s": 380.7,
+    "pid": 453,
+    "rss_mb": 5660
+   },
+   {
+    "t_s": 382.7,
+    "pid": 453,
+    "rss_mb": 5664
+   },
+   {
+    "t_s": 384.7,
+    "pid": 453,
+    "rss_mb": 5664
+   },
+   {
+    "t_s": 386.7,
+    "pid": 453,
+    "rss_mb": 5653
+   },
+   {
+    "t_s": 388.7,
+    "pid": 453,
+    "rss_mb": 5987
+   },
+   {
+    "t_s": 390.7,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 392.7,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 394.8,
+    "pid": 453,
+    "rss_mb": 5661
+   },
+   {
+    "t_s": 396.8,
+    "pid": 453,
+    "rss_mb": 5665
+   },
+   {
+    "t_s": 398.8,
+    "pid": 453,
+    "rss_mb": 5665
+   },
+   {
+    "t_s": 400.8,
+    "pid": 453,
+    "rss_mb": 5656
+   },
+   {
+    "t_s": 402.8,
+    "pid": 453,
+    "rss_mb": 5655
+   },
+   {
+    "t_s": 404.8,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 406.8,
+    "pid": 453,
+    "rss_mb": 5665
+   },
+   {
+    "t_s": 408.9,
+    "pid": 453,
+    "rss_mb": 5665
+   },
+   {
+    "t_s": 410.9,
+    "pid": 453,
+    "rss_mb": 5657
+   },
+   {
+    "t_s": 412.9,
+    "pid": 453,
+    "rss_mb": 5947
+   },
+   {
+    "t_s": 414.9,
+    "pid": 453,
+    "rss_mb": 5668
+   },
+   {
+    "t_s": 416.9,
+    "pid": 453,
+    "rss_mb": 5706
+   },
+   {
+    "t_s": 418.9,
+    "pid": 453,
+    "rss_mb": 5664
+   },
+   {
+    "t_s": 420.9,
+    "pid": 453,
+    "rss_mb": 5668
+   },
+   {
+    "t_s": 422.9,
+    "pid": 453,
+    "rss_mb": 5668
+   },
+   {
+    "t_s": 425.0,
+    "pid": 453,
+    "rss_mb": 5657
+   },
+   {
+    "t_s": 427.0,
+    "pid": 453,
+    "rss_mb": 5659
+   },
+   {
+    "t_s": 429.0,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 431.0,
+    "pid": 453,
+    "rss_mb": 5669
+   },
+   {
+    "t_s": 433.0,
+    "pid": 453,
+    "rss_mb": 5669
+   },
+   {
+    "t_s": 435.0,
+    "pid": 453,
+    "rss_mb": 5662
+   },
+   {
+    "t_s": 437.0,
+    "pid": 453,
+    "rss_mb": 5661
+   },
+   {
+    "t_s": 439.1,
+    "pid": 453,
+    "rss_mb": 5672
+   },
+   {
+    "t_s": 441.1,
+    "pid": 453,
+    "rss_mb": 5672
+   },
+   {
+    "t_s": 443.1,
+    "pid": 453,
+    "rss_mb": 5904
+   },
+   {
+    "t_s": 445.1,
+    "pid": 453,
+    "rss_mb": 5672
+   },
+   {
+    "t_s": 447.1,
+    "pid": 453,
+    "rss_mb": 5672
+   },
+   {
+    "t_s": 449.1,
+    "pid": 453,
+    "rss_mb": 5671
+   },
+   {
+    "t_s": 451.1,
+    "pid": 453,
+    "rss_mb": 5661
+   },
+   {
+    "t_s": 453.2,
+    "pid": 453,
+    "rss_mb": 5670
+   },
+   {
+    "t_s": 455.2,
+    "pid": 453,
+    "rss_mb": 5673
+   },
+   {
+    "t_s": 457.2,
+    "pid": 453,
+    "rss_mb": 5673
+   },
+   {
+    "t_s": 459.2,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 461.2,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 463.2,
+    "pid": 453,
+    "rss_mb": 5671
+   },
+   {
+    "t_s": 465.2,
+    "pid": 453,
+    "rss_mb": 5675
+   },
+   {
+    "t_s": 467.3,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 469.3,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 471.3,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 473.3,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 475.3,
+    "pid": 453,
+    "rss_mb": 5663
+   },
+   {
+    "t_s": 477.3,
+    "pid": 453,
+    "rss_mb": 6128
+   },
+   {
+    "t_s": 479.3,
+    "pid": 453,
+    "rss_mb": 5675
+   },
+   {
+    "t_s": 481.4,
+    "pid": 453,
+    "rss_mb": 5675
+   },
+   {
+    "t_s": 483.4,
+    "pid": 453,
+    "rss_mb": 5665
+   },
+   {
+    "t_s": 485.4,
+    "pid": 453,
+    "rss_mb": 5667
+   },
+   {
+    "t_s": 487.4,
+    "pid": 453,
+    "rss_mb": 6039
+   },
+   {
+    "t_s": 489.4,
+    "pid": 453,
+    "rss_mb": 5678
+   },
+   {
+    "t_s": 491.4,
+    "pid": 453,
+    "rss_mb": 5810
+   },
+   {
+    "t_s": 493.4,
+    "pid": 453,
+    "rss_mb": 5673
+   },
+   {
+    "t_s": 495.5,
+    "pid": 453,
+    "rss_mb": 5676
+   },
+   {
+    "t_s": 497.5,
+    "pid": 453,
+    "rss_mb": 5676
+   },
+   {
+    "t_s": 499.5,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 501.5,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 503.5,
+    "pid": 453,
+    "rss_mb": 5673
+   },
+   {
+    "t_s": 505.5,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 507.5,
+    "pid": 453,
+    "rss_mb": 5676
+   },
+   {
+    "t_s": 509.6,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 511.6,
+    "pid": 453,
+    "rss_mb": 5667
+   },
+   {
+    "t_s": 513.6,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 515.6,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 517.6,
+    "pid": 453,
+    "rss_mb": 5866
+   },
+   {
+    "t_s": 519.6,
+    "pid": 453,
+    "rss_mb": 5676
+   },
+   {
+    "t_s": 521.6,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 523.6,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 525.7,
+    "pid": 453,
+    "rss_mb": 5666
+   },
+   {
+    "t_s": 527.7,
+    "pid": 453,
+    "rss_mb": 5984
+   },
+   {
+    "t_s": 529.7,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 531.7,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 533.7,
+    "pid": 453,
+    "rss_mb": 5790
+   },
+   {
+    "t_s": 535.7,
+    "pid": 453,
+    "rss_mb": 5670
+   },
+   {
+    "t_s": 537.7,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 539.8,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 541.8,
+    "pid": 453,
+    "rss_mb": 5989
+   },
+   {
+    "t_s": 543.8,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 545.8,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 547.8,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 549.8,
+    "pid": 453,
+    "rss_mb": 5670
+   },
+   {
+    "t_s": 551.8,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 553.8,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 555.9,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 557.9,
+    "pid": 453,
+    "rss_mb": 5670
+   },
+   {
+    "t_s": 559.9,
+    "pid": 453,
+    "rss_mb": 6001
+   },
+   {
+    "t_s": 561.9,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 563.9,
+    "pid": 453,
+    "rss_mb": 5886
+   },
+   {
+    "t_s": 565.9,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 567.9,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 570.0,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 572.0,
+    "pid": 453,
+    "rss_mb": 5862
+   },
+   {
+    "t_s": 574.0,
+    "pid": 453,
+    "rss_mb": 5671
+   },
+   {
+    "t_s": 576.0,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 578.0,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 580.0,
+    "pid": 453,
+    "rss_mb": 5684
+   },
+   {
+    "t_s": 582.0,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 584.1,
+    "pid": 453,
+    "rss_mb": 5675
+   },
+   {
+    "t_s": 586.1,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 588.1,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 590.1,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 592.1,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 594.1,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 596.2,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 598.2,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 600.2,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 602.2,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 604.2,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 606.2,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 608.2,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 610.3,
+    "pid": 453,
+    "rss_mb": 5808
+   },
+   {
+    "t_s": 612.3,
+    "pid": 453,
+    "rss_mb": 5686
+   },
+   {
+    "t_s": 614.3,
+    "pid": 453,
+    "rss_mb": 5686
+   },
+   {
+    "t_s": 616.3,
+    "pid": 453,
+    "rss_mb": 5837
+   },
+   {
+    "t_s": 618.3,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 620.3,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 622.3,
+    "pid": 453,
+    "rss_mb": 5817
+   },
+   {
+    "t_s": 624.4,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 626.4,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 628.4,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 630.4,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 632.4,
+    "pid": 453,
+    "rss_mb": 5675
+   },
+   {
+    "t_s": 634.4,
+    "pid": 453,
+    "rss_mb": 5682
+   },
+   {
+    "t_s": 636.4,
+    "pid": 453,
+    "rss_mb": 5686
+   },
+   {
+    "t_s": 638.5,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 640.5,
+    "pid": 453,
+    "rss_mb": 5681
+   },
+   {
+    "t_s": 642.5,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 644.5,
+    "pid": 453,
+    "rss_mb": 5685
+   },
+   {
+    "t_s": 646.5,
+    "pid": 453,
+    "rss_mb": 5674
+   },
+   {
+    "t_s": 648.5,
+    "pid": 453,
+    "rss_mb": 5677
+   },
+   {
+    "t_s": 650.5,
+    "pid": 453,
+    "rss_mb": 5686
+   },
+   {
+    "t_s": 652.5,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 654.6,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 656.6,
+    "pid": 453,
+    "rss_mb": 5679
+   },
+   {
+    "t_s": 658.6,
+    "pid": 453,
+    "rss_mb": 5679
+   },
+   {
+    "t_s": 660.6,
+    "pid": 453,
+    "rss_mb": 5690
+   },
+   {
+    "t_s": 662.6,
+    "pid": 453,
+    "rss_mb": 5690
+   },
+   {
+    "t_s": 664.6,
+    "pid": 453,
+    "rss_mb": 6097
+   },
+   {
+    "t_s": 666.6,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 668.7,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 670.7,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 672.7,
+    "pid": 453,
+    "rss_mb": 5678
+   },
+   {
+    "t_s": 674.7,
+    "pid": 453,
+    "rss_mb": 6092
+   },
+   {
+    "t_s": 676.7,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 678.7,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 680.7,
+    "pid": 453,
+    "rss_mb": 5678
+   },
+   {
+    "t_s": 682.8,
+    "pid": 453,
+    "rss_mb": 5678
+   },
+   {
+    "t_s": 684.8,
+    "pid": 453,
+    "rss_mb": 5690
+   },
+   {
+    "t_s": 686.8,
+    "pid": 453,
+    "rss_mb": 5690
+   },
+   {
+    "t_s": 688.8,
+    "pid": 453,
+    "rss_mb": 5947
+   },
+   {
+    "t_s": 690.8,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 692.8,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 694.8,
+    "pid": 453,
+    "rss_mb": 5689
+   },
+   {
+    "t_s": 696.9,
+    "pid": 453,
+    "rss_mb": 5678
+   },
+   {
+    "t_s": 698.9,
+    "pid": 453,
+    "rss_mb": 5687
+   },
+   {
+    "t_s": 700.9,
+    "pid": 453,
+    "rss_mb": 5691
+   },
+   {
+    "t_s": 702.9,
+    "pid": 453,
+    "rss_mb": 5691
+   },
+   {
+    "t_s": 704.9,
+    "pid": 453,
+    "rss_mb": 5680
+   },
+   {
+    "t_s": 706.9,
+    "pid": 453,
+    "rss_mb": 5697
+   },
+   {
+    "t_s": 708.9,
+    "pid": 453,
+    "rss_mb": 5709
+   },
+   {
+    "t_s": 711.0,
+    "pid": 453,
+    "rss_mb": 5708
+   },
+   {
+    "t_s": 713.0,
+    "pid": 453,
+    "rss_mb": 5943
+   },
+   {
+    "t_s": 715.0,
+    "pid": 453,
+    "rss_mb": 5707
+   },
+   {
+    "t_s": 717.0,
+    "pid": 453,
+    "rss_mb": 5707
+   },
+   {
+    "t_s": 719.0,
+    "pid": 453,
+    "rss_mb": 5707
+   },
+   {
+    "t_s": 721.0,
+    "pid": 453,
+    "rss_mb": 5697
+   },
+   {
+    "t_s": 723.0,
+    "pid": 453,
+    "rss_mb": 6149
+   },
+   {
+    "t_s": 725.1,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 727.1,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 729.1,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 731.1,
+    "pid": 453,
+    "rss_mb": 5701
+   },
+   {
+    "t_s": 733.1,
+    "pid": 453,
+    "rss_mb": 5713
+   },
+   {
+    "t_s": 735.1,
+    "pid": 453,
+    "rss_mb": 5713
+   },
+   {
+    "t_s": 737.1,
+    "pid": 453,
+    "rss_mb": 6054
+   },
+   {
+    "t_s": 739.2,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 741.2,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 743.2,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 745.2,
+    "pid": 453,
+    "rss_mb": 5701
+   },
+   {
+    "t_s": 747.2,
+    "pid": 453,
+    "rss_mb": 5996
+   },
+   {
+    "t_s": 749.2,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 751.2,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 753.3,
+    "pid": 453,
+    "rss_mb": 5810
+   },
+   {
+    "t_s": 755.3,
+    "pid": 453,
+    "rss_mb": 5702
+   },
+   {
+    "t_s": 757.3,
+    "pid": 453,
+    "rss_mb": 5704
+   },
+   {
+    "t_s": 759.3,
+    "pid": 453,
+    "rss_mb": 5967
+   },
+   {
+    "t_s": 761.3,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 763.3,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 765.3,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 767.4,
+    "pid": 453,
+    "rss_mb": 5713
+   },
+   {
+    "t_s": 769.4,
+    "pid": 453,
+    "rss_mb": 5713
+   },
+   {
+    "t_s": 771.4,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 773.4,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 775.4,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 777.4,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 779.4,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 781.5,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 783.5,
+    "pid": 453,
+    "rss_mb": 5951
+   },
+   {
+    "t_s": 785.5,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 787.5,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 789.5,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 791.5,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 793.5,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 795.6,
+    "pid": 453,
+    "rss_mb": 5776
+   },
+   {
+    "t_s": 797.6,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 799.6,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 801.6,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 803.6,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 805.6,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 807.6,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 809.7,
+    "pid": 453,
+    "rss_mb": 5711
+   },
+   {
+    "t_s": 811.7,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 813.7,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 815.7,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 817.7,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 819.7,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 821.7,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 823.8,
+    "pid": 453,
+    "rss_mb": 6083
+   },
+   {
+    "t_s": 825.8,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 827.8,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 829.8,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 831.8,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 833.8,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 835.8,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 837.8,
+    "pid": 453,
+    "rss_mb": 6021
+   },
+   {
+    "t_s": 839.9,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 841.9,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 843.9,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 845.9,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 847.9,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 849.9,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 851.9,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 854.0,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 856.0,
+    "pid": 453,
+    "rss_mb": 6178
+   },
+   {
+    "t_s": 858.0,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 860.0,
+    "pid": 453,
+    "rss_mb": 5730
+   },
+   {
+    "t_s": 862.0,
+    "pid": 453,
+    "rss_mb": 5710
+   },
+   {
+    "t_s": 864.0,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 866.0,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 868.1,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 870.1,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 872.1,
+    "pid": 453,
+    "rss_mb": 5711
+   },
+   {
+    "t_s": 874.1,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 876.1,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 878.1,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 880.1,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 882.2,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 884.2,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 886.2,
+    "pid": 453,
+    "rss_mb": 5964
+   },
+   {
+    "t_s": 888.2,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 890.2,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 892.2,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 894.2,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 896.3,
+    "pid": 453,
+    "rss_mb": 6073
+   },
+   {
+    "t_s": 898.3,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 900.3,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 902.3,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 904.3,
+    "pid": 453,
+    "rss_mb": 5703
+   },
+   {
+    "t_s": 906.3,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 908.3,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 910.4,
+    "pid": 453,
+    "rss_mb": 5949
+   },
+   {
+    "t_s": 912.4,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 914.4,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 916.4,
+    "pid": 453,
+    "rss_mb": 5714
+   },
+   {
+    "t_s": 918.4,
+    "pid": 453,
+    "rss_mb": 5705
+   },
+   {
+    "t_s": 920.4,
+    "pid": 453,
+    "rss_mb": 5712
+   },
+   {
+    "t_s": 922.4,
+    "pid": 453,
+    "rss_mb": 5716
+   },
+   {
+    "t_s": 924.5,
+    "pid": 453,
+    "rss_mb": 5716
+   },
+   {
+    "t_s": 926.5,
+    "pid": 453,
+    "rss_mb": 5709
+   },
+   {
+    "t_s": 928.5,
+    "pid": 453,
+    "rss_mb": 6160
+   },
+   {
+    "t_s": 930.5,
+    "pid": 453,
+    "rss_mb": 5720
+   },
+   {
+    "t_s": 932.5,
+    "pid": 453,
+    "rss_mb": 5720
+   },
+   {
+    "t_s": 934.5,
+    "pid": 453,
+    "rss_mb": 5715
+   },
+   {
+    "t_s": 936.5,
+    "pid": 453,
+    "rss_mb": 5719
+   },
+   {
+    "t_s": 938.6,
+    "pid": 453,
+    "rss_mb": 5719
+   },
+   {
+    "t_s": 940.6,
+    "pid": 453,
+    "rss_mb": 5708
+   },
+   {
+    "t_s": 942.6,
+    "pid": 453,
+    "rss_mb": 5760
+   },
+   {
+    "t_s": 944.6,
+    "pid": 453,
+    "rss_mb": 5768
+   },
+   {
+    "t_s": 946.6,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 948.6,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 950.6,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 952.7,
+    "pid": 453,
+    "rss_mb": 5769
+   },
+   {
+    "t_s": 954.7,
+    "pid": 453,
+    "rss_mb": 5773
+   },
+   {
+    "t_s": 956.7,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 958.7,
+    "pid": 453,
+    "rss_mb": 5768
+   },
+   {
+    "t_s": 960.7,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 962.7,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 964.7,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 966.7,
+    "pid": 453,
+    "rss_mb": 6008
+   },
+   {
+    "t_s": 968.8,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 970.8,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 972.8,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 974.8,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 976.8,
+    "pid": 453,
+    "rss_mb": 5769
+   },
+   {
+    "t_s": 978.8,
+    "pid": 453,
+    "rss_mb": 5772
+   },
+   {
+    "t_s": 980.8,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 982.9,
+    "pid": 453,
+    "rss_mb": 5761
+   },
+   {
+    "t_s": 982.9,
+    "pid": 1266,
+    "rss_mb": 356
+   }
+  ]
+ },
+ "crash_dumps": {
+  "count": 0,
+  "dumps": []
+ },
+ "spec": {
+  "cpu_request": [
+   4.0,
+   4.0
+  ],
+  "memory_mib": [
+   16384,
+   24576
+  ],
+  "timeout_s": 7200,
+  "chrome_args": [
+   "--no-sandbox",
+   "--disable-dev-shm-usage",
+   "--ozone-platform=x11"
+  ],
+  "chrome_deb": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
+  "node": "v24.15.0"
+ },
+ "saved": [
+  "/Users/g1mn/work/firebase-2026/spike/router-cal/runs-test/l0-modal-20261112-0736.json"
+ ]
+}

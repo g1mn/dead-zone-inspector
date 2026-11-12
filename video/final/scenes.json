@@ -1,0 +1,158 @@
+{
+  "schema": "dzi-video-scenes/1",
+  "title": "Dead-Zone Inspector demo (FB14 final)",
+  "note": "FB14 최종. 장면 순서·초·내레이션은 submission/script-en.md(FB12). 화면 녹화는 Modal 컨테이너 Chrome 157 에서 실제 앱(기기 전용 측정 빌드)을 Gemini Nano 로 돌린 것(네트워크는 CDP 로 끔). 숫자는 inputs/summary.json 키로만, 결과 줄은 inputs/results.json(녹화 session.json)으로만 채운다. s06·s07 은 클라우드 경로(A3) 전이라 대본의 대체안대로 실제 코드 카드를 쓴다. 상자 좌표는 화면 기준(확대 뒤), 계산 근거는 task-FB14.json coords",
+  "lang": "en",
+  "size": [1920, 1080],
+  "fps": 30,
+  "max_total_s": 170,
+  "zoom_supersample": 2,
+  "crf_placeholder": 28,
+  "crf_final": 18,
+  "font_bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+  "colors": {
+    "high": "0xFF4D4F",
+    "medium": "0xFA8C16",
+    "low": "0xFADB14",
+    "none": "0x8C8C8C",
+    "accent": "0x4DA3FF",
+    "bar": "0x0B0F14@0.72",
+    "numbar": "0x1F6FEB@0.92"
+  },
+  "numbers_from": "inputs/summary.json",
+  "numbers": {
+    "photos": "conditions.device_only.test.photos",
+    "reps": "len:conditions.device_only.reps",
+    "item_k": "conditions.device_only.test.item_acc.k",
+    "item_n": "conditions.device_only.test.item_acc.n",
+    "pok_k": "conditions.device_only.test.problem_as_ok.k",
+    "pok_n": "conditions.device_only.test.problem_as_ok.n",
+    "fa_k": "conditions.device_only.test.false_alarm.k",
+    "fa_n": "conditions.device_only.test.false_alarm.n",
+    "img_bytes": "conditions.device_only.test.image_bytes_out.sum",
+    "lat_s": "/1000:1:conditions.device_only.test.latency_ms.median",
+    "cpus": "xcount:inputs.0.machine.cpu",
+    "off_k": "conditions.device_only.test.offline_complete.k",
+    "off_n": "conditions.device_only.test.offline_complete.n",
+    "stay_k": "previews.0.stay_on_device.k",
+    "stay_n": "previews.0.stay_on_device.n",
+    "stay_right_k": "previews.0.stay_on_device_item_right.k",
+    "stay_right_n": "previews.0.stay_on_device_item_right.n",
+    "stay_true_high": "previews.0.stay_on_device_true_high_risk_problem"
+  },
+  "results_from": "inputs/results.json",
+  "narration": {"dir": "tts", "lead_s": 0.5, "tail_s": 0.6, "loudness_lufs": -16, "true_peak_db": -1.5},
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "dur": 10.0,
+      "source": {"file": "inputs/hook.mp4", "in": 0.0, "what": "Car park photo, the real app over it: exit sign judged on device with the network off"},
+      "zoom": [{"t0": 1.4, "t1": 2.6, "z": 1.55, "cx": 0.515, "cy": 0.70}],
+      "boxes": [
+        {"t0": 2.8, "t1": 9.7, "x": 0.196, "y": 0.421, "w": 0.088, "h": 0.155, "color": "high", "label": "{risk_1} risk"},
+        {"t0": 4.6, "t1": 9.7, "x": 0.633, "y": 0.423, "w": 0.168, "h": 0.054, "color": "accent", "label": "ran on device, waits for the cloud"}
+      ],
+      "result": {"t0": 0.3, "t1": 10.0, "risk": "high", "text": "{item_1} · {status_1} · {risk_1} risk · {ran_1} · {queue_1}"},
+      "number": {"t0": 0.3, "t1": 10.0, "text": "Held-out test, {photos} photos x {reps} runs, on device: right item {item_k}/{item_n} · real problems called OK {pok_k}/{pok_n} · {img_bytes} image bytes sent"},
+      "tags": [{"t0": 0.0, "t1": 10.0, "pos": "br", "text": "Live run: Gemini Nano in Chrome on a cloud VM, network off"}],
+      "say": [{"id": "L1", "at": 0.5}]
+    },
+    {
+      "id": "s02_problem",
+      "dur": 12.0,
+      "source": {"file": "inputs/broll-01.mp4", "in": 0.0, "what": "Public CC photos: car park, water damage, fire door"},
+      "zoom": [{"t0": 0.0, "t1": 12.0, "z": 1.12, "cx": 0.5, "cy": 0.5}],
+      "caption": {"t0": 0.4, "t1": 11.8, "text": "Safety walk-throughs happen where the signal is gone."},
+      "say": [{"id": "L2", "at": 0.5}]
+    },
+    {
+      "id": "s03_device",
+      "dur": 16.0,
+      "source": {"file": "inputs/device.mp4", "in": 0.0, "what": "Crack photo judged on device, then the routing steps open"},
+      "zoom": [{"t0": 2.4, "t1": 3.4, "z": 1.6, "cx": 0.337, "cy": 0.704}, {"t0": 5.2, "t1": 5.8, "z": 1.0, "cx": 0.5, "cy": 0.5}],
+      "boxes": [
+        {"t0": 3.5, "t1": 5.1, "x": 0.446, "y": 0.488, "w": 0.108, "h": 0.076, "color": "accent", "label": "ran on device"},
+        {"t0": 6.2, "t1": 9.6, "x": 0.099, "y": 0.465, "w": 0.453, "h": 0.050, "color": "low", "label": "a person checks what a photo cannot prove"},
+        {"t0": 9.8, "t1": 15.4, "x": 0.104, "y": 0.552, "w": 0.597, "h": 0.070, "color": "accent", "label": "both prompts ran on device"}
+      ],
+      "caption": {"t0": 0.6, "t1": 15.6, "text": "Firebase AI Logic, on-device only: checklist item, OK or problem, short note."},
+      "tags": [{"t0": 0.0, "t1": 16.0, "pos": "br", "text": "Live run, network off. Waiting time cut."}],
+      "say": [{"id": "L3", "at": 0.6}]
+    },
+    {
+      "id": "s04_device_numbers",
+      "dur": 17.0,
+      "source": {"file": "inputs/bench-table.png", "in": 0.0, "what": "Bench card from bench/summary.json, device only"},
+      "boxes": [
+        {"t0": 2.0, "t1": 8.8, "x": 0.078, "y": 0.419, "w": 0.844, "h": 0.081, "color": "accent", "label": ""},
+        {"t0": 9.0, "t1": 16.0, "x": 0.078, "y": 0.567, "w": 0.844, "h": 0.081, "color": "medium", "label": ""}
+      ],
+      "number": {"t0": 0.5, "t1": 16.6, "text": "Device only, {photos} held-out photos x {reps} runs: right item {item_k}/{item_n} · real problems called OK {pok_k}/{pok_n} · false alarms {fa_k}/{fa_n}"},
+      "say": [{"id": "L4", "at": 0.5}]
+    },
+    {
+      "id": "s05_router",
+      "dur": 22.0,
+      "source": {"file": "inputs/log.mp4", "in": 0.0, "what": "Routing log of the run above, scrolled to the cloud rows"},
+      "boxes": [
+        {"t0": 1.0, "t1": 3.4, "x": 0.007, "y": 0.380, "w": 0.165, "h": 0.120, "color": "accent", "label": "this session"},
+        {"t0": 9.0, "t1": 12.4, "x": 0.271, "y": 0.199, "w": 0.250, "h": 0.069, "color": "medium", "label": "waits for the cloud"},
+        {"t0": 9.4, "t1": 12.4, "x": 0.271, "y": 0.694, "w": 0.250, "h": 0.052, "color": "medium", "label": ""},
+        {"t0": 9.8, "t1": 12.4, "x": 0.271, "y": 0.833, "w": 0.250, "h": 0.083, "color": "medium", "label": ""}
+      ],
+      "number": {"t0": 12.5, "t1": 21.6, "text": "Router replay on held-out photos, cloud off (not a measurement): {stay_k}/{stay_n} settled on device, {stay_right_k}/{stay_right_n} right · {stay_true_high} real high-risk problems left without a cloud check"},
+      "say": [{"id": "L5", "at": 0.6}]
+    },
+    {
+      "id": "s06_cloud",
+      "dur": 14.0,
+      "source": {"file": "inputs/code-hybrid.png", "in": 0.0, "what": "Code card: firebase-hybrid.ts, ONLY_ON_DEVICE and ONLY_IN_CLOUD"},
+      "zoom": [{"t0": 1.0, "t1": 2.0, "z": 1.3, "cx": 0.27, "cy": 0.5}, {"t0": 6.5, "t1": 7.5, "z": 1.3, "cx": 0.74, "cy": 0.5}],
+      "caption": {"t0": 0.5, "t1": 13.6, "text": "Back in signal, only the queued photos go to the cloud."},
+      "say": [{"id": "L6", "at": 0.5}]
+    },
+    {
+      "id": "s07_text_only",
+      "dur": 12.0,
+      "source": {"file": "inputs/code-privacy.png", "in": 0.0, "what": "Code card: escalate() in self_check.ts, privacy check and text-only path"},
+      "zoom": [{"t0": 1.0, "t1": 2.2, "z": 1.45, "cx": 0.34, "cy": 0.53}],
+      "caption": {"t0": 0.5, "t1": 11.6, "text": "A person or plate may be in frame: send the device's text, not the photo. Detection accuracy not measured."},
+      "say": [{"id": "L7", "at": 0.6}]
+    },
+    {
+      "id": "s08_offline",
+      "dur": 12.0,
+      "source": {"file": "inputs/three.mp4", "in": 0.0, "what": "Network off, three photos in a row, results render, escalations wait"},
+      "boxes": [
+        {"t0": 0.3, "t1": 5.5, "x": 0.575, "y": 0.020, "w": 0.061, "h": 0.052, "color": "accent", "label": "network off"},
+        {"t0": 6.0, "t1": 11.6, "x": 0.357, "y": 0.682, "w": 0.158, "h": 0.043, "color": "medium", "label": "answer now, cloud check later"}
+      ],
+      "number": {"t0": 6.0, "t1": 11.6, "text": "No network call needed: {off_k}/{off_n} on-device checks in the test"},
+      "tags": [{"t0": 0.0, "t1": 12.0, "pos": "br", "text": "Live run, network off. Waiting time cut."}],
+      "say": [{"id": "L8", "at": 0.5}]
+    },
+    {
+      "id": "s09_report",
+      "dur": 12.0,
+      "source": {"file": "inputs/report.mp4", "in": 1.0, "what": "Printable report, then the interface languages"},
+      "boxes": [{"t0": 2.4, "t1": 11.6, "x": 0.776, "y": 0.011, "w": 0.147, "h": 0.069, "color": "accent", "label": "{n_locales} languages"}],
+      "caption": {"t0": 0.5, "t1": 11.6, "text": "A printable report for the building manager. Interface in {n_locales} languages."},
+      "say": [{"id": "L9", "at": 0.5}]
+    },
+    {
+      "id": "s10_why_hybrid",
+      "dur": 14.0,
+      "source": {"file": "inputs/why-hybrid.png", "in": 0.0, "what": "Diagram: device first, router, queue, cloud with App Check"},
+      "zoom": [{"t0": 0.0, "t1": 14.0, "z": 1.04, "cx": 0.5, "cy": 0.45}],
+      "caption": {"t0": 0.5, "t1": 13.6, "text": "Why hybrid: the photo stays on the device unless the router has a reason to send it."},
+      "say": [{"id": "L10", "at": 0.5}]
+    },
+    {
+      "id": "s11_end",
+      "dur": 9.0,
+      "source": {"file": "inputs/end.png", "in": 0.0, "what": "End card: name, Firebase AI Logic, links in the description, photo credits"},
+      "say": [{"id": "L11", "at": 0.5}]
+    }
+  ]
+}

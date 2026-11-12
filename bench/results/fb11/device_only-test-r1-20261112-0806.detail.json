@@ -1,0 +1,1828 @@
+{
+ "of": "device_only-test-r1-20261112-0806.json",
+ "chrome": "Chrome/157.0.8103.50",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": true,
+  "appCheck": "off",
+  "online": true,
+  "device": "available",
+  "cloudEnabled": false,
+  "models": {
+   "device": "gemini-nano (chrome)",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "firebase_hybrid",
+  "deviceRecord": null
+ },
+ "device_record": null,
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": false,
+ "judge_timeout_s": 180,
+ "hang_events": [],
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11887,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "blocked-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire exit door is not open, blocking evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:08:08.436Z",
+      "photoId": "blocked-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11869,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire exit door is not open, blocking evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire exit door is not open, blocking evacuation.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "crack-2",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10918,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-2",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack runs diagonally across the concrete block, indicating potential structural damage."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:08:19.360Z",
+      "photoId": "crack-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10880,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A significant crack runs diagonally across the concrete block, indicating potential structural damage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack runs diagonally across the concrete block, indicating potential structural damage.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "crack-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10368,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack runs through the stucco wall, indicating possible structural damage."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:08:29.732Z",
+      "photoId": "crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10358,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A significant crack runs through the stucco wall, indicating possible structural damage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack runs through the stucco wall, indicating possible structural damage.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "drain-6",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 9741,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "drain-6",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A clogged drain with debris partially blocking the drain cover."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:08:39.476Z",
+      "photoId": "drain-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 9736,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A clogged drain with debris partially blocking the drain cover."
+      },
+      "error": null,
+      "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A clogged drain with debris partially blocking the drain cover.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "exit-sign-2",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10351,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-2",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is covered, likely hindering evacuation during an emergency."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:08:49.831Z",
+      "photoId": "exit-sign-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10343,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign is covered, likely hindering evacuation during an emergency."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered, likely hindering evacuation during an emergency.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "exit-sign-6",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10727,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-6",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is covered, making it difficult to read, potentially hindering evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:00.562Z",
+      "photoId": "exit-sign-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10720,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign is covered, making it difficult to read, potentially hindering evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered, making it difficult to read, potentially hindering evacuation.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "exit-sign-7",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10124,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-7",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "Emergency exit sign is visible and illuminated."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:10.689Z",
+      "photoId": "exit-sign-7",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10117,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "Emergency exit sign is visible and illuminated."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Emergency exit sign is visible and illuminated.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "ext-ok-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10252,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "ext-ok-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher is attached to the wall."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:20.945Z",
+      "photoId": "ext-ok-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10241,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Fire extinguisher is attached to the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Fire extinguisher is attached to the wall.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "ext-ok-6",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11234,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "ext-ok-6",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "A red fire extinguisher with a hose and protective bag is securely mounted on the wall."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:32.184Z",
+      "photoId": "ext-ok-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11225,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "A red fire extinguisher with a hose and protective bag is securely mounted on the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A red fire extinguisher with a hose and protective bag is securely mounted on the wall.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "gauge-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 12571,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "gauge-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher is attached to the wall with a bracket, but the extinguisher itself appears to be empty as it has a label 'REFILLED & SERVICED BY...' on it."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:44.757Z",
+      "photoId": "gauge-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 12561,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher is attached to the wall with a bracket, but the extinguisher itself appears to be empty as it has a label 'REFILLED & SERVICED BY...' on it."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is attached to the wall with a bracket, but the extinguisher itself appears to be empty as it has a label 'REFILLED & SERVICED BY...' on it.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "gauge-3",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10694,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "gauge-3",
+    "final": {
+     "item": "extinguisher_gauge",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher gauge needle is pointing to the blue/empty side, indicating it is empty."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:09:55.454Z",
+      "photoId": "gauge-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10685,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_gauge",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher gauge needle is pointing to the blue/empty side, indicating it is empty."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_gauge\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher gauge needle is pointing to the blue/empty side, indicating it is empty.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "leak-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 9906,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "leak-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "The corridor is cluttered with objects, possibly blocking evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:05.365Z",
+      "photoId": "leak-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 9894,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "The corridor is cluttered with objects, possibly blocking evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The corridor is cluttered with objects, possibly blocking evacuation.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-crack-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 9937,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-crack-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "Flooded corridor with visible water damage, posing a potential hazard."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:15.304Z",
+      "photoId": "q-crack-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 9931,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Flooded corridor with visible water damage, posing a potential hazard."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Flooded corridor with visible water damage, posing a potential hazard.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-crack-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10125,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Significant cracking and spalling are visible throughout the brick wall."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:25.433Z",
+      "photoId": "q-crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10107,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Significant cracking and spalling are visible throughout the brick wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Significant cracking and spalling are visible throughout the brick wall.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-door-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10929,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "Red fire door appears to be propped open, possibly compromised."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:36.365Z",
+      "photoId": "q-door-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10927,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "Red fire door appears to be propped open, possibly compromised."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Red fire door appears to be propped open, possibly compromised.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-door-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10346,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-4",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door is propped open, potentially violating safety regulations."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:46.714Z",
+      "photoId": "q-door-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10337,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door is propped open, potentially violating safety regulations."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, potentially violating safety regulations.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-door-8",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11054,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-8",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "A steel fire door is installed at the staircase, appearing intact."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:10:57.773Z",
+      "photoId": "q-door-8",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11047,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "A steel fire door is installed at the staircase, appearing intact."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A steel fire door is installed at the staircase, appearing intact.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-exit-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10436,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The \"FIRE EXIT\" sign is visible and in good condition."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:11:08.212Z",
+      "photoId": "q-exit-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10422,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The \"FIRE EXIT\" sign is visible and in good condition."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"The \\\"FIRE EXIT\\\" sign is visible and in good condition.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-exit-3",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10167,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-3",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "Corridor is clear and unobstructed, illuminated with overhead lights."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:11:18.382Z",
+      "photoId": "q-exit-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10161,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "Corridor is clear and unobstructed, illuminated with overhead lights."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Corridor is clear and unobstructed, illuminated with overhead lights.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-exit-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10686,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-4",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door appears to be propped open, which can obstruct emergency egress."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:11:29.072Z",
+      "photoId": "q-exit-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10671,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door appears to be propped open, which can obstruct emergency egress."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door appears to be propped open, which can obstruct emergency egress.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-exit-5",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10296,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-5",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire exit sign is cracked and covered, potentially blocking evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:11:39.371Z",
+      "photoId": "q-exit-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10290,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire exit sign is cracked and covered, potentially blocking evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire exit sign is cracked and covered, potentially blocking evacuation.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-exit-6",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10869,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-6",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "Exit sign is partially obscured and illegible due to sticker placement."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:11:50.244Z",
+      "photoId": "q-exit-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10863,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "Exit sign is partially obscured and illegible due to sticker placement."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is partially obscured and illegible due to sticker placement.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-ext-2",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10742,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-2",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "Two fire extinguishers are readily accessible and appear to be in good condition."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:00.989Z",
+      "photoId": "q-ext-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10735,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "Two fire extinguishers are readily accessible and appear to be in good condition."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"Two fire extinguishers are readily accessible and appear to be in good condition.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-ext-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10656,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-4",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher is in a boxed enclosure, with the extinguisher visibly removed and not in use."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:11.649Z",
+      "photoId": "q-ext-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10648,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher is in a boxed enclosure, with the extinguisher visibly removed and not in use."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is in a boxed enclosure, with the extinguisher visibly removed and not in use.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-ext-5",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10198,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-5",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "The aisle is mostly empty, indicating potentially hazardous conditions."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:21.851Z",
+      "photoId": "q-ext-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10188,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "The aisle is mostly empty, indicating potentially hazardous conditions."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The aisle is mostly empty, indicating potentially hazardous conditions.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-garage-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11255,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "Motorcycles occupy spaces blocking exit routes, posing a safety hazard."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:33.109Z",
+      "photoId": "q-garage-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11247,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "Motorcycles occupy spaces blocking exit routes, posing a safety hazard."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Motorcycles occupy spaces blocking exit routes, posing a safety hazard.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-garage-2",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10892,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-2",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "Two people are walking in the parking garage; parking lines are visible."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:44.006Z",
+      "photoId": "q-garage-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10884,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "Two people are walking in the parking garage; parking lines are visible."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Two people are walking in the parking garage; parking lines are visible.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-garage-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10700,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-4",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "Orange cones block a section of the parking garage exit, potentially impeding evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:12:54.709Z",
+      "photoId": "q-garage-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10692,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "Orange cones block a section of the parking garage exit, potentially impeding evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Orange cones block a section of the parking garage exit, potentially impeding evacuation.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-crack-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11141,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A large crack runs through the stone wall, potentially indicating structural instability."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:05.854Z",
+      "photoId": "q2-crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11128,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A large crack runs through the stone wall, potentially indicating structural instability."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A large crack runs through the stone wall, potentially indicating structural instability.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-drain-2",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10738,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-drain-2",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "The drain cover is rusted and dirty, with debris visible inside the drain opening."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:16.597Z",
+      "photoId": "q2-drain-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10722,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "The drain cover is rusted and dirty, with debris visible inside the drain opening."
+      },
+      "error": null,
+      "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"The drain cover is rusted and dirty, with debris visible inside the drain opening.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-drain-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 11301,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-drain-4",
+    "final": {
+     "item": "drain",
+     "status": "ok",
+     "risk": "none",
+     "note": "The floor drain appears to be clear and unobstructed."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:27.903Z",
+      "photoId": "q2-drain-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11296,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "ok",
+       "risk": "none",
+       "note": "The floor drain appears to be clear and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The floor drain appears to be clear and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-gauge-3",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10402,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-gauge-3",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher access door is open which may allow unauthorized access."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:38.308Z",
+      "photoId": "q2-gauge-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10394,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher access door is open which may allow unauthorized access."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher access door is open which may allow unauthorized access.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-gauge-4",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10975,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-gauge-4",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "A red extinguisher cabinet with glass door is mounted on the wall."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:49.287Z",
+      "photoId": "q2-gauge-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10968,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "A red extinguisher cabinet with glass door is mounted on the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A red extinguisher cabinet with glass door is mounted on the wall.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-leak-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10222,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-1",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Spalling and cracking are evident on the concrete wall, potentially indicating moisture damage."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:13:59.514Z",
+      "photoId": "q2-leak-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10206,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Spalling and cracking are evident on the concrete wall, potentially indicating moisture damage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Spalling and cracking are evident on the concrete wall, potentially indicating moisture damage.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-leak-3",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10323,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-3",
+    "final": {
+     "item": "water_leak",
+     "status": "problem",
+     "risk": "low",
+     "note": "Significant water dripping from cracks in the concrete ceiling and walls below."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:14:09.839Z",
+      "photoId": "q2-leak-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10314,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "high",
+       "note": "Significant water dripping from cracks in the concrete ceiling and walls below."
+      },
+      "error": null,
+      "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Significant water dripping from cracks in the concrete ceiling and walls below.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-leak-5",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 9876,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-5",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Concrete wall has spalling and cracking, indicating potential structural weakness."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:14:19.719Z",
+      "photoId": "q2-leak-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 9866,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Concrete wall has spalling and cracking, indicating potential structural weakness."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Concrete wall has spalling and cracking, indicating potential structural weakness.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  }
+ ]
+}

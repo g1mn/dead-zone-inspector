@@ -1,0 +1,2477 @@
+{
+ "of": "router-test-r1-20261112-0802.json",
+ "chrome": "Chrome/157.0.8103.52",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": true,
+  "appCheck": "off",
+  "online": true,
+  "device": "available",
+  "cloudEnabled": false,
+  "models": {
+   "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "replay",
+  "deviceRecord": "l0-modal-20261112-0736.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)"
+ },
+ "device_record": "l0-modal-20261112-0736.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": false,
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "blocked-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire exit door is closed with a sign indicating 'Do Not Block'."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.257Z",
+      "photoId": "blocked-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9969,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire exit door is closed with a sign indicating 'Do Not Block'."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire exit door is closed with a sign indicating 'Do Not Block'.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.257Z",
+      "photoId": "blocked-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "crack-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-2",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack runs vertically down the concrete wall, potentially compromising structural integrity."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.258Z",
+      "photoId": "crack-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9673,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A significant crack runs vertically down the concrete wall, potentially compromising structural integrity."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack runs vertically down the concrete wall, potentially compromising structural integrity.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.258Z",
+      "photoId": "crack-2",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 8695,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Crack in the concrete wall."
+      },
+      "error": null,
+      "raw": "{\"note\":\"Crack in the concrete wall.\", \"item\":\"crack\", \"status\":\"problem\", \"risk\":\"medium\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "crack-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack is visible on the exterior wall, potentially indicating structural issues."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.258Z",
+      "photoId": "crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9673,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "high",
+       "note": "A significant crack is visible on the exterior wall, potentially indicating structural issues."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A significant crack is visible on the exterior wall, potentially indicating structural issues.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.258Z",
+      "photoId": "crack-4",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 8844,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Crack in the exterior wall near a drainpipe."
+      },
+      "error": null,
+      "raw": "{\"note\":\"Crack in the exterior wall near a drainpipe.\", \"item\":\"crack\", \"status\":\"problem\", \"risk\":\"medium\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "drain-6",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "drain-6",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A clogged drain is being inspected; debris is visible in the drain strainer."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.259Z",
+      "photoId": "drain-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9537,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A clogged drain is being inspected; debris is visible in the drain strainer."
+      },
+      "error": null,
+      "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A clogged drain is being inspected; debris is visible in the drain strainer.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.259Z",
+      "photoId": "drain-6",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-2",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "Exit sign is covered and possibly not illuminated, obscuring evacuation route."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.259Z",
+      "photoId": "exit-sign-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9483,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "Exit sign is covered and possibly not illuminated, obscuring evacuation route."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is covered and possibly not illuminated, obscuring evacuation route.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.259Z",
+      "photoId": "exit-sign-2",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-6",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-6",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is covered, making it difficult to see if it's functional."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.260Z",
+      "photoId": "exit-sign-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9783,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "medium",
+       "note": "The exit sign is covered, making it difficult to see if it's functional."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"The exit sign is covered, making it difficult to see if it's functional.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.260Z",
+      "photoId": "exit-sign-6",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-7",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-7",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "Exit sign is broken and covered, potentially hindering evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.260Z",
+      "photoId": "exit-sign-7",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9342,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "Exit sign is broken and covered, potentially hindering evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is broken and covered, potentially hindering evacuation.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.260Z",
+      "photoId": "exit-sign-7",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "ext-ok-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "ext-ok-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "A fully charged fire extinguisher is mounted on the wall."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "ext-ok-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9459,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "A fully charged fire extinguisher is mounted on the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A fully charged fire extinguisher is mounted on the wall.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "ext-ok-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "ext-ok-6",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "ext-ok-6",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "Fire extinguisher and its safety bag are readily accessible on the wall."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "ext-ok-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9495,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "Fire extinguisher and its safety bag are readily accessible on the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Fire extinguisher and its safety bag are readily accessible on the wall.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "ext-ok-6",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "gauge-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "gauge-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher has a tag, indicating maintenance is needed."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "gauge-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9399,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher has a tag, indicating maintenance is needed."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher has a tag, indicating maintenance is needed.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.261Z",
+      "photoId": "gauge-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "gauge-3",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "gauge-3",
+    "final": {
+     "item": "extinguisher_gauge",
+     "status": "problem",
+     "risk": "high",
+     "note": "Extinguisher pressure gauge needle is pointing out of the green range."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.262Z",
+      "photoId": "gauge-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9967,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_gauge",
+       "status": "problem",
+       "risk": "high",
+       "note": "Extinguisher pressure gauge needle is pointing out of the green range."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_gauge\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Extinguisher pressure gauge needle is pointing out of the green range.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.262Z",
+      "photoId": "gauge-3",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "leak-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "leak-1",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "A beautiful chandelier hangs from a decorative ceiling above a grand hallway."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.262Z",
+      "photoId": "leak-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9441,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "A beautiful chandelier hangs from a decorative ceiling above a grand hallway."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A beautiful chandelier hangs from a decorative ceiling above a grand hallway.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.262Z",
+      "photoId": "leak-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-crack-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-crack-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "The corridor is flooded with standing water, presenting a significant hazard."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-crack-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9688,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "The corridor is flooded with standing water, presenting a significant hazard."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The corridor is flooded with standing water, presenting a significant hazard.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-crack-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-crack-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Brickwork shows significant spalling and cracking throughout the wall."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9458,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Brickwork shows significant spalling and cracking throughout the wall."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Brickwork shows significant spalling and cracking throughout the wall.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-crack-4",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9566,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A dilapidated brick wall with visible cracking and spalling."
+      },
+      "error": null,
+      "raw": "{\"note\": \"A dilapidated brick wall with visible cracking and spalling.\", \"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q-door-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "Red fire door is propped open, hindering emergency egress."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-door-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9530,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "Red fire door is propped open, hindering emergency egress."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Red fire door is propped open, hindering emergency egress.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.263Z",
+      "photoId": "q-door-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-door-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-4",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door is propped open, potentially obstructing evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-door-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9310,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door is propped open, potentially obstructing evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, potentially obstructing evacuation.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-door-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-door-8",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-door-8",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door is propped open, blocking the exit to the right."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-door-8",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9613,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door is propped open, blocking the exit to the right."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, blocking the exit to the right.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-door-8",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-exit-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The 'FIRE EXIT' sign is green but could be covered or obstructed."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-exit-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9587,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The 'FIRE EXIT' sign is green but could be covered or obstructed."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The 'FIRE EXIT' sign is green but could be covered or obstructed.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.264Z",
+      "photoId": "q-exit-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-exit-3",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-3",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "A long, empty corridor with visible fluorescent lighting and some posters."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.265Z",
+      "photoId": "q-exit-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9203,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "A long, empty corridor with visible fluorescent lighting and some posters."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A long, empty corridor with visible fluorescent lighting and some posters.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.265Z",
+      "photoId": "q-exit-3",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-exit-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-4",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "The aisle is clear and unobstructed, allowing for safe evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.265Z",
+      "photoId": "q-exit-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9907,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "The aisle is clear and unobstructed, allowing for safe evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"The aisle is clear and unobstructed, allowing for safe evacuation.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.265Z",
+      "photoId": "q-exit-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-exit-5",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-5",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "Exit sign is covered, possibly obscuring its visibility for evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-exit-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 10220,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "Exit sign is covered, possibly obscuring its visibility for evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is covered, possibly obscuring its visibility for evacuation.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-exit-5",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-exit-6",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-exit-6",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is covered and partially illegible."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-exit-6",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9129,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign is covered and partially illegible."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered and partially illegible.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-exit-6",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-ext-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-2",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Both fire extinguishers are in protective cases, blocking access to their nozzles."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-ext-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 10142,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Both fire extinguishers are in protective cases, blocking access to their nozzles."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Both fire extinguishers are in protective cases, blocking access to their nozzles.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.266Z",
+      "photoId": "q-ext-2",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-ext-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-4",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire extinguisher gauge is not within the green range."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-ext-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9710,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire extinguisher gauge is not within the green range."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire extinguisher gauge is not within the green range.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-ext-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-ext-5",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-ext-5",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "Empty shelves indicate a possible blockage or obstruction in the aisle."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-ext-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9148,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "Empty shelves indicate a possible blockage or obstruction in the aisle."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Empty shelves indicate a possible blockage or obstruction in the aisle.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-ext-5",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-garage-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "Motorcycles are parked along the corridor, potentially blocking access to exits."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-garage-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 10222,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "Motorcycles are parked along the corridor, potentially blocking access to exits."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Motorcycles are parked along the corridor, potentially blocking access to exits.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.267Z",
+      "photoId": "q-garage-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-garage-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-2",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is covered and possibly illegible, obstructing evacuation."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q-garage-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9601,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign is covered and possibly illegible, obstructing evacuation."
+      },
+      "error": null,
+      "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered and possibly illegible, obstructing evacuation.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q-garage-2",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q-garage-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q-garage-4",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "Cars are parked in assigned spaces in an underground parking garage."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q-garage-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9647,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "Cars are parked in assigned spaces in an underground parking garage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"Cars are parked in assigned spaces in an underground parking garage.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q-garage-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-crack-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q2-crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9925,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.268Z",
+      "photoId": "q2-crack-4",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9532,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Crack in stone wall with a gap created by the crack."
+      },
+      "error": null,
+      "raw": "{\"note\":\"Crack in stone wall with a gap created by the crack.\", \"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-drain-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-drain-2",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Drain is clogged with debris, indicating potential drainage issues."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.269Z",
+      "photoId": "q2-drain-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9211,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Drain is clogged with debris, indicating potential drainage issues."
+      },
+      "error": null,
+      "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Drain is clogged with debris, indicating potential drainage issues.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.269Z",
+      "photoId": "q2-drain-2",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-drain-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-drain-4",
+    "final": {
+     "item": "drain",
+     "status": "ok",
+     "risk": "none",
+     "note": "Floor drain is clear and unobstructed, indicating proper drainage."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.269Z",
+      "photoId": "q2-drain-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9362,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "ok",
+       "risk": "none",
+       "note": "Floor drain is clear and unobstructed, indicating proper drainage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"drain\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Floor drain is clear and unobstructed, indicating proper drainage.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.269Z",
+      "photoId": "q2-drain-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-gauge-3",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-gauge-3",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "Fire extinguisher is mounted on the wall but the gauge needle is out of the green range."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-gauge-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9913,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "Fire extinguisher is mounted on the wall but the gauge needle is out of the green range."
+      },
+      "error": null,
+      "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is mounted on the wall but the gauge needle is out of the green range.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-gauge-3",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-gauge-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-gauge-4",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door is propped open, possibly a blockage exists."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-gauge-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9845,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door is propped open, possibly a blockage exists."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, possibly a blockage exists.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-gauge-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "high_risk",
+       "low_item_accuracy"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-leak-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-1",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Significant cracks and spalling are visible on the concrete wall."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-leak-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 8818,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Significant cracks and spalling are visible on the concrete wall."
+      },
+      "error": null,
+      "raw": "{\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\",\"note\":\"Significant cracks and spalling are visible on the concrete wall.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-leak-1",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9100,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Water dripping down a textured wall."
+      },
+      "error": null,
+      "raw": "{\"note\": \"Water dripping down a textured wall.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.270Z",
+      "photoId": "q2-leak-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "mismatch"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "q2-leak-3",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-3",
+    "final": {
+     "item": "water_leak",
+     "status": "problem",
+     "risk": "low",
+     "note": "Water drips down the underside of a concrete parking garage overhang, forming a damp patch."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.271Z",
+      "photoId": "q2-leak-3",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9745,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Water drips down the underside of a concrete parking garage overhang, forming a damp patch."
+      },
+      "error": null,
+      "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Water drips down the underside of a concrete parking garage overhang, forming a damp patch.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.271Z",
+      "photoId": "q2-leak-3",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 8142,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "high",
+       "note": "Water dripping from a concrete ceiling"
+      },
+      "error": null,
+      "raw": "{\"note\":\"Water dripping from a concrete ceiling\",\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"high\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "q2-leak-5",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "hybrid",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "q2-leak-5",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A significant crack is visible on the concrete wall near the bottom."
+    },
+    "finalFrom": "device",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T23:02:47.271Z",
+      "photoId": "q2-leak-5",
+      "target": "device",
+      "prompt": "a",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 9316,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A significant crack is visible on the concrete wall near the bottom."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack is visible on the concrete wall near the bottom.\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.271Z",
+      "photoId": "q2-leak-5",
+      "target": "device",
+      "prompt": "b",
+      "reason": "device_first",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+      "latencyMs": 8965,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Water stain on the concrete wall near the exit."
+      },
+      "error": null,
+      "raw": "{\"note\": \"Water stain on the concrete wall near the exit.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\"}"
+     },
+     {
+      "ts": "2026-11-11T23:02:47.271Z",
+      "photoId": "q2-leak-5",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "mismatch"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  }
+ ]
+}
