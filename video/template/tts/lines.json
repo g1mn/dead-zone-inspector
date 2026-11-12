@@ -1,0 +1,15 @@
+{
+  "schema": "dzi-tts-lines/1",
+  "note": "FB10 목소리 시험 3줄. 숫자 없음(측정 전). 전체 대본은 FB12 submission/script-en.md.",
+  "engine": "kokoro-82m v1.0 (kokoro-onnx)",
+  "why": "~/work/tts-bakeoff 커밋 aa768c5 추천 '영어 Kokoro 공식 af_heart 0.9배속 > Phonon Hadley'. 코드·가중치 Apache-2.0(candidates.json commercial_ok true)",
+  "voice": "af_heart",
+  "alt_voice": "am_michael",
+  "speed": 0.9,
+  "lang": "en-us",
+  "lines": [
+    {"id": "L1", "scene": "s01_hook", "text": "No signal down here, and the check still runs on the laptop."},
+    {"id": "L2", "scene": "s04_router", "text": "When two prompts on the device disagree, the router sends only that photo to the cloud."},
+    {"id": "L3", "scene": "s05_text_only", "text": "If a face or a plate might be in the frame, only a text description leaves the device."}
+  ]
+}

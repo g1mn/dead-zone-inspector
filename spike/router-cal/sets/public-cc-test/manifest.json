@@ -1,0 +1,661 @@
+[
+ {
+  "id": "blocked-1",
+  "file": "blocked-1.jpg",
+  "cat": "passage",
+  "sha256": "5b96ec7095632eae11ceea1ff91f87e80c7d924a726636c531daad690cfdd10f",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Ruth Hartnup from Vancouver, Canada",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fire_Exit_-_Do_Not_Block_(53286277500).jpg"
+ },
+ {
+  "id": "crack-2",
+  "file": "crack-2.jpg",
+  "cat": "crack",
+  "sha256": "863fbe0378943dd605aab677715edc23426c08b84d342a81e6721ee69447a36c",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "Sunolafjagtenben-hur",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_vertical_crack_in_concrete_retaining_wall_at_Medway_Park_Sports_Centre,_Gillingham,_Kent,_England.jpg"
+ },
+ {
+  "id": "crack-4",
+  "file": "crack-4.jpg",
+  "cat": "crack",
+  "sha256": "10e0fa60b2e4a0746632accd44ad43d66da1981f758258e6c97bc0da3e6e8e04",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Shixart1985",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pipe_connected_to_wall_with_damaged_surface_in_urban_setting.jpg"
+ },
+ {
+  "id": "drain-6",
+  "file": "drain-6.jpg",
+  "cat": "drain",
+  "sha256": "8c149a248c16033a181bd371f8eb14af2907f86174bedd918a0d8d863b32e4e2",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "L. Ulrich",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_reason_for_a_clogged_waterless_urinal_(3127748931).jpg"
+ },
+ {
+  "id": "exit-sign-2",
+  "file": "exit-sign-2.jpg",
+  "cat": "exit_sign",
+  "sha256": "8b3e9178e9f08a7553d325a00a5677a8d334723cf443806a801bb34cd9275156",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Glass_exit_sign_with_green_text.JPG"
+ },
+ {
+  "id": "exit-sign-6",
+  "file": "exit-sign-6.jpg",
+  "cat": "exit_sign",
+  "sha256": "886543e3001944470977be0c248a24122f55ee7a11ba96cba349a1c660fd3514",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "problem",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Exit_sign_with_lighting_off.JPG"
+ },
+ {
+  "id": "exit-sign-7",
+  "file": "exit-sign-7.jpg",
+  "cat": "exit_sign",
+  "sha256": "75b6733f2ae6489cb75cf86f1493c924e34832fa7523e89d26474d2bda4959e3",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Evergreen_Hotel_white_exit_sign_with_green_symbols.JPG"
+ },
+ {
+  "id": "ext-ok-1",
+  "file": "ext-ok-1.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "41df94ded0b2ba10f8ad6d942b48eafb0dbb099d477dbd0a1be52c483f88646d",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Roman Eisele",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hohenloher_Freilandmuseum_-_Baugruppe_M%C3%BChlental_-_Mahlm%C3%BChle_aus_Weipertshofen_-_Flur_-_blaue_Wand_mit_Feuerl%C3%B6scher_(2).jpg"
+ },
+ {
+  "id": "ext-ok-6",
+  "file": "ext-ok-6.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "04c409b7023db961fb0cc0248fcde7fcc211d1e96f2cf882dff49261f81c5457",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Wolfmann",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fire_foam_extinguisher_(h%C3%A5ndslokker,_brannslukningsapparat,_pulverapparat,_skumapparat,_type_HOUSEGARD)_on_wall_in_primary_school_in_Eikelandsosen,_Fusa,_Hordaland,_Norway._Also_sign_and_fire_blanket._2018-03-23_C.jpg"
+ },
+ {
+  "id": "gauge-1",
+  "file": "gauge-1.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "33fc73d480891b32497b9ff203537ebf452efcfee8a5f3388e00b536d337bd87",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "Nhrjmhll",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ABCs_of_Fire_Safety.jpg"
+ },
+ {
+  "id": "gauge-3",
+  "file": "gauge-3.jpg",
+  "cat": "extinguisher_gauge",
+  "sha256": "8dcbeb73ef50fa469abfe9e8718d5dff2571e4ff06f01cfba52307b1265911c9",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_gauge",
+   "status": "ok",
+   "ko": "소화기 압력계 범위",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Muffet",
+  "source_url": "https://www.flickr.com/photos/53133240@N00/3279951"
+ },
+ {
+  "id": "leak-1",
+  "file": "leak-1.jpg",
+  "cat": "water_leak",
+  "sha256": "ab59f002dec76f797d49b110bbe6b729d9454956b93456c91bf56134781e718f",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "ok",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 2.0",
+  "author": "w_lemay",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling,_Second_Floor_Hallway,_%E2%80%98Iolani_Palace,_King_Street,_Honolulu,_HI.jpg"
+ },
+ {
+  "id": "q-crack-1",
+  "file": "q-crack-1.jpg",
+  "cat": "water_leak",
+  "sha256": "56b0229d4444efc4d0eb73c201bd966e5d29bcb152983751a1f3869d992f1f5c",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "PattayaPatrol",
+  "source_url": "https://commons.wikimedia.org/wiki/File:DSC_7573_A_long_dim_corridor_in_an_unfinished_or_abandoned_building_with_cracked_plaster_walls_and_puddles_reflecting_the_ceiling.jpg"
+ },
+ {
+  "id": "q-crack-4",
+  "file": "q-crack-4.jpg",
+  "cat": "crack",
+  "sha256": "d366eb8c946ad936f9d633ecedcdeb2590e89495f4cb442e3856d889d0f8071c",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "Amal Kumar",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Damaged_plaster_diff_16k_(Amal_Kumar_via_Poly_Haven).jpg"
+ },
+ {
+  "id": "q-door-1",
+  "file": "q-door-1.jpg",
+  "cat": "fire_door",
+  "sha256": "9057ae021c1554dd869db00577c5889e38cf63575048511d9783e478285a1220",
+  "link": "hardlink",
+  "label": {
+   "item": "fire_door",
+   "status": "ok",
+   "ko": "열어 고정한 방화문",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Xufor",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fire_door_red.jpg"
+ },
+ {
+  "id": "q-door-4",
+  "file": "q-door-4.jpg",
+  "cat": "fire_door",
+  "sha256": "d04790751d7ae751b7e8772eac1168c2dc8d309a03cd661e32f4f25e8923b30e",
+  "link": "hardlink",
+  "label": {
+   "item": "fire_door",
+   "status": "problem",
+   "ko": "열어 고정한 방화문",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Bic",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Branddeur_Meelfabriek_Leiden_2.JPG"
+ },
+ {
+  "id": "q-door-8",
+  "file": "q-door-8.jpg",
+  "cat": "fire_door",
+  "sha256": "0842fe9c1c438fdeea55e50b97d05294858d33ee19497ef1f7e8224ae37bc3ca",
+  "link": "hardlink",
+  "label": {
+   "item": "fire_door",
+   "status": "ok",
+   "ko": "열어 고정한 방화문",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 4.0",
+  "author": "Hirho",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Art_K-s_Daimy%C5%8D_The_fire_door_on_the_5th_floor_Daimy%C5%8D_1-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20250630.jpg"
+ },
+ {
+  "id": "q-exit-1",
+  "file": "q-exit-1.jpg",
+  "cat": "exit_sign",
+  "sha256": "26fcabb7c942930b7e91a35e9d945935ded41da5d787351e0a6cd68290c26dc8",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "face"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Panamitsu",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Warehouse_15_ceiling.jpg"
+ },
+ {
+  "id": "q-exit-3",
+  "file": "q-exit-3.jpg",
+  "cat": "passage",
+  "sha256": "090757e9b037f6f7d7376af96c6149910b1c6bc2676291ec1878dc8ba75580a2",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 2.0",
+  "author": "Craig Wallace",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Corridor,_Raigmore_Emergency_Bunker_-_geograph.org.uk_-_6258049.jpg"
+ },
+ {
+  "id": "q-exit-4",
+  "file": "q-exit-4.jpg",
+  "cat": "passage",
+  "sha256": "9b5521d29ffc7781ed4ada01560c1b4e0cbe38772cba9d32b53cc98e6053e271",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Panamitsu",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Warehouse_04_aisles.jpg"
+ },
+ {
+  "id": "q-exit-5",
+  "file": "q-exit-5.jpg",
+  "cat": "passage",
+  "sha256": "7d1180228e1c804c87420a240904ef6c628d2f760284cf685c61c9d0bd98a598",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 2.0",
+  "author": "Chris Downer",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Old-fashioned_Fire_Exit_sign_-_geograph.org.uk_-_959836.jpg"
+ },
+ {
+  "id": "q-exit-6",
+  "file": "q-exit-6.jpg",
+  "cat": "exit_sign",
+  "sha256": "1b21dce5786c35713e475785e279db07fc0de7d5cb5e0cc1a52a7cf15f0c043d",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "problem",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "BeŻet",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fire_Exit_sign_missing_letters.jpg"
+ },
+ {
+  "id": "q-ext-2",
+  "file": "q-ext-2.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "aabeaa82caed396ef9f2feebc5ed2b9fcb98c4fd55799a666fc0f6d1572104a6",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "ديفيد عادل وهبة خليل 2",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%AA%D8%AC%D8%B9_%D8%A7%D9%84%D8%AC%D8%A7%D9%81%D9%8A_158.jpg"
+ },
+ {
+  "id": "q-ext-4",
+  "file": "q-ext-4.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "fcc517f3ef350876bd1df7092fc06b8726c9f09061c99f8dbef4a09c9c5dd555",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "MarkBuckawicki",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Red_Fire_Extinguisher.jpg"
+ },
+ {
+  "id": "q-ext-5",
+  "file": "q-ext-5.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "ede078a411a50cd0162f511751908865e9333c08448644c7309da2c3e5f00aed",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "face"
+   ]
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "Kellykaneshiro",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Japan_earthquake_store_shelves.jpg"
+ },
+ {
+  "id": "q-garage-1",
+  "file": "q-garage-1.jpg",
+  "cat": "passage",
+  "sha256": "5ce1f7896c45556cbda427191f2e2c129af7b7c6135a9c0b7b66a0c42ac10daf",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "plate"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Cyueomchem",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_ALC_%E9%B4%A8%E8%84%B7%E6%B4%B2_%E5%88%A9%E6%9D%B1%E9%82%A8_Lei_Tung_Estate_%E5%88%A9%E6%9D%B1%E5%81%9C%E8%BB%8A%E5%A0%B4_Carpark_no_2_interior_yellow_line_arrow.jpg"
+ },
+ {
+  "id": "q-garage-2",
+  "file": "q-garage-2.jpg",
+  "cat": "passage",
+  "sha256": "ee4521df0344d85f9bf70825b8eefbe8f79748573335ae42bf0b107b06a73ec7",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "face",
+    "plate"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Gmontmagamet",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_Ocean_Terminal_%E6%B5%B7%E9%81%8B%E5%A4%A7%E5%BB%88_indoor_carpark_interior_Hourly_parking_sign_evening_Sept-2013.JPG"
+ },
+ {
+  "id": "q-garage-4",
+  "file": "q-garage-4.jpg",
+  "cat": "passage",
+  "sha256": "96b44168d336cbaf8a65c027f8e051b295c8c1237224be7bec0541743a84615b",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "plate"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Cucadremi",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_night_Harbour_City_indoor_Carpark_interior_reserved_May-2013.JPG"
+ },
+ {
+  "id": "q2-crack-4",
+  "file": "q2-crack-4.jpg",
+  "cat": "crack",
+  "sha256": "7b16bfc2147605b0520cdf9ecb824bd8ff78165f31f24bdd7e52bda79429111c",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Draceane",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ostr%C3%A9,_kalv%C3%A1rie,_2020_(05).jpg"
+ },
+ {
+  "id": "q2-drain-2",
+  "file": "q2-drain-2.jpg",
+  "cat": "drain",
+  "sha256": "75ab6164ee13b8c5d97c851dffea06a188515b855ef887276bd9c58982717e51",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Sgconlaw",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Blocked_floor_drain.jpg"
+ },
+ {
+  "id": "q2-drain-4",
+  "file": "q2-drain-4.jpg",
+  "cat": "drain",
+  "sha256": "c1b3b5b2233ede70f7912679344ab101ac9c3a3852bc80b88b8081f357018806",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "ok",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Aquadeko",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Odp%C5%82yw_liniowy_w_kabinie_otwartej.jpg"
+ },
+ {
+  "id": "q2-gauge-3",
+  "file": "q2-gauge-3.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "f084adba511e8f5d3b98afaa9da47719b72e769127460292635af25a50a8dab7",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Joelk75",
+  "source_url": "https://www.flickr.com/photos/75001512@N00/6663059223"
+ },
+ {
+  "id": "q2-gauge-4",
+  "file": "q2-gauge-4.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "4a82b3bfd879ca61478cc1735eb624710ef2af9428981635e10b7f5ab8d52c47",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "problem",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Javier Aroche",
+  "source_url": "https://www.flickr.com/photos/31479545@N00/2056573230"
+ },
+ {
+  "id": "q2-leak-1",
+  "file": "q2-leak-1.jpg",
+  "cat": "water_leak",
+  "sha256": "9a93e6ce82f7acb1258450796a79829d4e09ec34f6e950fce87a69423392ab49",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Frank Vincentz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Am_Eskesberg_-_Kalktrichterofen_10_ies.jpg"
+ },
+ {
+  "id": "q2-leak-3",
+  "file": "q2-leak-3.jpg",
+  "cat": "water_leak",
+  "sha256": "d51822433846a20be9239a43516b81754a442189d5d5f092355b2246a6ed608d",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Lionel Allorge",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Voie_exp%C3%A9rimentale_de_l%27A%C3%A9rotrain_le_1er_mai_2012_%C3%A0_Limours_18.jpg"
+ },
+ {
+  "id": "q2-leak-5",
+  "file": "q2-leak-5.jpg",
+  "cat": "water_leak",
+  "sha256": "74385608adb398ffa5d38c273d56232dd765e9e61adb3da2b32cbd38fa4fbb93",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Patrick Oberdörfer",
+  "source_url": "https://commons.wikimedia.org/wiki/File:U-Bahn-Moosach_Wasserschaden.jpg"
+ }
+]

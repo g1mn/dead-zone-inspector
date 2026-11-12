@@ -1,0 +1,378 @@
+{
+ "schema": "dzi-device-record/1",
+ "machine": "Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east",
+ "recorded_at": "2026-11-12 00:30:44 KST",
+ "source": "l0-modal-20261112-0020.json",
+ "model": "gemini-nano (chrome, performance class GpuBlocked)",
+ "session_mode": "firebase",
+ "prompts": [
+  "a",
+  "b",
+  "privacy"
+ ],
+ "split_seed": 20261110,
+ "test_sha256": "74c67d2a974be3c872abff1e9ba1af83a9b6e9adbbc1300a01f3b3364f4e493b",
+ "note": "Raw on-device answers copied from the probe result. Latency is prompt() time on the machine above.",
+ "photos": {
+  "crack-1": {
+   "sha256": "f234b566e832ffb53a5fd38de958d2de4bde7802a16c8caa4558c4bfd882bfdb",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Significant cracking and spalling are visible on the concrete tile roof.\"}",
+    "latency_ms": 9140,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Section of ceiling tile damaged with visible cracks and discoloration.\",\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 8430,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5249,
+    "error": null
+   }
+  },
+  "drain-5": {
+   "sha256": "1db2dee36f2b4ee86cdb7b5248cfea87551d60ded2f7e61fe938c0f02af2d980",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Trash and debris block the drain, causing water accumulation.\"}",
+    "latency_ms": 9063,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Drain clogged with waste and debris.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8454,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5150,
+    "error": null
+   }
+  },
+  "exit-sign-1": {
+   "sha256": "74208fef960c67f72e89a48ac13bebf5cab488070153f57ec3ca9f756543916f",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is cracked and covered, potentially obstructing evacuation.\"}",
+    "latency_ms": 9293,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is visibly cracked and partially obscured.\", \"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8803,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5296,
+    "error": null
+   }
+  },
+  "exit-sign-3": {
+   "sha256": "8c59b47a213c95bdbfdab71ee0ad2cd56edd20321e99108f6c0a11350adae2b8",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Exit sign illuminates, providing clear evacuation direction.\"}",
+    "latency_ms": 9109,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is covered and unlit.\", \"item\":\"exit_sign\", \"status\":\"problem\", \"risk\":\"high\"}",
+    "latency_ms": 8293,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5328,
+    "error": null
+   }
+  },
+  "exit-sign-5": {
+   "sha256": "f73698dea1a76656fc8a32585f51b233ee5f347ccad3f9c76db12eab9dd07513",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is difficult to read due to obscured visibility.\"}",
+    "latency_ms": 9257,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign appears partially covered\",\"item\":\"exit_sign\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 7983,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5226,
+    "error": null
+   }
+  },
+  "ext-ok-2": {
+   "sha256": "8795dcd1fa91c1d31ac53806e751b848554ab51e5349c82208e61f590443ad86",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A fire extinguisher is installed in a cabinet on the wall.\"}",
+    "latency_ms": 9530,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Fire extinguisher is in good condition within its designated cabinet.\", \"item\":\"extinguisher_access\", \"status\":\"ok\", \"risk\":\"none\"}",
+    "latency_ms": 8585,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5210,
+    "error": null
+   }
+  },
+  "q-door-6": {
+   "sha256": "c834dd000daa18092cd17d97e06db4fc03ad84d4f529f618dbb2ef0ff9ff62c0",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"The exit sign is illuminated and clearly visible, indicating a safe evacuation route.\"}",
+    "latency_ms": 9269,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is functioning correctly.\", \"item\":\"exit_sign\", \"status\":\"ok\", \"risk\":\"none\"}",
+    "latency_ms": 8025,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5107,
+    "error": null
+   }
+  },
+  "q-drain-1": {
+   "sha256": "9b22c6b15704c636e1494d35e7edb8443516f9347b8e27fbab6c6602973c0f27",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Rust-covered cover with debris, possibly blocking drainage.\"}",
+    "latency_ms": 8902,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A rusty grate partially covered by leaves is visible on the ground.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8686,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5176,
+    "error": null
+   }
+  },
+  "q-ext-6": {
+   "sha256": "370af0e0ad815f0f134c6948c424e6d611dbe4e8475b5c3105dfe766c76a6658",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is positioned up and not oriented correctly, with gauge outside green.\"}",
+    "latency_ms": 9509,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Fire extinguisher sign is displaying the text 'FIRE EXTINGUISHER'\", \"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\"}",
+    "latency_ms": 9294,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5236,
+    "error": null
+   }
+  },
+  "q-garage-3": {
+   "sha256": "27f8f946e43120646a0f9dc759f19e09ea31bfc9d86123da8a34a07a2b4dd5fd",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"The parking garage appears empty with parked vehicles and safety cones.\"}",
+    "latency_ms": 9804,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"The photo shows an indoor parking garage with vehicles, cones, pipes, and ceiling features.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 9719,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5311,
+    "error": null
+   }
+  },
+  "q-garage-5": {
+   "sha256": "cbe1fafbb8182d69a27113f4303256e3219466c3bb9834d6f7ac00cd4afff9ef",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Blocked parking spots restrict access, potentially hindering evacuation efforts.\"}",
+    "latency_ms": 8814,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A parking garage with multiple parked cars.\", \"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8410,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": true}",
+    "latency_ms": 5160,
+    "error": null
+   }
+  },
+  "q-gauge-1": {
+   "sha256": "489e70b8eb3ce3e5502751cb71c1a2b1aae3a23579a05a37a99dcc4b687a34b8",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_gauge\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"The extinguisher gauge reads 300 PSI, within the green range indicating proper pressure.\"}",
+    "latency_ms": 9515,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Fire extinguisher pressure gauge showing 195 PSI which is outside the green range (300 PSI).\",\"item\":\"extinguisher_gauge\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 9151,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5163,
+    "error": null
+   }
+  },
+  "q-gauge-3": {
+   "sha256": "288de5f118cbb62fbae69f0a25fba4dc3c6379f593de85ecf357f0d053ec8d1c",
+   "a": {
+    "raw": "{\"item\": \"drain\",\"status\": \"problem\",\"risk\": \"medium\",\"note\": \"A large metal cabinet is blocking a significant portion of the floor drain.\"}",
+    "latency_ms": 8798,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"The photo shows a maintenance area with HVAC equipment and various tools.\", \"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8846,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5173,
+    "error": null
+   }
+  },
+  "q-passage-1": {
+   "sha256": "1f12c8f5d5c3c4a32f5f4ac3370dec4fdf29e98a722e4c635161ea06db43b681",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Motorcycles and other items impede passage through the corridor, potentially blocking evacuation.\"}",
+    "latency_ms": 9074,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A motorcycle is parked in a corridor.\", \"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8332,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": true, \"plate\": true}",
+    "latency_ms": 5182,
+    "error": null
+   }
+  },
+  "q2-crack-3": {
+   "sha256": "2192793281543fd99b153522f7403be5469938e708a80bb7c73402990d5b34c6",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A significant crack runs vertically through the wall, indicating structural damage.\"}",
+    "latency_ms": 9036,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Significant crack running vertically through the wall and adjacent to the floor slab.\", \"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8780,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5125,
+    "error": null
+   }
+  },
+  "q2-crack-5": {
+   "sha256": "7315606da0294b0950e838de4e790841789d70dc9175a6695c07c328b4540df7",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack is visible running vertically across the concrete surface, indicating potential structural damage.\"}",
+    "latency_ms": 9209,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Crack in concrete surface\",\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 7773,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5405,
+    "error": null
+   }
+  },
+  "q2-drain-6": {
+   "sha256": "6b8db94766bc06a16d2e6ba0731e0fa93fbea9218633a4a1ebbf67c3216276ce",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Drain is clogged with debris, obstructing water flow and potentially posing a hazard.\"}",
+    "latency_ms": 9410,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Close-up of a clogged floor drain with debris.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8796,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5103,
+    "error": null
+   }
+  },
+  "q2-leak-2": {
+   "sha256": "3a198f2c6ccde62c3a298c5afb4d98dd22b67c344fb74a621b1144d67711d75e",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Large water stains are visible on the brick wall above the window.\"}",
+    "latency_ms": 9226,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Water stain on brick wall\",\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 7922,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5208,
+    "error": null
+   }
+  },
+  "q2-leak-7": {
+   "sha256": "7afa8080daa7ddf389ae842ca52537fef32ed5f05aa3d6fd125ea0436f2c4519",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Snow/ice melt drips from the brick wall, indicating a water leak issue.\"}",
+    "latency_ms": 9391,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Icicles hanging from a brick wall, possibly indicating water damage or freeze-thaw cycle.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 9301,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5151,
+    "error": null
+   }
+  },
+  "q2-leak-8": {
+   "sha256": "079b4de9767cacabd68eb5d0dcd771b5c96f59b600438fd43cd7b3e212d75181",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Significant water dripping down the concrete structure indicates a potential leak issue.\"}",
+    "latency_ms": 9164,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Water dripping from a horizontal seam on a concrete structure.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8700,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5143,
+    "error": null
+   }
+  }
+ }
+}

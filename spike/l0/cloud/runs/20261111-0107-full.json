@@ -1,0 +1,112 @@
+{
+ "mode": "full",
+ "rc": 0,
+ "stdout_tail": "{\"out\":\"/work/spike/l0/results/l0-modal-20261111-0100.json\",\"verdict\":\"partial\",\"reason\":\"availability downloadable -> available, 응답 7/10\",\"summary\":{\"images\":10,\"responded\":7,\"label_match\":{\"item\":5,\"status\":6,\"risk\":4,\"note\":\"우리 라벨과 맞은 수. 시범 참고용, 증거 아님\"},\"latency_ms\":{\"median\":9968,\"p90\":12081,\"max\":13449},\"agree_ab\":null,\"memory_free_pct_min\":90}}\n",
+ "wall_s": 413,
+ "env_before": {
+  "at_utc": "2026-11-10T16:00:24Z",
+  "os_cpu_count": 4,
+  "sched_affinity": 4,
+  "cpuinfo_processors": 4,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       25165824 kB",
+   "MemFree:        25110452 kB",
+   "MemAvailable:   25110452 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks    Used    Available Use% Mounted on\nnone           549755813888 5808128 549750005760   1% /\nnone           549755813888 5808128 549750005760   1% /\nnone           549755813888 5808128 549750005760   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.195885] Feeding the init monster...\n[    0.546581] Verifying that no non-zero bytes made their way into /dev/zero...\n[    0.767069] Rewriting operating system in Javascript...\n[    1.060939] Searching for socket adapter...\n[    1.064010] DeFUSEing fork bombs...\n[    1.459872] Constructing home...\n[    1.695839] Creating cloned children...\n[    2.184067] Recruiting cron-ies...\n[    2.495875] Singleplexing /dev/ptmx...\n[    2.962520] Asking an AI agent to fix the bugs...\n[    3.106611] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "eu-west",
+  "modal_cloud": "CLOUD_PROVIDER_AZURE"
+ },
+ "env_after": {
+  "at_utc": "2026-11-10T16:07:17Z",
+  "os_cpu_count": 4,
+  "sched_affinity": 4,
+  "cpuinfo_processors": 4,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       25165824 kB",
+   "MemFree:        24102184 kB",
+   "MemAvailable:   24102184 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks       Used    Available Use% Mounted on\nnone           549755813888 4634996736 545120817152   1% /\nnone           549755813888 4634996736 545120817152   1% /\nnone           549755813888 4634996736 545120817152   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.195885] Feeding the init monster...\n[    0.546581] Verifying that no non-zero bytes made their way into /dev/zero...\n[    0.767069] Rewriting operating system in Javascript...\n[    1.060939] Searching for socket adapter...\n[    1.064010] DeFUSEing fork bombs...\n[    1.459872] Constructing home...\n[    1.695839] Creating cloned children...\n[    2.184067] Recruiting cron-ies...\n[    2.495875] Singleplexing /dev/ptmx...\n[    2.962520] Asking an AI agent to fix the bugs...\n[    3.106611] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "eu-west",
+  "modal_cloud": "CLOUD_PROVIDER_AZURE"
+ },
+ "chrome_left_after_probe": "",
+ "chrome_rss": {
+  "max_mb": 10097,
+  "timeline": [
+   {
+    "t_s": 10,
+    "chrome_rss_mb": 5431
+   },
+   {
+    "t_s": 70,
+    "chrome_rss_mb": 4254
+   },
+   {
+    "t_s": 130,
+    "chrome_rss_mb": 4264
+   },
+   {
+    "t_s": 190,
+    "chrome_rss_mb": 4261
+   },
+   {
+    "t_s": 250,
+    "chrome_rss_mb": 4262
+   },
+   {
+    "t_s": 310,
+    "chrome_rss_mb": 10041
+   },
+   {
+    "t_s": 371,
+    "chrome_rss_mb": 7185
+   }
+  ],
+  "how": "ps rss 합, 10초 간격(표는 60초마다)"
+ },
+ "spec": {
+  "cpu_request": [
+   4.0,
+   4.0
+  ],
+  "memory_mib": [
+   16384,
+   24576
+  ],
+  "timeout_s": 7200,
+  "chrome_args": [
+   "--no-sandbox",
+   "--disable-dev-shm-usage",
+   "--ozone-platform=x11"
+  ],
+  "chrome_deb": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
+  "node": "v24.15.0"
+ },
+ "saved": [
+  "/Users/g1mn/work/firebase-2026/spike/l0/results/l0-modal-20261111-0100.json"
+ ]
+}

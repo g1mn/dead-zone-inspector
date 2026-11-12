@@ -1,0 +1,27 @@
+✓ Initialized. View run at 
+https://modal.com/apps/g1mn/main/ap-KL6lvep54WILC9HIjFn7XZ
+✓ Created objects.
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/cloud/modal_l0.py
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/probe.mjs
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/images/public-cc
+└── ✓ Created Function probe.
+run: node /work/spike/l0/probe.mjs --tag modal --out /work/spike/l0/results --chrome-arg --no-sandbox --chrome-arg --disable-dev-shm-usage --chrome-arg --ozone-platform=x11 --images /work/spike/l0/images/public-cc --download-timeout-min 35 --prompt-timeout-s 400 --retry-errors 2 --session-mode fresh-drop --chrome-log /work/chrome.log --chrome-arg --enable-logging=stderr --chrome-arg --v=0
+  내려받는 중 2s 3%
+  내려받는 중 62s 84%
+  leak-1.jpg: drain/problem/medium 10386ms tries 1
+  leak-2.jpg: water_leak/problem/medium 9805ms tries 1
+  crack-1.jpg: crack/problem/medium 8758ms tries 1
+  crack-2.jpg: crack/problem/medium 8747ms tries 1
+  blocked-1.jpg: passage/problem/high 8477ms tries 1
+  blocked-2.jpg: passage/ok/low 7399ms tries 1
+  propped-1.jpg: passage/problem/high 7752ms tries 1
+  propped-2.jpg: passage/problem/medium 9555ms tries 1
+  ext-blocked-1.jpg: extinguisher_access/problem/high 8142ms tries 1
+  ext-blocked-2.jpg: extinguisher_access/problem/high 9416ms tries 1
+{"mode": "diag2", "rc": 0, "wall_s": 201, "saved": ["/Users/g1mn/work/firebase-2026/spike/l0/results/l0-modal-20261111-0554.json"], "verdicts": {"l0-modal-20261111-0554.json": "pass"}}
+Stopping app - local entrypoint completed.
+Runner terminated.
+[modal-client] 2026-11-11T05:57:32+0900 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/g1mn/main/ap-KL6lvep54WILC9HIjFn7XZ
+exit 0

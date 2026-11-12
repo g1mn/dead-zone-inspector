@@ -1,0 +1,416 @@
+{
+ "schema": "dzi-video-render/1",
+ "mode": "placeholder",
+ "only": null,
+ "rendered_at": "2026-11-11T15:16:32+0000",
+ "host": "devbase",
+ "out": "out/placeholder.mp4",
+ "planned_total_s": 160.0,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "start": 0.0,
+   "dur": 10.0
+  },
+  {
+   "id": "s02_problem",
+   "start": 10.0,
+   "dur": 12.0
+  },
+  {
+   "id": "s03_device",
+   "start": 22.0,
+   "dur": 18.0
+  },
+  {
+   "id": "s04_router",
+   "start": 40.0,
+   "dur": 20.0
+  },
+  {
+   "id": "s05_text_only",
+   "start": 60.0,
+   "dur": 13.0
+  },
+  {
+   "id": "s06_offline",
+   "start": 73.0,
+   "dur": 15.0
+  },
+  {
+   "id": "s07_bench",
+   "start": 88.0,
+   "dur": 24.0
+  },
+  {
+   "id": "s08_walk",
+   "start": 112.0,
+   "dur": 12.0
+  },
+  {
+   "id": "s09_report",
+   "start": 124.0,
+   "dur": 12.0
+  },
+  {
+   "id": "s10_why_hybrid",
+   "start": 136.0,
+   "dur": 15.0
+  },
+  {
+   "id": "s11_end",
+   "start": 151.0,
+   "dur": 9.0
+  }
+ ],
+ "segment_render": [
+  {
+   "id": "s01_hook",
+   "dur": 10.0,
+   "wall_s": 19.5,
+   "zoom": true
+  },
+  {
+   "id": "s02_problem",
+   "dur": 12.0,
+   "wall_s": 24.6,
+   "zoom": true
+  },
+  {
+   "id": "s03_device",
+   "dur": 18.0,
+   "wall_s": 33.9,
+   "zoom": true
+  },
+  {
+   "id": "s04_router",
+   "dur": 20.0,
+   "wall_s": 36.1,
+   "zoom": true
+  },
+  {
+   "id": "s05_text_only",
+   "dur": 13.0,
+   "wall_s": 24.0,
+   "zoom": true
+  },
+  {
+   "id": "s06_offline",
+   "dur": 15.0,
+   "wall_s": 28.5,
+   "zoom": true
+  },
+  {
+   "id": "s07_bench",
+   "dur": 24.0,
+   "wall_s": 44.6,
+   "zoom": true
+  },
+  {
+   "id": "s08_walk",
+   "dur": 12.0,
+   "wall_s": 12.1,
+   "zoom": false
+  },
+  {
+   "id": "s09_report",
+   "dur": 12.0,
+   "wall_s": 22.4,
+   "zoom": true
+  },
+  {
+   "id": "s10_why_hybrid",
+   "dur": 15.0,
+   "wall_s": 30.3,
+   "zoom": true
+  },
+  {
+   "id": "s11_end",
+   "dur": 9.0,
+   "wall_s": 9.3,
+   "zoom": false
+  }
+ ],
+ "narration": [
+  {
+   "id": "L1",
+   "scene": "s01_hook",
+   "start": 0.5,
+   "dur": 3.627
+  },
+  {
+   "id": "L2",
+   "scene": "s04_router",
+   "start": 40.6,
+   "dur": 5.227
+  },
+  {
+   "id": "L3",
+   "scene": "s05_text_only",
+   "start": 60.6,
+   "dur": 5.163
+  }
+ ],
+ "loudnorm": {
+  "pass1": {
+   "input_i": "-22.32",
+   "input_tp": "-5.06",
+   "input_lra": "7.70",
+   "input_thresh": "-32.71",
+   "output_i": "-16.36",
+   "output_tp": "-1.50",
+   "output_lra": "7.20",
+   "output_thresh": "-26.72",
+   "normalization_type": "dynamic",
+   "target_offset": "0.36"
+  }
+ },
+ "measured": {
+  "ffprobe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "h264",
+     "codec_type": "video",
+     "width": 1920,
+     "height": 1080,
+     "r_frame_rate": "30/1"
+    },
+    {
+     "codec_name": "aac",
+     "codec_type": "audio",
+     "sample_rate": "48000",
+     "channels": 2,
+     "r_frame_rate": "0/0"
+    }
+   ],
+   "format": {
+    "duration": "160.000000",
+    "size": "4285269",
+    "bit_rate": "214263"
+   }
+  },
+  "ebur128_integrated_lufs": "-16.1",
+  "ebur128_true_peak_dbfs": "-4.4"
+ },
+ "wall_s": 315.6,
+ "encoder": {
+  "preset": "veryfast",
+  "crf": 28,
+  "zoom_supersample": 2
+ },
+ "check_frames": [
+  "frame-00.5.jpg",
+  "frame-03.5.jpg",
+  "frame-06.5.jpg",
+  "frame-09.5.jpg",
+  "sheet-5s.jpg"
+ ],
+ "text_fit": [
+  {
+   "where": "s01_hook.what",
+   "size": 34,
+   "lines": 1,
+   "width": 1522,
+   "max": 1600
+  },
+  {
+   "where": "s01_hook.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 135,
+   "max": 896
+  },
+  {
+   "where": "s01_hook.result",
+   "size": 46,
+   "lines": 1,
+   "width": 1247,
+   "max": 1752
+  },
+  {
+   "where": "s01_hook.number",
+   "size": 40,
+   "lines": 2,
+   "width": 1366,
+   "max": 1756
+  },
+  {
+   "where": "s02_problem.what",
+   "size": 40,
+   "lines": 1,
+   "width": 1514,
+   "max": 1600
+  },
+  {
+   "where": "s02_problem.caption",
+   "size": 42,
+   "lines": 1,
+   "width": 1476,
+   "max": 1792
+  },
+  {
+   "where": "s03_device.what",
+   "size": 40,
+   "lines": 1,
+   "width": 1335,
+   "max": 1600
+  },
+  {
+   "where": "s03_device.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 313,
+   "max": 743
+  },
+  {
+   "where": "s03_device.result",
+   "size": 46,
+   "lines": 1,
+   "width": 1302,
+   "max": 1752
+  },
+  {
+   "where": "s04_router.what",
+   "size": 34,
+   "lines": 1,
+   "width": 1470,
+   "max": 1600
+  },
+  {
+   "where": "s04_router.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 307,
+   "max": 1280
+  },
+  {
+   "where": "s04_router.caption",
+   "size": 42,
+   "lines": 1,
+   "width": 1455,
+   "max": 1792
+  },
+  {
+   "where": "s05_text_only.what",
+   "size": 32,
+   "lines": 1,
+   "width": 1527,
+   "max": 1600
+  },
+  {
+   "where": "s05_text_only.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 527,
+   "max": 800
+  },
+  {
+   "where": "s05_text_only.result",
+   "size": 46,
+   "lines": 1,
+   "width": 1192,
+   "max": 1752
+  },
+  {
+   "where": "s06_offline.what",
+   "size": 40,
+   "lines": 1,
+   "width": 1413,
+   "max": 1600
+  },
+  {
+   "where": "s06_offline.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 111,
+   "max": 666
+  },
+  {
+   "where": "s06_offline.caption",
+   "size": 42,
+   "lines": 1,
+   "width": 1427,
+   "max": 1792
+  },
+  {
+   "where": "s07_bench.what",
+   "size": 34,
+   "lines": 1,
+   "width": 1524,
+   "max": 1600
+  },
+  {
+   "where": "s07_bench.box0",
+   "size": 34,
+   "lines": 1,
+   "width": 109,
+   "max": 1703
+  },
+  {
+   "where": "s07_bench.number",
+   "size": 40,
+   "lines": 2,
+   "width": 1639,
+   "max": 1756
+  },
+  {
+   "where": "s08_walk.what",
+   "size": 40,
+   "lines": 1,
+   "width": 1208,
+   "max": 1600
+  },
+  {
+   "where": "s08_walk.number",
+   "size": 32,
+   "lines": 1,
+   "width": 1594,
+   "max": 1756
+  },
+  {
+   "where": "s09_report.what",
+   "size": 36,
+   "lines": 1,
+   "width": 1484,
+   "max": 1600
+  },
+  {
+   "where": "s09_report.caption",
+   "size": 40,
+   "lines": 1,
+   "width": 1703,
+   "max": 1792
+  },
+  {
+   "where": "s10_why_hybrid.what",
+   "size": 40,
+   "lines": 2,
+   "width": 1436,
+   "max": 1600
+  },
+  {
+   "where": "s10_why_hybrid.caption",
+   "size": 42,
+   "lines": 1,
+   "width": 1643,
+   "max": 1792
+  },
+  {
+   "where": "s11_end.what",
+   "size": 40,
+   "lines": 1,
+   "width": 1053,
+   "max": 1600
+  },
+  {
+   "where": "s11_end.caption",
+   "size": 42,
+   "lines": 1,
+   "width": 624,
+   "max": 1792
+  }
+ ],
+ "text_fit_warnings": 0
+}

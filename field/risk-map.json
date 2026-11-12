@@ -1,0 +1,14 @@
+{
+ "note": "문제 줄의 위험도 기본값(우리 기본값). 사진마다 판단하지 않고 항목으로 정한다. 근거: 피난·소방 설비를 막거나 못 쓰게 하는 항목은 high, 시설 상태 항목은 medium·low. FB05 criteria.md가 원문 기준으로 다른 등급을 정하면 이 파일을 고치고 pair·finalize를 다시 돌린다. 정상 줄은 none",
+ "levels": ["high", "medium", "low", "none"],
+ "risk_if_problem": {
+  "열어 고정한 방화문": "high",
+  "소화기 접근 막힘": "high",
+  "비상구·유도 표시 가림·훼손": "high",
+  "통로 적치": "high",
+  "소화기 압력계 범위": "high",
+  "균열": "medium",
+  "배수구 막힘": "medium",
+  "누수 얼룩": "low"
+ }
+}

@@ -1,0 +1,1269 @@
+
+ Prevent Gemini API abuse with Firebase App Check | Firebase AI Logic
+ Skip to main content
+ Build
+ Build
+ Get to market quickly and securely with products that can scale globally
+ Go to Build
+ Build Products
+ App Check
+ App Hosting
+ Authentication
+ Cloud Functions
+ Cloud Storage
+ SQL Connect
+ Extensions
+ Firestore
+ Hosting
+ Phone Number Verification
+ Realtime Database
+ Firebase AI Logic
+ Generative AI
+ Run
+ Run
+ Run your app with confidence and deliver the best experience for your users
+ Go to Run
+ Run Products
+ A/B Testing
+ App Distribution
+ Cloud Messaging
+ Crashlytics
+ Google Analytics
+ In-App Messaging
+ Performance Monitoring
+ Remote Config
+ Test Lab
+ Solutions
+ Pricing
+ Docs
+ Overview
+ Fundamentals
+ AI
+ Build
+ Run
+ Reference
+ Samples
+ Community
+ Learn
+ Stories
+ Support
+ /
+ English
+ Deutsch
+ Español – América Latina
+ Français
+ Indonesia
+ Italiano
+ Polski
+ Português – Brasil
+ Tiếng Việt
+ Türkçe
+ Русский
+ עברית
+ العربيّة
+ فارسی
+ हिंदी
+ বাংলা
+ ภาษาไทย
+ 中文 – 简体
+ 中文 – 繁體
+ 日本語
+ 한국어
+ Blog
+ Go to console
+ Sign in
+ Documentation
+ Firebase AI Logic
+ Overview
+ Fundamentals
+ Add Firebase - Apple platforms (iOS+)
+ Add Firebase - Android
+ Add Firebase - Web
+ Add Firebase - Flutter
+ Add Firebase - C++
+ Add Firebase - Unity
+ Add Firebase - Server environments
+ Manage Firebase projects
+ Supported platforms & frameworks
+ AI
+ Develop with AI assistance
+ Overview
+ Gemini in Firebase
+ Streamline development with an AI-powered assistant in Firebase interfaces and tools.
+ AI tools, skills, & MCP
+ Access agentive development tools, like our agent skills and MCP server.
+ Firebase Studio (deprecated)
+ Build and ship full-stack AI-infused apps right from your browser.
+ Build AI-powered apps
+ Firebase AI Logic
+ Build genAI features and securely access Gemini models directly from your mobile & web apps.
+ Build
+ Authentication
+ Simplify user authentication and sign-in on a secure, all-in-one identity platform.
+ Phone Number Verification
+ Obtain the phone number of a device directly from the carrier, without SMS.
+ App Check
+ Protect your backend resources from abuse and unauthorized access.
+ Security Rules
+ Define granular, server-enforced rules to protect your database and storage data.
+ SQL Connect
+ Build and scale your apps using a fully-managed PostgreSQL relational database service.
+ Firestore
+ Store and sync data using a scalable NoSQL cloud database with rich data models and queryability.
+ Realtime Database
+ Store and sync data in realtime with a NoSQL cloud database.
+ Storage
+ Store and serve content like images, audio, video with a secure cloud-hosted solution.
+ App Hosting
+ Deploy your modern, full-stack web apps with server-side rendering and AI features.
+ Hosting
+ Deploy your static and single-page web apps to a global CDN with a single command.
+ Cloud Functions
+ Run backend code in response to events without provisioning or managing a server.
+ Extensions (deprecated)
+ Deploy pre-built integrations and solutions for common tasks.
+ Emulator Suite
+ Test your app in real-world conditions without affecting live data.
+ Run
+ Test Lab (deprecated)
+ Test your Android and iOS apps on a wide range of real and virtual devices, all in the cloud.
+ App Distribution
+ Streamline delivery of pre-release Android and iOS apps to trusted testers.
+ Crashlytics
+ Track, prioritize, and fix app stability issues.
+ Performance Monitoring
+ Gain real-time insight into your app's performance and fix issues.
+ Remote Config
+ Instantly change your app's behavior and appearance, without publishing an update.
+ A/B Testing
+ Test variants to make data-driven decisions about changes, features, and campaigns.
+ Cloud Messaging
+ Send notifications and messages to your users on Android, iOS, and the Web.
+ In-App Messaging
+ Engage your active users with targeted, contextual messages within your app.
+ Google Analytics
+ Gain insights into user behavior, and optimize your app's marketing and performance.
+ Google AdMob
+ Monetize your app, gain user insights, and tailor the ad experience.
+ Google Ads
+ Run smarter campaigns, find high-value users, and measure in-app conversions.
+ Reference
+ Samples
+ Build
+ More
+ Run
+ More
+ Solutions
+ Pricing
+ Docs
+ More
+ Overview
+ Fundamentals
+ More
+ AI
+ More
+ Build
+ More
+ Run
+ More
+ Reference
+ Samples
+ Community
+ More
+ Support
+ Blog
+ Go to console
+ Overview
+ Develop with AI assistance
+ Develop with AI assistance
+ Gemini in Firebase
+Introduction
+Set up Gemini in Firebase
+Try Gemini in the Firebase console
+ AI tools and integrations
+Firebase agent skills
+Firebase MCP server
+Integrate Firebase services using AI assistance
+Google AI Studio integration
+ Prompts
+Overview
+Set up a backend
+Write security rules
+Add AI features
+Deploy to hosting
+Prioritize & fix issues
+ Firebase Studio
+Firebase Studio sunset and project migration
+Introduction
+Get started
+Get started with an existing project
+Get started with the App Prototyping agent
+Get started with a template
+Firebase Studio pricing, quotas, and limits
+ AI assistance in Firebase Studio
+Introduction
+Get assistance from Gemini
+Configure Gemini assistance
+Effective prompting
+Connect to MCP servers
+ Preview, publish, and monitor
+Preview web and Android apps
+Publish apps
+Monitor and protect web apps
+Upload your app to GitHub
+ Optimize your Firebase Studio workspace
+About Firebase Studio workspaces
+Customize your Firebase Studio workspace
+Connect to a Firebase project
+Integrate with Google and Firebase services
+Create custom templates
+Create a shortcut to a predefined workspace
+Share your workspace
+Create a button to import code into Firebase Studio
+ Solutions
+Develop, publish, and monitor a full-stack web app
+Build an app with the Gemini API
+ Troubleshoot and debug
+Debug your app
+FAQ and troubleshooting
+ Reference
+dev.nix Reference
+Project IDX is now part of Firebase Studio
+Licensed software
+Connect with us
+ Build AI-powered apps
+ Firebase AI Logic
+Introduction
+Get started
+Models
+SDK reference docs
+ Security
+Security checklist
+Prevent abuse with App Check
+ Core capabilities
+Text
+Chat
+ Images
+Analyze images
+Generate & edit images (Nano Banana)
+Migrate from Imagen to Gemini
+ Video
+Analyze video
+ Audio
+Analyze audio
+Generate audio
+Generate speech (TTS)
+ Documents (PDFs)
+Analyze documents (PDFs)
+Structured output (JSON)
+Streaming responses
+ Specialized capabilities
+ Hybrid & on-device inference
+Overview
+ iOS+
+Get started
+Configuration options
+ Android
+Get started
+Configuration options
+Structured output (JSON)
+ Web
+Get started
+Configuration options
+Structured output (JSON)
+ Real-time bidirectional streaming (Live API)
+Get started
+Capabilities
+Configuration options
+Manage sessions
+Limits & specifications
+ Provide tools to the model
+Function calling
+Code execution
+URL context
+Grounding - Google Search
+Grounding - Google Maps
+ Control generation of responses
+Overview of options
+Prompt design
+Model configuration
+Thinking
+Safety settings
+System instructions
+ Get ready for production
+Production checklist
+Restrict requests to authenticated users
+Change model name remotely
+Locations
+Context caching
+Pricing
+Rate limits & quota
+Count tokens
+Monitor costs, usage, & metrics
+ Solutions
+Overview
+Include large files in requests with Cloud Storage
+ Store & access prompt templates on the server
+Get started
+Multi-turn interactions
+Format, syntax, & examples
+Best practices & considerations
+Manage templates
+Version with Remote Config
+Template-only mode
+Advanced workflows
+Dynamically update your app with Remote Config
+Run server-side scripts before & after requests
+ Access Gemini API via Apple's Foundation Models framework
+Get started
+Capabilities
+Config options
+Provide tools
+ Additional information
+Input file types & requirements
+ Migration guides
+Migrate from GA "Vertex AI in Firebase"
+Migrate from preview "Vertex AI in Firebase"
+Migrate from "Google AI client SDKs"
+Data governance & Responsible AI
+Cloud Audit Logging
+FAQ and troubleshooting
+Error codes
+Give feedback
+ Build
+ Go to Build
+ Build Products
+ App Check
+ App Hosting
+ Authentication
+ Cloud Functions
+ Cloud Storage
+ SQL Connect
+ Extensions
+ Firestore
+ Hosting
+ Phone Number Verification
+ Realtime Database
+ Firebase AI Logic
+ Generative AI
+ Run
+ Go to Run
+ Run Products
+ A/B Testing
+ App Distribution
+ Cloud Messaging
+ Crashlytics
+ Google Analytics
+ In-App Messaging
+ Performance Monitoring
+ Remote Config
+ Test Lab
+ Overview
+ Fundamentals
+ AI
+ Build
+ Run
+ Reference
+ Samples
+ Learn
+ Stories
+ Add Firebase - Apple platforms (iOS+)
+ Add Firebase - Android
+ Add Firebase - Web
+ Add Firebase - Flutter
+ Add Firebase - C++
+ Add Firebase - Unity
+ Add Firebase - Server environments
+ Manage Firebase projects
+ Supported platforms & frameworks
+ Develop with AI assistance
+ Overview
+ Gemini in Firebase
+ AI tools, skills, & MCP
+ Firebase Studio (deprecated)
+ Build AI-powered apps
+ Firebase AI Logic
+ Authentication
+ Phone Number Verification
+ App Check
+ Security Rules
+ SQL Connect
+ Firestore
+ Realtime Database
+ Storage
+ App Hosting
+ Hosting
+ Cloud Functions
+ Extensions (deprecated)
+ Emulator Suite
+ Test Lab (deprecated)
+ App Distribution
+ Crashlytics
+ Performance Monitoring
+ Remote Config
+ A/B Testing
+ Cloud Messaging
+ In-App Messaging
+ Google Analytics
+ Google AdMob
+ Google Ads
+ Starting November 2, 2026, Firebase App Check enforcement will be required to use Firebase AI Logic. Learn more. 
+ Model updates: 
+ Gemini 4 Argon is now available to use with
+ Firebase AI Logic!
+ Learn more.
+ Gemini 2.5 models are deprecated or shut down. For the
+ Agent Platform Gemini API, all general-use Gemini 2.5 models
+ have shut down. For the Gemini Developer API, starting
+ December 1, 2026, requests to the general-use
+ Gemini 2.5 Flash and Pro models will be automatically routed to newer
+ models (which may cause breaking changes;
+ learn more).
+ To avoid service disruptions, update to a newer model (like
+ gemini-4-argon,
+ gemini-3.8-flash,
+ gemini-3.5-flash-lite, or
+ gemini-nano-banana-2.1).
+ Learn more.
+ Firebase
+ Documentation
+ Firebase AI Logic
+ AI
+ Send feedback
+ Prevent Gemini API abuse with Firebase App Check
+ Stay organized with collections
+ Save and categorize content based on your preferences.
+When you call an API directly from a mobile or web app, the API is vulnerable to
+abuse by unauthorized clients. If you want to call the Gemini API directly
+from your mobile or web app, you need to help protect it from abuse by using
+Firebase AI Logic and
+enforcing Firebase App Check. When you enforce
+App Check, it will only allow incoming requests that are verified to be from
+your actual app and/or an untampered device.
+arrow_downward Jump to set up instructions 
+Firebase AI Logic provides a proxy gateway that lets you integrate with
+Firebase App Check and protect the Gemini API when it's called directly
+by your mobile and web apps. When App Check is enforced for
+Firebase AI Logic, it helps protect both the Gemini Developer API
+and the Agent Platform Gemini API (formerly Vertex AI).
+App Check for Firebase AI Logic also supports
+replay protection, which means an App Check token
+can only be used once.
+ It's critical that App Check is enforced as early as
+ possible — especially before you commit your app to a publicly
+ available source code control system, share your app, or make your app
+ publicly available.
+ Starting in early July 2026, during the setup workflow in the
+ Firebase console, Firebase automatically enforces App Check for
+ Firebase AI Logic.
+ If you had already set up Firebase AI Logic in your Firebase project
+ before early July 2026 (or App Check isn't enforced for some
+ other reason), then you can
+ enforce App Check
+ yourself. For an easier getting started experience or for local
+ development, you can enforce App Check and then set up the App Check
+ debug provider.
+ Starting November 2, 2026, Firebase App Check
+ enforcement will be required to use Firebase AI Logic.
+ Learn more.
+High-level summary of how App Check works
+With App Check, devices running your app use an app or device attestation
+provider that verifies one or both of the following:
+Requests originate from your authentic app
+Requests originate from an authentic, untampered device
+This attestation is attached to every request your app makes using a
+Firebase AI Logic SDK. When App Check is enforced, requests from clients
+without a valid attestation will be rejected, as will any request originating
+from an app or platform you haven't authorized.
+When setting up App Check, consider adding
+replay protection, which makes App Check tokens
+one-time-use only. This option offers enhanced protection beyond the baseline
+protection and lets you set an appropriate level of protection for your app and
+use cases.
+You can find detailed information about App Check in its
+documentation, including descriptions of attestation providers as well as any
+applicable quotas and limits.
+Set up App Check
+The following instructions are optimized for setting up Firebase App Check
+enforcement for Firebase AI Logic.
+Step 1: Enforce App Check
+Starting in early July 2026, during the guided setup workflow in the
+Firebase console, Firebase automatically enforces Firebase App Check
+for Firebase AI Logic to help protect the Gemini API.
+However, if you had already set up Firebase AI Logic in your Firebase
+project before early July 2026 (or App Check isn't enforced for some other
+reason), then you can enforce App Check yourself using the following
+instructions.
+Check if App Check is already enforced for Firebase AI Logic.
+In the Firebase console, go to the Security > App Check >
+APIs tab.
+Find the row for Firebase AI Logic. If it says Unenforced,
+then continue with the remainder of these instructions.
+Click the row for Firebase AI Logic, and you'll see metrics graphs.
+Below those graphs, click Set up.
+In the first screen of the dialog (Baseline protection), select
+Enforced, and then click Continue.
+In the next screen (Replay protection), select Disabled, and then
+click Continue.
+Note: Setting up replay protection
+requires that you've enabled limited-use tokens in your app. Once you've
+done that, you can come back later to the Firebase console and set up
+replay protection options.
+In the final screen, review the considerations for enforcing App Check
+to make sure that you're ready to enforce App Check. If you're ready,
+click Continue.
+You do not need to register your apps if you only want to enforce
+App Check and only use the debug provider with Firebase AI Logic
+in a pre-production app. However, when you're ready to release your app to
+end users, then you need to register your apps as part of setting up a
+production attestation provider (like App Attest, Play Integrity, or
+reCAPTCHA Enterprise).
+Step 2: Set up the debug provider for local development
+For local development, you can set up the App Check debug provider and
+still keep App Check enforced for Firebase AI Logic.
+Keep your debug token and debug build private.
+ Don't commit your debug token to a public repository, and don't ship your
+ debug token or debug build in production builds of your app.
+ Swift 
+Here's how to use the debug provider while running your app in a simulator
+interactively (for example, during local development):
+In your Xcode project, import FirebaseAppCheck and initialize
+App Check with the debug provider factory before you configure
+Firebase.
+import SwiftUI
+import FirebaseCore
+import FirebaseAppCheck
+@main
+struct YourApp: App {
+ init() {
+ let providerFactory = AppCheckDebugProviderFactory()
+ AppCheck.setAppCheckProviderFactory(providerFactory)
+ FirebaseApp.configure()
+ }
+ var body: some Scene {
+ WindowGroup {
+ NavigationView {
+ ContentView()
+ }
+ }
+ }
+}
+Obtain your debug token:
+Launch your app in the simulator or on your test device.
+Open the Xcode console and look for the App Check debug token.
+For example:
+<Warning> [AppCheckCore][I-GAC004001] App Check debug token: '123a4567-b89c-12d3-e456-789012345678'.
+Copy the token (for example, 123a4567-b89c-12d3-e456-789012345678).
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+ Kotlin 
+Here's how to use the debug provider while running your app in an emulator
+interactively (for example, during local development):
+In your debug build, configure App Check to use the debug provider
+factory:
+Firebase.initialize(context = this)
+Firebase.appCheck.installAppCheckProviderFactory(
+ DebugAppCheckProviderFactory.getInstance(),
+)MainActivity.kt
+Obtain your debug token:
+Run your app in the emulator or on your test device.
+Look for the App Check debug token in your logs. For example:
+D DebugAppCheckProvider: Enter this debug secret into the allow list
+in the Firebase Console for your project: 123a4567-b89c-12d3-e456-789012345678
+Copy the token (for example, 123a4567-b89c-12d3-e456-789012345678).
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+ Java 
+Here's how to use the debug provider while running your app in an emulator
+interactively (for example, during local development):
+In your debug build, configure App Check to use the debug provider
+factory:
+FirebaseApp.initializeApp(/*context=*/ this);
+FirebaseAppCheck firebaseAppCheck = FirebaseAppCheck.getInstance();
+firebaseAppCheck.installAppCheckProviderFactory(
+ DebugAppCheckProviderFactory.getInstance());MainActivity.java
+Obtain your debug token:
+Run your app in the emulator or on your test device.
+Look for the App Check debug token in your logs. For example:
+D DebugAppCheckProvider: Enter this debug secret into the allow list
+in the Firebase Console for your project: 123a4567-b89c-12d3-e456-789012345678
+Copy the token (for example, 123a4567-b89c-12d3-e456-789012345678).
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+ Web 
+Here's how to use the debug provider while running your app from localhost
+interactively (for example, during local development):
+Warning: Do not try to enable localhost debugging by adding
+localhost to the allowed domains for reCAPTCHA. Doing so would allow
+anyone to run your app from their local machines!
+In your debug build, enable debug mode by setting
+self.FIREBASE_APPCHECK_DEBUG_TOKEN to true before you initialize
+App Check. For example:
+self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+initializeAppCheck(app, { /* App Check options */ });
+Visit your web app locally and open the browser's developer tools. In the
+debug console, you'll see a debug token:
+AppCheck debug token: "123a4567-b89c-12d3-e456-789012345678".
+You will need to safelist it in the Firebase console for it to work.
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+ Dart 
+ iOS+ 
+Here's how to use the debug provider while running your app in a simulator
+interactively (for example, during local development):
+Activate App Check with the debug provider right after you've
+initialized your Firebase app:
+import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+// Import the firebase_app_check plugin
+import 'package:firebase_app_check/firebase_app_check.dart';
+Future<void> main() async {
+ WidgetsFlutterBinding.ensureInitialized();
+ await Firebase.initializeApp();
+ await FirebaseAppCheck.instance.activate(
+ // Set appleProvider to `AppleProvider.debug`
+ appleProvider: AppleProvider.debug,
+ );
+ runApp(App());
+}
+Enable debug logging in your Xcode project:
+Open Product > Scheme > Edit scheme.
+Select Run from the left menu, and then select the
+Arguments tab.
+In the Arguments Passed on Launch section, add
+-FIRDebugEnabled.
+Obtain your debug token:
+Open ios/Runner.xcworkspace with Xcode and run your app in the
+simulator or on your test device.
+Open the Xcode console and look for the App Check debug token.
+For example:
+<Warning> [AppCheckCore][I-GAC004001] App Check debug token: '123a4567-b89c-12d3-e456-789012345678'.
+Copy the token (for example,
+123a4567-b89c-12d3-e456-789012345678).
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+ Android 
+Here's how to use the debug provider while running your app in an emulator
+interactively (for example, during local development):
+Activate App Check with the debug provider right after you've
+initialized your Firebase app:
+import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+// Import the firebase_app_check plugin
+import 'package:firebase_app_check/firebase_app_check.dart';
+Future<void> main() async {
+ WidgetsFlutterBinding.ensureInitialized();
+ await Firebase.initializeApp();
+ await FirebaseAppCheck.instance.activate(
+ // Set androidProvider to `AndroidProvider.debug`
+ androidProvider: AndroidProvider.debug,
+ );
+ runApp(App());
+}
+Obtain your debug token:
+Run your app in the emulator or on your test device.
+Look for the App Check debug token in your logs. For example:
+D DebugAppCheckProvider: Enter this debug secret into the allow list
+in the Firebase Console for your project: 123a4567-b89c-12d3-e456-789012345678
+Copy the token (for example,
+123a4567-b89c-12d3-e456-789012345678).
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+ Web 
+Here's how to use the debug provider while running your app from
+localhost interactively (for example, during local development):
+Warning: Do not try to enable localhost debugging by adding
+localhost to the allowed domains for reCAPTCHA. Doing so would allow
+anyone to run your app from their local machines!
+In the file web/index.html, enable debug mode by setting
+self.FIREBASE_APPCHECK_DEBUG_TOKEN to true:
+<body>
+ <script>
+ self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+ </script>
+ ...
+</body>
+Run your web app locally and open the browser's developer tools. In
+the debug console, you'll see a debug token:
+AppCheck debug token: "123a4567-b89c-12d3-e456-789012345678".
+You will need to safelist it in the Firebase console for it to work.
+This token is stored locally in your browser and will be used whenever
+you use your app in the same browser on the same machine. If you want
+to use the token in another browser or on another machine, set
+self.FIREBASE_APPCHECK_DEBUG_TOKEN to the token string instead of
+true.
+Register your debug token with App Check:
+In the Firebase console, go to the
+Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to register your debug token.
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+ Unity 
+Here's how to use the debug provider while running your app in an emulator
+interactively (for example, during local development):
+In the Firebase console, create a debug token:
+In the Firebase console, go to the Security > App Check >
+Apps tab.
+Find your app, click the overflow menu
+(more_vert), and then select
+Manage debug tokens.
+Follow the on-screen instructions to create a new debug token.
+In your app's initialization code, add the following:
+using Firebase.AppCheck;
+void InitializeFirebase() {
+ // Configure the Debug Provider factory with your debug token.
+ DebugAppCheckProviderFactory.Instance.SetDebugToken("YOUR_DEBUG_TOKEN");
+ // Set App Check to use the debug provider factory
+ FirebaseAppCheck.SetAppCheckProviderFactory(
+ DebugAppCheckProviderFactory.Instance);
+ // Proceed to initialize Firebase as normal
+}
+For details about the debug provider (including how to get a new debug token),
+see the
+official App Check docs.
+Step 3: Set up App Check for end-users and production
+When you're ready to release your app to end-users, then you need to register
+your apps and set up a production attestation provider (like App Attest, Play
+Integrity, or reCAPTCHA Enterprise).
+Choose a production attestation provider, and follow the implementation
+instructions at the following links:
+Apple platforms:
+DeviceCheck
+or
+App Attest
+or
+reCAPTCHA Enterprise
+Android:
+Play Integrity
+or
+reCAPTCHA Enterprise
+Web:
+reCAPTCHA Enterprise
+Flutter: Supports
+all the providers above,
+including
+reCAPTCHA Enterprise
+If you're using older plugin versions, see the
+note about special instantiation below
+for Flutter and App Check.
+Unity: Supports
+all the providers above
+(support for reCAPTCHA Enterprise is coming soon)
+Note that if none of these attestation providers are sufficient for your
+needs, then you can
+implement a custom provider that uses
+either a third-party attestation provider or your own attestation
+techniques.
+(Recommended)
+Enhance protection by adding replay protection,
+which means an App Check token can only be used once.
+ Special instantiation required for Flutter if using older plugin versions
+ Click your Gemini API provider to view provider-specific content
+ and code on this page.
+ Gemini Developer API
+ Vertex AI Gemini API
+This special instantiation is only required if your app uses the Flutter plugin
+firebase_ai v3.11.0 or lower (BoM v4.12.0 or lower). If your app uses a newer
+version of the plugin, this special instantiation isn't needed.
+Note: Firebase recommends using the
+latest versions of SDKs, plugins, and tools
+so that you have access to the latest features, bug fixes, etc.
+If you enforce App Check, then in Flutter apps that use older plugin
+versions, you need to explicitly pass in App Check during instantiation,
+like so:
+// ...
+// During instantiation, enable usage of limited-use tokens
+final ai = await FirebaseAI.googleAI(
+ // For Flutter plugin v3.11.0 or lower (BoM v4.12.0 or lower), pass in App Check explicitly.
+ appCheck: FirebaseAppCheck.instance,
+ useLimitedUseAppCheckTokens: true,
+);
+// ...
+Enhance protection by adding replay protection
+ We recommend using the latest SDK versions, but
+ make sure you're using at minimum one of these versions to use
+ replay protection:
+ Apple platforms v12.2.0+ |
+ Android BoM v34.14.0+ (App Check v19.1.0+) |
+ Web v12.14.0+ |
+ Flutter v4.15.0+ (App Check v4.10.0+) |
+ Unity v13.12.0+
+By default, App Check uses session tokens which have a configurable
+time to live (TTL) between 30 minutes and 7 days.
+These session tokens are cached by the App Check SDK, are sent along with
+requests from your app, and can be re-used until their TTL expires. Using
+session tokens is considered baseline protection.
+However, you can enhance protection beyond this baseline protection by enforcing
+replay protection, which uses limited-use tokens instead. When replay
+protection is enforced, the following happens:
+App Check will block requests to Firebase AI Logic that use
+session tokens. Instead, App Check will only allow a request to
+Firebase AI Logic if it uses a newly-minted limited-use token.
+After the limited-use token is verified, the token is consumed so that it can
+be used only once, which prevents replay attacks.
+The App Check SDK generates a new limited-use token for each request.
+Note that this process can impact your requests by adding some latency and
+sometimes cost (depending on your attestation provider).
+Set up and enforce replay protection
+ Click your Gemini API provider to view provider-specific content
+ and code on this page.
+ Gemini Developer API
+ Agent Platform Gemini API
+Here's how to set up and enforce replay protection:
+If you haven't already,
+set up App Check by
+following the instructions earlier on this page.
+Enable usage of limited-use tokens.
+In your app during instantiation, set the useLimitedUseAppCheckTokens
+parameter to true:
+ Swift 
+// ...
+// During instantiation, enable usage of limited-use tokens.
+let ai = FirebaseAI.firebaseAI(
+ backend: .googleAI(),
+ useLimitedUseAppCheckTokens: true
+)
+// ...
+ Kotlin 
+// ...
+// During instantiation, enable usage of limited-use tokens.
+val ai = Firebase.ai(
+ backend = GenerativeBackend.googleAI(),
+ useLimitedUseAppCheckTokens = true
+)
+// ...
+ Java 
+// ...
+// During instantiation, enable usage of limited-use tokens.
+FirebaseAI ai = FirebaseAI.getInstance(
+ /* backend: */ GenerativeBackend.googleAI(),
+ /* useLimitedUseAppCheckTokens: */ true
+);
+// ...
+ Web 
+// ...
+// During instantiation, enable usage of limited-use tokens.
+const ai = getAI(firebaseApp, {
+ backend: new GoogleAIBackend(),
+ useLimitedUseAppCheckTokens: true
+});
+// ...
+ Dart 
+// ...
+// During instantiation, enable usage of limited-use tokens
+final ai = await FirebaseAI.googleAI(
+ useLimitedUseAppCheckTokens: true,
+);
+// ...
+ Unity 
+// ...
+// During instantiation, enable usage of limited-use tokens
+var ai = FirebaseAI.GetInstance(
+ useLimitedUseAppCheckTokens: true
+);
+// ...
+Note: Consider setting up limited-use tokens to be a
+Firebase Remote Config parameter so that you can control its setting
+remotely rather than having it hard-coded in your app. Learn more about
+using Remote Config.
+Enforce replay protection.
+In your app's codebase, make sure that you've enabled usage of
+limited-use tokens (see previous step).
+In the Firebase console, go to Security >
+App Check.
+Expand the metrics view for Firebase AI Logic.
+Make sure Baseline protection is Enforced, and then click
+Continue.
+For replay protection, choose either Unenforced (monitoring only)
+or Enforced.
+Consider the following to decide when to enforce replay protection:
+Monitoring your requests is recommended if a substantial number of
+your users are likely using earlier versions of your app without
+usage of limited-use tokens enabled. If you enforce replay
+protection immediately, requests from those users will be blocked.
+You can specifically monitor the Unverified: Reused token
+metric, which is the number of requests that have a token which has
+already been used in a previous request. Monitor this metric in the
+Firebase console (go to the Security > App Check >
+APIs tab).
+If a significant portion of recent requests are in this category,
+you can avoid disrupting users and consider waiting to enforce
+replay protection until more users have updated to a version of your
+app that uses limited-use tokens.
+Note: Be aware of the following if you
+ only enable usage of limited-use tokens, and you do
+ not enforce replay protection:
+ Limited-use tokens have a TTL of only 5 minutes, and the TTL
+ isn't adjustable (unlike session tokens). When replay protection isn't
+ enforced, limited-use tokens are similar to session tokens in that
+ they can be re-used until their TTL expires.
+ Even though limited-use tokens are valid for 5 minutes, the
+ SDK will still generate a new token for each request. Also, the
+ SDKs do not cache limited-use tokens.
+ When replay protection isn't enforced, App Check will
+ not block requests to Firebase AI Logic that use
+ valid session tokens.
+Understand how Firebase AI Logic integrates with App Check
+To use the Firebase AI Logic SDKs, the
+Firebase AI Logic API (firebasevertexai.googleapis.com) 
+must be enabled in your Firebase project. This is because requests made by the
+Firebase AI Logic SDKs are first sent to the Firebase AI Logic
+server, which acts as a proxy gateway where Firebase App Check verification
+takes place before the request is allowed to proceed to the Gemini API and
+access the Gemini models.
+FAQ and troubleshooting
+Find additional
+FAQ and troubleshooting or
+error codes related to Firebase AI Logic.
+ Do I need App Check enforced for all versions of my app?
+App Check needs to be enforced for all versions of your app that use
+Firebase AI Logic.
+It's critical that App Check is enforced as early as possible — especially
+before you commit your app to a publicly available source code control system,
+share your app, or make your app publicly available.
+If you implement App Check in your app's codebase right away, then all your
+app versions can send valid App Check tokens. A request that doesn't send a
+valid token is considered unverified and will be blocked when App Check is
+enforced.
+If you've already released a version of your app to end-users that does not
+have App Check implemented, see the FAQ about how to
+implement and enforce App Check for an already released app.
+ How do I implement and enforce App Check for an app that's already released?
+For app versions that don't have App Check implemented, requests to
+Firebase AI Logic from those versions don't have valid App Check tokens
+and are considered unverified. These requests will be blocked when App Check
+is enforced for Firebase AI Logic.
+Warning: Starting November 2, 2026, App Check enforcement
+for Firebase AI Logic will be required.
+On this date, we'll automatically enforce App Check for
+Firebase AI Logic. Note that you can temporarily delay auto-enforcement
+until January 21, 2027 (learn how to delay
+auto-enforcement in the instructions below).
+If you have end-users on app versions that don't have App Check
+implemented, then requests from those users will be blocked starting
+November 2, 2026. Thus, it's critical that you migrate these
+end-users to app versions with App Check implemented as soon as possible.
+Learn more about this requirement.
+The following instructions help you migrate your app so that you can enforce
+App Check in a way that avoids service disruptions for an already released
+app that doesn't have App Check.
+Delay automatic enforcement of App Check for Firebase AI Logic:
+In the Firebase console, go to the Security > App Check >
+APIs tab.
+Find the row for Firebase AI Logic.
+At the end of the row, find the Enforces: date picker with its
+editEdit icon.
+Select the date that you want App Check to be automatically
+enforced for Firebase AI Logic.
+The last possible date is January 21, 2027.
+After that date, you can't delay auto-enforcement of App Check for
+Firebase AI Logic.
+Click Save.
+Warning: Be aware that if you delay auto-enforcement and choose not to
+enforce App Check for Firebase AI Logic, then access to the
+Gemini API is vulnerable to abuse. Also, this delay is only temporary —
+after January 21, 2027, delaying auto-enforcement
+of App Check for Firebase AI Logic won't be possible.
+Implement a production attestation provider in your app as soon as
+possible.
+Apple platforms:
+DeviceCheck
+or
+App Attest
+or
+reCAPTCHA Enterprise
+Android:
+Play Integrity
+or
+reCAPTCHA Enterprise
+Web:
+reCAPTCHA Enterprise
+Flutter: Supports
+all the providers above,
+including
+reCAPTCHA Enterprise
+Unity: Supports
+all the providers above
+(support for reCAPTCHA Enterprise is coming soon)
+Note: When you implement App Check, consider enabling usage of
+limited-use tokens so that you have the option later of
+enhanced protection using replay protection,
+which means an App Check token can only be used once.
+Monitor the requests from your app to
+help you decide when it's safe to enforce App Check.
+For example, if almost all of the recent requests are from verified clients,
+then you should consider enforcing App Check.
+Enforce App Check for Firebase AI Logic.
+Warning: If you haven't enforced App Check for Firebase AI Logic by
+November 2, 2026, it will be automatically enforced.
+Learn more.
+For local development when App Check is enforced, you can
+set up the App Check debug provider
+and still keep App Check enforced for Firebase AI Logic.
+ 403 error: PERMISSION_DENIED: To access this model, you must enforce Firebase App Check. Learn more: https://firebase.google.com/docs/ai-logic/app-check
+If you receive a 403 - PERMISSION_DENIED error that says
+To access this model, you must enforce Firebase App Check. Learn more: https://firebase.google.com/docs/ai-logic/app-check,
+it means that your request doesn't have a valid App Check token and you're
+attempting to access a model that's commonly abused.
+Some generative models have been identified as common for malicious actors to
+abuse.
+Because you don't have App Check enforced for Firebase AI Logic, your
+project is vulnerable to abuse of these models. To help protect our developers,
+Firebase blocks access to these models unless the request includes a valid
+App Check token (meaning App Check is enforced for
+Firebase AI Logic).
+Warning: Starting November 2, 2026, Firebase App Check
+enforcement will be required to use Firebase AI Logic.
+Learn more.
+If you want to access the model that returned the error, do the following:
+Set up App Check for Firebase AI Logic.
+For local development, make sure that you set up the
+App Check debug provider.
+Enforcing App Check is critical to help protect the Gemini API and
+Gemini models from abuse, and its enforcement is required to clear
+this error.
+Resend the request from your app to Firebase AI Logic.
+This request will send along a valid App Check token, and you'll no
+longer get this 403 - PERMISSION_DENIED error.
+Before you release your app to end-users, you need to
+set up a production attestation provider
+(like App Attest, Play Integrity, or reCAPTCHA Enterprise) so that
+your end-users can access your AI feature when App Check is enforced.
+ 403 error: PERMISSION_DENIED: Firebase AI Logic has been deactivated in this project. To resume using Firebase AI Logic, you must enforce Firebase App Check. Learn more: https://firebase.google.com/docs/ai-logic/app-check
+If you receive a 403 - PERMISSION_DENIED error that says
+Firebase AI Logic has been deactivated in this project. To resume using
+Firebase AI Logic, you must enforce Firebase App Check. Learn more:
+https://firebase.google.com/docs/ai-logic/app-check,
+it means that your Firebase project has been identified as inactive and you
+don't have App Check enforced for Firebase AI Logic.
+"Inactive projects" are those that have Firebase AI Logic enabled, but don't
+have any recent usage of Firebase AI Logic.
+Because you don't have App Check enforced for Firebase AI Logic, your
+project is vulnerable to abuse of the Gemini API. To help protect your
+project, Firebase deactivated usage of Firebase AI Logic until you enforce
+App Check for Firebase AI Logic.
+Warning: Starting November 2, 2026, Firebase App Check
+enforcement will be required to use Firebase AI Logic.
+Learn more.
+When you're ready to start using Firebase AI Logic again, do the
+following:
+Set up App Check for Firebase AI Logic.
+For local development, make sure that you set up the
+App Check debug provider.
+Enforcing App Check is critical to help protect the Gemini API and
+Gemini models from abuse, and its enforcement is required to clear
+this error.
+Resend the request from your app to Firebase AI Logic.
+This request will send along a valid App Check token, and you'll no
+longer get this 403 - PERMISSION_DENIED error.
+If you already enforce App Check and still get this error, check
+whether replay protection is
+turned on for Firebase AI Logic (including in "Monitor only" mode).
+When replay protection is on, only limited-use tokens count as verified
+for Firebase AI Logic; regular session tokens don't clear this error.
+Either
+enable limited-use tokens in your app,
+or turn replay protection off for Firebase AI Logic, resend a request,
+and wait about a day before turning replay protection back on (project
+activity is re-evaluated daily).
+Before you release your app to end-users, you need to
+set up a production attestation provider
+(like App Attest, Play Integrity, or reCAPTCHA Enterprise) so that
+your end-users can access your AI feature when App Check is enforced.
+ Enforce App Check without a production attestation provider (debug provider only)
+You can enforce App Check for Firebase AI Logic without registering your
+app with a production attestation provider. Instead, you can set up the
+App Check debug provider. This setup is helpful for local development or
+if you're just getting started with or trying out Firebase AI Logic.
+Earlier on this page, you can find optimized instructions for
+setting up App Check for Firebase AI Logic,
+including enforcing App Check and setting up the
+App Check debug provider.
+Important: Before you release your app to end-users, you need to
+set up a production attestation provider
+(like App Attest, Play Integrity, or reCAPTCHA Enterprise) so that your
+end-users can access your AI feature when App Check is enforced.
+ Delay auto-enforcement of App Check for Firebase AI Logic
+Starting November 2, 2026, Firebase will automatically enforce
+Firebase App Check for Firebase AI Logic in your Firebase project (if
+it's not already enforced).
+When App Check is enforced, any requests to Firebase AI Logic without a
+valid App Check token will be blocked. This includes released app versions
+that don't have a production attestation provider implemented.
+If you have released app versions that don't have App Check implemented,
+then you can temporarily delay automatic enforcement of App Check for
+Firebase AI Logic. However, before
+January 21, 2027, it's critical that you work towards
+implementing and enforcing App Check for your already released apps.
+Here's how to delay the auto-enforcement of App Check for
+Firebase AI Logic:
+In the Firebase console, go to the Security > App Check >
+APIs tab.
+Find the row for Firebase AI Logic.
+At the end of the row, find the Enforces: date picker with its
+editEdit icon.
+Select the date that you want App Check to be automatically
+enforced for Firebase AI Logic.
+The last possible date is January 21, 2027. After
+that date, you can't delay auto-enforcement of App Check for
+Firebase AI Logic.
+Click Save.
+Warning: Be aware that if you delay auto-enforcement and choose not to enforce
+App Check for Firebase AI Logic, then access to the Gemini API
+is vulnerable to abuse. Also, this delay is only temporary — after
+January 21, 2027, delaying auto-enforcement of
+App Check for Firebase AI Logic won't be possible.
+ Unenforce App Check (strongly NOT recommended)
+Warning: Unenforcing App Check for Firebase AI Logic is
+strongly NOT recommended. When App Check isn't enforced for
+Firebase AI Logic, the Gemini API is vulnerable to abuse.
+However, if you choose to unenforce App Check, it's critical that you
+enforce it again
+— especially before you commit your app to a publicly available source code
+control system, share your app, or make your app publicly available.
+If you're unenforcing App Check because you're just getting started with
+or trying out Firebase AI Logic, then you should strongly consider
+setting up the debug provider for local development
+instead of unenforcing App Check.
+Starting November 2, 2026, Firebase App Check enforcement
+will be required to use Firebase AI Logic.
+Learn more.
+Check if App Check is enforced for Firebase AI Logic.
+In the Firebase console, go to the Security > App Check >
+APIs tab.
+Find the row for Firebase AI Logic. If it says Enforced,
+then continue with the remainder of these instructions.
+Delay automatic enforcement of App Check for Firebase AI Logic:
+At the end of the row for Firebase AI Logic, find the
+Enforces: date picker with its
+editEdit icon.
+Select the date that you want App Check to be automatically
+enforced for Firebase AI Logic.
+The last possible date is January 21, 2027.
+After that date, you can't delay auto-enforcement of App Check for
+Firebase AI Logic.
+Click Save.
+Warning: Be aware that if you delay auto-enforcement and choose to not
+enforce App Check for Firebase AI Logic, then access to the
+Gemini API is vulnerable to abuse. Also, this delay is only temporary —
+after January 21, 2027, delaying auto-enforcement
+of App Check for Firebase AI Logic won't be possible.
+Back in the list of APIs, click the row for Firebase AI Logic, and
+you'll see metrics graphs. Below those graphs, click Set up.
+In the first screen of the dialog (Baseline protection), select
+Unenforced (monitoring only), and then click Continue.
+In the next screen (Replay protection), select Disabled, and then
+click Continue.
+In the final screen, click Continue to unenforce App Check.
+When App Check isn't enforced for Firebase AI Logic, the
+Gemini API is vulnerable to abuse.
+Make sure that you
+enforce App Check again
+— especially before you commit your app to a publicly available source code
+control system, share your app, or make your app publicly available.
+ Send feedback
+ Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+ Last updated 2026-11-09 UTC.
+ Need to tell us more?
+ [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-11-09 UTC."],[],[]]
+ Learn
+ Developer guides
+ SDK & API reference
+ Samples
+ Libraries
+ GitHub
+ Stay connected
+ Check out the blog
+ Find us on Reddit
+ Follow on X
+ Subscribe on YouTube
+ Attend an event
+ Support
+ Contact support
+ Stack Overflow
+ Google group
+ Release notes
+ Brand guidelines
+ FAQs
+ Android
+ Chrome
+ Firebase
+ Google Cloud Platform
+ All products
+ Terms
+ Privacy
+ Manage cookies
+ English
+ Deutsch
+ Español – América Latina
+ Français
+ Indonesia
+ Italiano
+ Polski
+ Português – Brasil
+ Tiếng Việt
+ Türkçe
+ Русский
+ עברית
+ العربيّة
+ فارسی
+ हिंदी
+ বাংলা
+ ภาษาไทย
+ 中文 – 简体
+ 中文 – 繁體
+ 日本語
+ 한국어

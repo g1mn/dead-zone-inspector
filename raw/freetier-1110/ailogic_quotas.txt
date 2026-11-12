@@ -1,0 +1,594 @@
+
+ Rate limits and quotas | Firebase AI Logic
+ Skip to main content
+ Build
+ Build
+ Get to market quickly and securely with products that can scale globally
+ Go to Build
+ Build Products
+ App Check
+ App Hosting
+ Authentication
+ Cloud Functions
+ Cloud Storage
+ SQL Connect
+ Extensions
+ Firestore
+ Hosting
+ Phone Number Verification
+ Realtime Database
+ Firebase AI Logic
+ Generative AI
+ Run
+ Run
+ Run your app with confidence and deliver the best experience for your users
+ Go to Run
+ Run Products
+ A/B Testing
+ App Distribution
+ Cloud Messaging
+ Crashlytics
+ Google Analytics
+ In-App Messaging
+ Performance Monitoring
+ Remote Config
+ Test Lab
+ Solutions
+ Pricing
+ Docs
+ Overview
+ Fundamentals
+ AI
+ Build
+ Run
+ Reference
+ Samples
+ Community
+ Learn
+ Stories
+ Support
+ /
+ English
+ Deutsch
+ Español – América Latina
+ Français
+ Indonesia
+ Italiano
+ Polski
+ Português – Brasil
+ Tiếng Việt
+ Türkçe
+ Русский
+ עברית
+ العربيّة
+ فارسی
+ हिंदी
+ বাংলা
+ ภาษาไทย
+ 中文 – 简体
+ 中文 – 繁體
+ 日本語
+ 한국어
+ Blog
+ Go to console
+ Sign in
+ Documentation
+ Firebase AI Logic
+ Overview
+ Fundamentals
+ Add Firebase - Apple platforms (iOS+)
+ Add Firebase - Android
+ Add Firebase - Web
+ Add Firebase - Flutter
+ Add Firebase - C++
+ Add Firebase - Unity
+ Add Firebase - Server environments
+ Manage Firebase projects
+ Supported platforms & frameworks
+ AI
+ Develop with AI assistance
+ Overview
+ Gemini in Firebase
+ Streamline development with an AI-powered assistant in Firebase interfaces and tools.
+ AI tools, skills, & MCP
+ Access agentive development tools, like our agent skills and MCP server.
+ Firebase Studio (deprecated)
+ Build and ship full-stack AI-infused apps right from your browser.
+ Build AI-powered apps
+ Firebase AI Logic
+ Build genAI features and securely access Gemini models directly from your mobile & web apps.
+ Build
+ Authentication
+ Simplify user authentication and sign-in on a secure, all-in-one identity platform.
+ Phone Number Verification
+ Obtain the phone number of a device directly from the carrier, without SMS.
+ App Check
+ Protect your backend resources from abuse and unauthorized access.
+ Security Rules
+ Define granular, server-enforced rules to protect your database and storage data.
+ SQL Connect
+ Build and scale your apps using a fully-managed PostgreSQL relational database service.
+ Firestore
+ Store and sync data using a scalable NoSQL cloud database with rich data models and queryability.
+ Realtime Database
+ Store and sync data in realtime with a NoSQL cloud database.
+ Storage
+ Store and serve content like images, audio, video with a secure cloud-hosted solution.
+ App Hosting
+ Deploy your modern, full-stack web apps with server-side rendering and AI features.
+ Hosting
+ Deploy your static and single-page web apps to a global CDN with a single command.
+ Cloud Functions
+ Run backend code in response to events without provisioning or managing a server.
+ Extensions (deprecated)
+ Deploy pre-built integrations and solutions for common tasks.
+ Emulator Suite
+ Test your app in real-world conditions without affecting live data.
+ Run
+ Test Lab (deprecated)
+ Test your Android and iOS apps on a wide range of real and virtual devices, all in the cloud.
+ App Distribution
+ Streamline delivery of pre-release Android and iOS apps to trusted testers.
+ Crashlytics
+ Track, prioritize, and fix app stability issues.
+ Performance Monitoring
+ Gain real-time insight into your app's performance and fix issues.
+ Remote Config
+ Instantly change your app's behavior and appearance, without publishing an update.
+ A/B Testing
+ Test variants to make data-driven decisions about changes, features, and campaigns.
+ Cloud Messaging
+ Send notifications and messages to your users on Android, iOS, and the Web.
+ In-App Messaging
+ Engage your active users with targeted, contextual messages within your app.
+ Google Analytics
+ Gain insights into user behavior, and optimize your app's marketing and performance.
+ Google AdMob
+ Monetize your app, gain user insights, and tailor the ad experience.
+ Google Ads
+ Run smarter campaigns, find high-value users, and measure in-app conversions.
+ Reference
+ Samples
+ Build
+ More
+ Run
+ More
+ Solutions
+ Pricing
+ Docs
+ More
+ Overview
+ Fundamentals
+ More
+ AI
+ More
+ Build
+ More
+ Run
+ More
+ Reference
+ Samples
+ Community
+ More
+ Support
+ Blog
+ Go to console
+ Overview
+ Develop with AI assistance
+ Develop with AI assistance
+ Gemini in Firebase
+Introduction
+Set up Gemini in Firebase
+Try Gemini in the Firebase console
+ AI tools and integrations
+Firebase agent skills
+Firebase MCP server
+Integrate Firebase services using AI assistance
+Google AI Studio integration
+ Prompts
+Overview
+Set up a backend
+Write security rules
+Add AI features
+Deploy to hosting
+Prioritize & fix issues
+ Firebase Studio
+Firebase Studio sunset and project migration
+Introduction
+Get started
+Get started with an existing project
+Get started with the App Prototyping agent
+Get started with a template
+Firebase Studio pricing, quotas, and limits
+ AI assistance in Firebase Studio
+Introduction
+Get assistance from Gemini
+Configure Gemini assistance
+Effective prompting
+Connect to MCP servers
+ Preview, publish, and monitor
+Preview web and Android apps
+Publish apps
+Monitor and protect web apps
+Upload your app to GitHub
+ Optimize your Firebase Studio workspace
+About Firebase Studio workspaces
+Customize your Firebase Studio workspace
+Connect to a Firebase project
+Integrate with Google and Firebase services
+Create custom templates
+Create a shortcut to a predefined workspace
+Share your workspace
+Create a button to import code into Firebase Studio
+ Solutions
+Develop, publish, and monitor a full-stack web app
+Build an app with the Gemini API
+ Troubleshoot and debug
+Debug your app
+FAQ and troubleshooting
+ Reference
+dev.nix Reference
+Project IDX is now part of Firebase Studio
+Licensed software
+Connect with us
+ Build AI-powered apps
+ Firebase AI Logic
+Introduction
+Get started
+Models
+SDK reference docs
+ Security
+Security checklist
+Prevent abuse with App Check
+ Core capabilities
+Text
+Chat
+ Images
+Analyze images
+Generate & edit images (Nano Banana)
+Migrate from Imagen to Gemini
+ Video
+Analyze video
+ Audio
+Analyze audio
+Generate audio
+Generate speech (TTS)
+ Documents (PDFs)
+Analyze documents (PDFs)
+Structured output (JSON)
+Streaming responses
+ Specialized capabilities
+ Hybrid & on-device inference
+Overview
+ iOS+
+Get started
+Configuration options
+ Android
+Get started
+Configuration options
+Structured output (JSON)
+ Web
+Get started
+Configuration options
+Structured output (JSON)
+ Real-time bidirectional streaming (Live API)
+Get started
+Capabilities
+Configuration options
+Manage sessions
+Limits & specifications
+ Provide tools to the model
+Function calling
+Code execution
+URL context
+Grounding - Google Search
+Grounding - Google Maps
+ Control generation of responses
+Overview of options
+Prompt design
+Model configuration
+Thinking
+Safety settings
+System instructions
+ Get ready for production
+Production checklist
+Restrict requests to authenticated users
+Change model name remotely
+Locations
+Context caching
+Pricing
+Rate limits & quota
+Count tokens
+Monitor costs, usage, & metrics
+ Solutions
+Overview
+Include large files in requests with Cloud Storage
+ Store & access prompt templates on the server
+Get started
+Multi-turn interactions
+Format, syntax, & examples
+Best practices & considerations
+Manage templates
+Version with Remote Config
+Template-only mode
+Advanced workflows
+Dynamically update your app with Remote Config
+Run server-side scripts before & after requests
+ Access Gemini API via Apple's Foundation Models framework
+Get started
+Capabilities
+Config options
+Provide tools
+ Additional information
+Input file types & requirements
+ Migration guides
+Migrate from GA "Vertex AI in Firebase"
+Migrate from preview "Vertex AI in Firebase"
+Migrate from "Google AI client SDKs"
+Data governance & Responsible AI
+Cloud Audit Logging
+FAQ and troubleshooting
+Error codes
+Give feedback
+ Build
+ Go to Build
+ Build Products
+ App Check
+ App Hosting
+ Authentication
+ Cloud Functions
+ Cloud Storage
+ SQL Connect
+ Extensions
+ Firestore
+ Hosting
+ Phone Number Verification
+ Realtime Database
+ Firebase AI Logic
+ Generative AI
+ Run
+ Go to Run
+ Run Products
+ A/B Testing
+ App Distribution
+ Cloud Messaging
+ Crashlytics
+ Google Analytics
+ In-App Messaging
+ Performance Monitoring
+ Remote Config
+ Test Lab
+ Overview
+ Fundamentals
+ AI
+ Build
+ Run
+ Reference
+ Samples
+ Learn
+ Stories
+ Add Firebase - Apple platforms (iOS+)
+ Add Firebase - Android
+ Add Firebase - Web
+ Add Firebase - Flutter
+ Add Firebase - C++
+ Add Firebase - Unity
+ Add Firebase - Server environments
+ Manage Firebase projects
+ Supported platforms & frameworks
+ Develop with AI assistance
+ Overview
+ Gemini in Firebase
+ AI tools, skills, & MCP
+ Firebase Studio (deprecated)
+ Build AI-powered apps
+ Firebase AI Logic
+ Authentication
+ Phone Number Verification
+ App Check
+ Security Rules
+ SQL Connect
+ Firestore
+ Realtime Database
+ Storage
+ App Hosting
+ Hosting
+ Cloud Functions
+ Extensions (deprecated)
+ Emulator Suite
+ Test Lab (deprecated)
+ App Distribution
+ Crashlytics
+ Performance Monitoring
+ Remote Config
+ A/B Testing
+ Cloud Messaging
+ In-App Messaging
+ Google Analytics
+ Google AdMob
+ Google Ads
+ Starting November 2, 2026, Firebase App Check enforcement will be required to use Firebase AI Logic. Learn more. 
+ Model updates: 
+ Gemini 4 Argon is now available to use with
+ Firebase AI Logic!
+ Learn more.
+ Gemini 2.5 models are deprecated or shut down. For the
+ Agent Platform Gemini API, all general-use Gemini 2.5 models
+ have shut down. For the Gemini Developer API, starting
+ December 1, 2026, requests to the general-use
+ Gemini 2.5 Flash and Pro models will be automatically routed to newer
+ models (which may cause breaking changes;
+ learn more).
+ To avoid service disruptions, update to a newer model (like
+ gemini-4-argon,
+ gemini-3.8-flash,
+ gemini-3.5-flash-lite, or
+ gemini-nano-banana-2.1).
+ Learn more.
+ Firebase
+ Documentation
+ Firebase AI Logic
+ AI
+ Send feedback
+ Rate limits and quotas
+ Stay organized with collections
+ Save and categorize content based on your preferences.
+ Click your Gemini API provider to view provider-specific content
+ and code on this page.
+ Gemini Developer API
+ Agent Platform Gemini API
+Rate limits (commonly called quotas) regulate the number of requests you can
+make to the Gemini API within a given timeframe. These limits help ensure
+fair usage, protect against abuse, and help maintain system performance for all
+users.
+When using Firebase AI Logic to access Gemini models, your
+project's rate limits depend on your chosen Gemini API provider.
+Firebase AI Logic also provides a way to
+set "per user" rate limits.
+View rate limits for the Gemini Developer API 
+The rate limits (like requests per minute (RPM)) that
+ are listed in the documentation are the maximum that the
+ Gemini Developer API supports.
+ The actual maximum quota
+ available to your Firebase project and the model that
+ you're using are dependent on several factors (for example,
+ the standing of your linked Cloud Billing account and capacity of the
+ overall system).
+If you exceed your quota or if capacity for the model you're accessing is
+exhausted, then you'll get a 429 error message.
+How rate limits (quotas) work
+Rate limits (quotas) are measured across four dimensions:
+Requests per minute (RPM)
+Requests per day (RPD)
+Tokens per minute (TPM)
+Tokens per day (TPD)
+Your usage is evaluated against each limit, and exceeding any of them will
+trigger a 429 quota-exceeded error. For example, if your RPM limit is 20, then
+making 21 requests within a minute will result in an error, even if you haven't
+exceeded your TPM or other limits.
+Rate limits are applied at the project-level and apply to all applications and
+IP addresses that use that Firebase project.
+Limits vary depending on the specific model being used, and some limits only
+apply to specific models.
+Rate limits are more restricted for experimental and preview models.
+Request a rate limit increase
+If you're on a "paid tier" for the Gemini Developer API, then you can
+request a rate limit increase.
+Set "per user" rate limits
+To use Firebase AI Logic, your project needs your chosen
+Gemini API provider enabled, but you also need the
+Firebase AI Logic API enabled,
+which acts as a gateway between our client SDKs and your Gemini API
+provider. This API is enabled for you when you initially set up
+Firebase AI Logic in your Firebase project.
+You can use the Firebase AI Logic API rate limit (quota) as a
+"per user" rate limit for your app, specifically for the AI features that rely
+on Firebase AI Logic. You should
+set this limit to reasonably
+accommodate a single user accessing your AI features, while also ensuring that
+no single user overwhelms the limits of your Gemini API provider (which is
+meant to be shared by all your users).
+Note: The Firebase AI Logic API rate limit is set quite high by
+default (100 RPM) to be usable for any app's use case. We recommend that you
+adjust this rate limit to meet the
+actual needs of your app and use case.
+Details about the "per user" rate limit
+Here are some important details about the Firebase AI Logic API
+rate limits (quotas) -- specifically, requests per minute (RPM):
+It's based on "Generate content requests"
+on a per-user per-region per-minute basis, and it's not based on model.
+It's the rate limit applied to all your users. Currently, there isn't a way
+to set the rate limit for a specific user or
+specific group of users*.
+It applies at the project-level and applies to all applications and IP
+addresses that use that Firebase project.
+It applies to any call that specifically comes from any
+Firebase AI Logic SDK.
+The default rate limit is 100 RPM per user.
+Note that you still need to consider the
+limits for your Gemini API provider (see above),
+which take precedence over the Firebase AI Logic API.
+* If you're using the Agent Platform Gemini API (formerly Vertex AI) and your
+ app directs users to different regions (for example, using
+ Firebase Remote Config),
+ then you could set a specific rate limit for users in a specific region.
+Adjust the "per user" rate limit
+To adjust a rate limit (quota), you must have the serviceusage.quotas.update
+permission, which is included by default in the Owner and Editor role.
+Here's how to edit your rate limit (quota) or request an increase:
+In the Google Cloud console, go to the page for the
+Firebase AI Logic API.
+Click Manage.
+Lower on the page, click the Quotas & System Limits tab.
+Filter the table to show the quotas of interest, like the capability
+(requests for generating content) and region.
+For example, to view the per-user quotas for generating content requests
+in any of the supported Asian regions, your filter would look similar to
+this:
+Generate content requests + Dimension:region:asia
+Note: To create a Dimension filter, you need to use the filter tooling,
+rather than just copy-pasting the values in this example above.
+Also, the (default) quota row doesn't apply to Firebase AI Logic.
+Select the checkbox to the left of each quota of interest.
+At the end of the quota's row, click
+more_vert,
+and then select Edit quota.
+In the Quota changes form, do the following:
+Enter the increased quota in the New value field.
+This quota applies at the project-level and is shared across
+all applications and IP addresses that use that Firebase project.
+Complete any additional fields in the form, and then click Done.
+Click Submit request.
+ Send feedback
+ Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+ Last updated 2026-11-09 UTC.
+ Need to tell us more?
+ [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-11-09 UTC."],[],[]]
+ Learn
+ Developer guides
+ SDK & API reference
+ Samples
+ Libraries
+ GitHub
+ Stay connected
+ Check out the blog
+ Find us on Reddit
+ Follow on X
+ Subscribe on YouTube
+ Attend an event
+ Support
+ Contact support
+ Stack Overflow
+ Google group
+ Release notes
+ Brand guidelines
+ FAQs
+ Android
+ Chrome
+ Firebase
+ Google Cloud Platform
+ All products
+ Terms
+ Privacy
+ Manage cookies
+ English
+ Deutsch
+ Español – América Latina
+ Français
+ Indonesia
+ Italiano
+ Polski
+ Português – Brasil
+ Tiếng Việt
+ Türkçe
+ Русский
+ עברית
+ العربيّة
+ فارسی
+ हिंदी
+ বাংলা
+ ภาษาไทย
+ 中文 – 简体
+ 中文 – 繁體
+ 日本語
+ 한국어

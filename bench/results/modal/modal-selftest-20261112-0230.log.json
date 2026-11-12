@@ -1,0 +1,19 @@
+{
+ "runs": [
+  {
+   "cmd": "node /work/bench/run-bench.mjs --selftest",
+   "rc": 0,
+   "stdout_tail": "{\n \"written\": [\n  \"/tmp/fb09-bench-Vi4cFE/out/device_only-calibration-r1-20261112-0227-smoke.json\",\n  \"/tmp/fb09-bench-Vi4cFE/out/cloud_only-calibration-r1-20261112-0227-smoke.json\",\n  \"/tmp/fb09-bench-Vi4cFE/out/router-calibration-r1-20261112-0227-smoke.json\"\n ],\n \"frames\": 4,\n \"aggregate_check\": {\n  \"ran\": false,\n  \"why\": \"bench/aggregate.py 없음(FB08 bench 갈래 전). 내장 검사만 통과\"\n },\n \"log_tail\": [\n  \"2026-11-12 02:27:28 KST cloud r1 s-garage: passage/problem cloud 31ms\",\n  \"2026-11-12 02:27:28 KST router r1 s-crack: crack/problem device 31ms\",\n  \"2026-11-12 02:27:28 KST router r1 s-door: fire_door/ok device 31ms\",\n  \"2026-11-12 02:27:28 KST router r1 s-garage: passage/problem mixed 31ms\",\n  \"2026-11-12 02:27:29 KST 심사용 기록 /tmp/fb09-bench-Vi4cFE/replay/run.json (3줄)\"\n ]\n}\n{\n \"written\": [\n  \"/tmp/fb09-bench-Vi4cFE/out/router-calibration-r1-20261112-0227-smoke-offline.json\"\n ],\n \"frames\": null,\n \"aggregate_check\": {\n  \"ran\": false,\n  \"why\": \"bench/aggregate.py 없음(FB08 bench 갈래 전). 내장 검사만 통과\"\n },\n \"log_tail\": [\n  \"2026-11-12 02:27:30 KST 상태: device available, cloudEnabled true, backend fake, router fake_self_check, record null\",\n  \"2026-11-12 02:27:30 KST 사진 3장 준비\",\n  \"2026-11-12 02:27:30 KST router r1 s-crack: crack/problem device 31ms\",\n  \"2026-11-12 02:27:30 KST router r1 s-door: fire_door/ok device 30ms\",\n  \"2026-11-12 02:27:30 KST router r1 s-garage: passage/problem device 30ms\"\n ]\n}\n",
+   "stderr_tail": "Chrome Chrome/157.0.8103.50, 서버 http://127.0.0.1:62482\n상태: device available, cloudEnabled true, backend fake, router fake_self_check, record null\n사진 3장 준비\ndevice r1 s-crack: crack/problem device 31ms\ndevice r1 s-door: fire_door/ok device 31ms\ndevice r1 s-garage: passage/problem device 31ms\ncloud r1 s-crack: crack/problem cloud 30ms\ncloud r1 s-door: fire_door/ok cloud 31ms\ncloud r1 s-garage: passage/problem cloud 31ms\nrouter r1 s-crack: crack/problem device 31ms\nrouter r1 s-door: fire_door/ok device 31ms\nrouter r1 s-garage: passage/problem mixed 31ms\n심사용 기록 /tmp/fb09-bench-Vi4cFE/replay/run.json (3줄)\nChrome Chrome/157.0.8103.50, 서버 http://127.0.0.1:60362\n상태: device available, cloudEnabled true, backend fake, router fake_self_check, record null\n사진 3장 준비\nrouter r1 s-crack: crack/problem device 31ms\nrouter r1 s-door: fire_door/ok device 30ms\nrouter r1 s-garage: passage/problem device 30ms\nselftest 통과(3조건 파일·스키마, 라우터 행, 나간 바이트, 화면 프레임, 심사용 기록, 오프라인 대기, 시험 반 봉인, 검사기 음성)\n"
+  },
+  {
+   "cmd": "node /work/bench/ui-check.mjs --selftest",
+   "rc": 0,
+   "stdout_tail": "",
+   "stderr_tail": "selftest 통과(오프라인 심사용 3줄, 10개 언어 x 2화면, 키 이름 노출 잡음) {\"expected\":3,\"rows\":3,\"sw_ready\":true,\"sw_controls\":true,\"navigator_online_during\":false}\n"
+  }
+ ],
+ "wall_s": 208,
+ "chrome": "Google Chrome 157.0.8103.50",
+ "region": "us-west"
+}

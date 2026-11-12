@@ -1,0 +1,149 @@
+{
+ "of": "cloud_only-test-r1-20261112-0301-smoke.json",
+ "chrome": "Chrome/157.0.8103.51",
+ "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": false,
+  "appCheck": "off",
+  "online": true,
+  "device": "unavailable",
+  "cloudEnabled": false,
+  "models": {
+   "device": "",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "fake",
+  "deviceRecord": null
+ },
+ "device_record": null,
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": true,
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "fake",
+   "router": "self_check",
+   "result": {
+    "photoId": "blocked-1",
+    "final": null,
+    "finalFrom": "none",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:01:37.361Z",
+      "photoId": "blocked-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "mode_cloud_only"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "crack-2",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "fake",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-2",
+    "final": null,
+    "finalFrom": "none",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:01:37.362Z",
+      "photoId": "crack-2",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "mode_cloud_only"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "crack-4",
+   "retries": 0,
+   "wall_ms": 0,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "fake",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-4",
+    "final": null,
+    "finalFrom": "none",
+    "pending": "needs_network",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:01:37.362Z",
+      "photoId": "crack-4",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "cloud_off",
+      "ranOn": "none",
+      "model": "",
+      "latencyMs": null,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": null,
+      "error": null,
+      "reasons": [
+       "mode_cloud_only"
+      ]
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  }
+ ]
+}

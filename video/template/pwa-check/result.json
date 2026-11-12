@@ -1,0 +1,134 @@
+{
+ "schema": "dzi-pwa-check/1",
+ "checked_at": "2026-11-11T15:17:26+0000",
+ "host": "devbase",
+ "browser_path": "/snap/bin/chromium",
+ "browser": {
+  "product": "Chrome/157.0.8103.38",
+  "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+ },
+ "app_dist": {
+  "present": false,
+  "note": "pwa-check/dist/ 에 app/dist 사본을 넣고 다시 돌린다(FB09·FB14)"
+ },
+ "app": null,
+ "selftest": {
+  "good_ran": true,
+  "good_installable": true,
+  "good_sw_registered": true,
+  "good_offline_reload": true,
+  "bad_ran": true,
+  "bad_detected": true,
+  "pass": true
+ },
+ "browser_cgroups": {
+  "fixture-good": [
+   "capped /user.slice/user-1001.slice/user@1001.service/app.slice/snap.chromium.chromium-a36f62ab-624f-41da-97a2-c420a3bbe242.scope CPUQuota=100% MemoryMax=2G CPUQuotaPerSecUSec=1s MemoryMax=2147483648 "
+  ],
+  "fixture-bad": [
+   "capped /user.slice/user-1001.slice/user@1001.service/app.slice/snap.chromium.chromium-1e0e7434-1411-43e9-b45e-39b19a15aba8.scope CPUQuota=100% MemoryMax=2G CPUQuotaPerSecUSec=1s MemoryMax=2147483648 "
+  ]
+ },
+ "browser_cgroups_note": "same = remote-job 작업 scope 안(상한 적용), capped = snap 이 옮긴 scope 에 같은 상한을 걸었음, cap_failed·other = 상한 밖",
+ "for_fb09": [],
+ "targets": {
+  "fixture-good": {
+   "name": "fixture-good",
+   "url": "http://localhost:37485/",
+   "started": "2026-11-11T15:16:59.495Z",
+   "browser": {
+    "product": "Chrome/157.0.8103.38",
+    "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+   },
+   "service_worker": {
+    "supported": true,
+    "isSecureContext": true,
+    "ready": {
+     "scope": "http://localhost:37485/",
+     "state": "activated",
+     "script": "http://localhost:37485/sw.js"
+    },
+    "registrations": 1,
+    "controlled": true,
+    "registered": true
+   },
+   "installabilityErrors": [],
+   "installability_error_count": 0,
+   "manifest": {
+    "url": "http://localhost:37485/manifest.webmanifest",
+    "errors": [],
+    "summary": {
+     "name": "PWA check fixture",
+     "short_name": "Fixture",
+     "start_url": "/",
+     "scope": "/",
+     "display": "standalone",
+     "icons": [
+      "192x192 any",
+      "512x512 any",
+      "512x512 maskable"
+     ]
+    }
+   },
+   "offline_reload": {
+    "href": "http://localhost:37485/",
+    "title": "Fixture good",
+    "textLen": 46,
+    "ok": true
+   },
+   "page_errors": [
+    {
+     "kind": "log",
+     "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+     "url": "http://localhost:37485/favicon.ico"
+    }
+   ],
+   "ok": true,
+   "finished": "2026-11-11T15:17:02.279Z"
+  },
+  "fixture-bad": {
+   "name": "fixture-bad",
+   "url": "http://localhost:49937/",
+   "started": "2026-11-11T15:17:06.256Z",
+   "browser": {
+    "product": "Chrome/157.0.8103.38",
+    "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+   },
+   "service_worker": {
+    "supported": true,
+    "isSecureContext": true,
+    "ready": null,
+    "registrations": 0,
+    "controlled": false,
+    "registered": false
+   },
+   "installabilityErrors": [
+    {
+     "errorId": "no-manifest",
+     "errorArguments": []
+    }
+   ],
+   "installability_error_count": 1,
+   "manifest": {
+    "url": null,
+    "errors": [],
+    "summary": null
+   },
+   "offline_reload": {
+    "href": "chrome-error://chromewebdata/",
+    "title": "localhost",
+    "textLen": 162,
+    "ok": false
+   },
+   "page_errors": [
+    {
+     "kind": "log",
+     "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+     "url": "http://localhost:49937/favicon.ico"
+    }
+   ],
+   "ok": true,
+   "finished": "2026-11-11T15:17:24.091Z"
+  }
+ }
+}

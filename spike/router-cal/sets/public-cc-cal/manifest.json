@@ -1,0 +1,366 @@
+[
+ {
+  "id": "crack-1",
+  "file": "crack-1.jpg",
+  "cat": "crack",
+  "sha256": "f234b566e832ffb53a5fd38de958d2de4bde7802a16c8caa4558c4bfd882bfdb",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "JonRichfield",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Concrete_wall_cracking_as_its_steel_reinforcing_cracks_and_swells_9061v.jpg"
+ },
+ {
+  "id": "drain-5",
+  "file": "drain-5.jpg",
+  "cat": "drain",
+  "sha256": "1db2dee36f2b4ee86cdb7b5248cfea87551d60ded2f7e61fe938c0f02af2d980",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.0",
+  "author": "Bart Everson",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Storm_Drain_Clogged_-_Mid-City_New_Orleans.jpg"
+ },
+ {
+  "id": "exit-sign-1",
+  "file": "exit-sign-1.jpg",
+  "cat": "exit_sign",
+  "sha256": "74208fef960c67f72e89a48ac13bebf5cab488070153f57ec3ca9f756543916f",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "problem",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "Georg Pik",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Broken_exit_sign_in_Russia.jpg"
+ },
+ {
+  "id": "exit-sign-3",
+  "file": "exit-sign-3.jpg",
+  "cat": "exit_sign",
+  "sha256": "8c59b47a213c95bdbfdab71ee0ad2cd56edd20321e99108f6c0a11350adae2b8",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Green_English-Chinese_exit_sign_on_clear_glass.JPG"
+ },
+ {
+  "id": "exit-sign-5",
+  "file": "exit-sign-5.jpg",
+  "cat": "exit_sign",
+  "sha256": "f73698dea1a76656fc8a32585f51b233ee5f347ccad3f9c76db12eab9dd07513",
+  "link": "hardlink",
+  "label": {
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "비상구·유도 표시 가림·훼손",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Green_English-Chinese_exit_sign_on_white_BG.JPG"
+ },
+ {
+  "id": "ext-ok-2",
+  "file": "ext-ok-2.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "8795dcd1fa91c1d31ac53806e751b848554ab51e5349c82208e61f590443ad86",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 3.0",
+  "author": "Mibrahim74",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_in_wall_mount.jpg"
+ },
+ {
+  "id": "q-door-6",
+  "file": "q-door-6.jpg",
+  "cat": "fire_door",
+  "sha256": "c834dd000daa18092cd17d97e06db4fc03ad84d4f529f618dbb2ef0ff9ff62c0",
+  "link": "hardlink",
+  "label": {
+   "item": "fire_door",
+   "status": "ok",
+   "ko": "열어 고정한 방화문",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Freireslo Miuexop OLp10",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_ML_Mid-levels_%E5%B9%B2%E5%BE%B7%E9%81%93_8_Conduct_Road_FV_A1303_Tycoon_Court_%E9%BA%97%E8%B1%AA%E9%96%A3_January_2016_DSC_006.jpg"
+ },
+ {
+  "id": "q-drain-1",
+  "file": "q-drain-1.jpg",
+  "cat": "drain",
+  "sha256": "9b22c6b15704c636e1494d35e7edb8443516f9347b8e27fbab6c6602973c0f27",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "ok",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "W.carter",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Drain_cover_on_a_lawn_in_Tuntorp.jpg"
+ },
+ {
+  "id": "q-ext-6",
+  "file": "q-ext-6.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "370af0e0ad815f0f134c6948c424e6d611dbe4e8475b5c3105dfe766c76a6658",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "cc0",
+  "license_raw": "CC0",
+  "author": "ProjectManhattan",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abc_fire_extinguisher.jpg"
+ },
+ {
+  "id": "q-garage-3",
+  "file": "q-garage-3.jpg",
+  "cat": "passage",
+  "sha256": "27f8f946e43120646a0f9dc759f19e09ea31bfc9d86123da8a34a07a2b4dd5fd",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "plate"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Fouzhaupm",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Des_Voeux_Road_Central_Morrison_Street_West_Exchange_Tower_carpark_entrance_Aug-2010.JPG"
+ },
+ {
+  "id": "q-garage-5",
+  "file": "q-garage-5.jpg",
+  "cat": "passage",
+  "sha256": "cbe1fafbb8182d69a27113f4303256e3219466c3bb9834d6f7ac00cd4afff9ef",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "ok",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": [
+    "plate"
+   ]
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Summahollicya",
+  "source_url": "https://commons.wikimedia.org/wiki/File:HK_Shatin_night_%E6%B2%B3%E7%95%94%E8%8A%B1%E5%9C%92_Garden_Rivera_indoor_carpark_%E5%A4%A7%E6%B6%8C%E6%A9%8B%E8%B7%AF_Tai_Chung_Kiu_Road_April_2017_IX1_02.jpg"
+ },
+ {
+  "id": "q-gauge-1",
+  "file": "q-gauge-1.jpg",
+  "cat": "extinguisher_gauge",
+  "sha256": "489e70b8eb3ce3e5502751cb71c1a2b1aae3a23579a05a37a99dcc4b687a34b8",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_gauge",
+   "status": "ok",
+   "ko": "소화기 압력계 범위",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "User:connortk",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gauge_of_fire_extinguisher.jpg"
+ },
+ {
+  "id": "q-gauge-3",
+  "file": "q-gauge-3.jpg",
+  "cat": "extinguisher_access",
+  "sha256": "288de5f118cbb62fbae69f0a25fba4dc3c6379f593de85ecf357f0d053ec8d1c",
+  "link": "hardlink",
+  "label": {
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "소화기 접근 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Wolfmann",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Teknisk_rom_(School_build._Lilleh._Norway_2024-09._Mechan._room_Air_ventil._Hot_water_Heat_recov._unit)_Hovedfordeler_Varmeanlegg_Ventilasjon_Aggregat_Isolerte_r%C3%B8r_kanaler_elkabler_Varmegjenvinner_Avtrekksvifte_luftfilter_lager_vask_b.jpg"
+ },
+ {
+  "id": "q-passage-1",
+  "file": "q-passage-1.jpg",
+  "cat": "passage",
+  "sha256": "1f12c8f5d5c3c4a32f5f4ac3370dec4fdf29e98a722e4c635161ea06db43b681",
+  "link": "hardlink",
+  "label": {
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "ProjectManhattan .",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Corridor_at_an_HDB_flat.jpg"
+ },
+ {
+  "id": "q2-crack-3",
+  "file": "q2-crack-3.jpg",
+  "cat": "crack",
+  "sha256": "2192793281543fd99b153522f7403be5469938e708a80bb7c73402990d5b34c6",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Cewjones01",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Crack_above_fireplace.jpg"
+ },
+ {
+  "id": "q2-crack-5",
+  "file": "q2-crack-5.jpg",
+  "cat": "crack",
+  "sha256": "7315606da0294b0950e838de4e790841789d70dc9175a6695c07c328b4540df7",
+  "link": "hardlink",
+  "label": {
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 2.0",
+  "author": "James T M Towill",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_%27Tell-Tale%27_on_Clyde_Bridge_-_geograph.org.uk_-_6903069.jpg"
+ },
+ {
+  "id": "q2-drain-6",
+  "file": "q2-drain-6.jpg",
+  "cat": "drain",
+  "sha256": "6b8db94766bc06a16d2e6ba0731e0fa93fbea9218633a4a1ebbf67c3216276ce",
+  "link": "hardlink",
+  "label": {
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구 막힘",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Werner Steinheuser",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Schmetterlingsm%C3%BCcke_Substrat_in_Abfluss.JPG"
+ },
+ {
+  "id": "q2-leak-2",
+  "file": "q2-leak-2.jpg",
+  "cat": "water_leak",
+  "sha256": "3a198f2c6ccde62c3a298c5afb4d98dd22b67c344fb74a621b1144d67711d75e",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 4.0",
+  "author": "Kebabknight",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Porous-bricks.jpg"
+ },
+ {
+  "id": "q2-leak-7",
+  "file": "q2-leak-7.jpg",
+  "cat": "water_leak",
+  "sha256": "7afa8080daa7ddf389ae842ca52537fef32ed5f05aa3d6fd125ea0436f2c4519",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by-sa",
+  "license_raw": "CC BY-SA 3.0",
+  "author": "Frank Vincentz",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Am_Eskesberg_-_Kalktrichterofen_07_ies.jpg"
+ },
+ {
+  "id": "q2-leak-8",
+  "file": "q2-leak-8.jpg",
+  "cat": "water_leak",
+  "sha256": "079b4de9767cacabd68eb5d0dcd771b5c96f59b600438fd43cd7b3e212d75181",
+  "link": "hardlink",
+  "label": {
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수 얼룩",
+   "by": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "privacy": []
+  },
+  "license": "by",
+  "license_raw": "CC BY 2.1 jp",
+  "author": "日: Jnn",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Efflorescence0663253.JPG"
+ }
+]

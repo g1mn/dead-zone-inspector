@@ -1,0 +1,133 @@
+{
+  "schema": "dzi-video-scenes/1",
+  "title": "Dead-Zone Inspector demo (template)",
+  "note": "FB10 틀. 장면 순서·초·확대·강조·결과 줄·숫자 줄 자리. 숫자는 inputs/summary.json(bench/out/summary.json 사본)에서만 채운다. --placeholder 는 자리 이름을 [이름] 으로 그린다. 내레이션 3줄(L1~L3)만 시험용이고, 전체 대본은 FB12 submission/script-en.md 에서 온다.",
+  "lang": "en",
+  "size": [1920, 1080],
+  "fps": 30,
+  "max_total_s": 170,
+  "zoom_supersample": 2,
+  "crf_placeholder": 28,
+  "crf_final": 18,
+  "font_bold": "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+  "font_regular": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+  "colors": {
+    "high": "0xFF4D4F",
+    "medium": "0xFA8C16",
+    "low": "0xFADB14",
+    "none": "0x8C8C8C",
+    "accent": "0x4DA3FF",
+    "bar": "0x0B0F14@0.72",
+    "numbar": "0x1F6FEB@0.92"
+  },
+  "numbers_from": "inputs/summary.json",
+  "numbers_note": "키 경로는 aggregate.py 결과 모양이 정해지면 FB12 가 맞춘다. 경로가 없으면 최종 렌더는 멈춘다(지어낸 숫자 금지).",
+  "numbers": {
+    "router_item_k": "conditions.router.test.item_acc.k",
+    "router_item_n": "conditions.router.test.item_acc.n",
+    "router_img_bytes": "conditions.router.test.image_bytes_out.sum",
+    "cloud_item_k": "conditions.cloud_only.test.item_acc.k",
+    "cloud_item_n": "conditions.cloud_only.test.item_acc.n",
+    "cloud_img_bytes": "conditions.cloud_only.test.image_bytes_out.sum",
+    "device_item_k": "conditions.device_only.test.item_acc.k",
+    "device_item_n": "conditions.device_only.test.item_acc.n",
+    "walk_n": "conditions.router.walk.n",
+    "walk_cloud_calls": "conditions.router.walk.cloud_calls.sum",
+    "walk_offline_k": "conditions.router.walk.offline_complete.k"
+  },
+  "results_from": "inputs/results.json",
+  "results_note": "결과 줄 값(item_1, risk_1, location_1 ...)은 기록 재생 JSON(dzi-replay/1)에서 장면에 쓴 사진의 실제 판정을 옮긴 평평한 사전. FB14 가 만든다.",
+  "narration": {"dir": "tts", "lead_s": 0.5, "tail_s": 0.6, "loudness_lufs": -16, "true_peak_db": -1.5},
+  "rules": [
+    "첫 장면은 제목 카드가 아니다: 실제 지하 장면 + 결과 줄 + 숫자 한 줄이 0.3초부터 보인다(0.5·3.5·6.5·9.5초 프레임 검사)",
+    "합계 170초 이하. 내레이션이 장면보다 길면 장면을 늘리고, 그래서 170초를 넘으면 렌더를 멈춘다",
+    "글에 em dash 금지, 숫자는 numbers 키로만"
+  ],
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "dur": 10.0,
+      "source": {"file": "inputs/onsite.mp4", "in": 0.0, "what": "On site: laptop in the basement garage, no signal, auto demo running, result row appears"},
+      "zoom": [{"t0": 1.0, "t1": 2.2, "z": 1.55, "cx": 0.64, "cy": 0.56}],
+      "boxes": [{"t0": 2.4, "t1": 9.7, "x": 0.50, "y": 0.26, "w": 0.32, "h": 0.40, "color": "high", "label": "{item_1}"}],
+      "result": {"t0": 0.3, "t1": 10.0, "risk": "high", "text": "{item_1} · {risk_1} risk · ran on {location_1} · {network_1}"},
+      "number": {"t0": 0.3, "t1": 10.0, "text": "Router on the test split: {router_item_k}/{router_item_n} items right · {walk_cloud_calls} cloud calls in a {walk_n}-photo walk"},
+      "say": [{"id": "L1", "at": 0.5}]
+    },
+    {
+      "id": "s02_problem",
+      "dur": 12.0,
+      "source": {"file": "inputs/broll-01.mp4", "in": 0.0, "what": "B-roll: helper photos of a leak stain and a propped-open fire door, slow push"},
+      "zoom": [{"t0": 0.0, "t1": 12.0, "z": 1.12, "cx": 0.5, "cy": 0.5}],
+      "caption": {"t0": 0.4, "t1": 11.8, "text": "Parking garages lose signal. The monthly walk-through still happens there."}
+    },
+    {
+      "id": "s03_device",
+      "dur": 18.0,
+      "source": {"file": "inputs/device-run.mp4", "in": 0.0, "what": "Screen: inspect view, photo in, result row with the on-device badge"},
+      "zoom": [{"t0": 3.0, "t1": 4.2, "z": 1.8, "cx": 0.78, "cy": 0.62}, {"t0": 11.0, "t1": 12.2, "z": 1.0, "cx": 0.5, "cy": 0.5}],
+      "boxes": [{"t0": 4.4, "t1": 10.6, "x": 0.58, "y": 0.44, "w": 0.30, "h": 0.22, "color": "accent", "label": "ran on {location_2}"}],
+      "result": {"t0": 0.6, "t1": 17.6, "risk": "medium", "text": "{item_2} · {risk_2} risk · ran on {location_2} · {latency_2} ms"}
+    },
+    {
+      "id": "s04_router",
+      "dur": 20.0,
+      "source": {"file": "inputs/routing-log.mp4", "in": 0.0, "what": "Screen: routing log, two on-device prompts disagree, only that photo goes to the cloud"},
+      "zoom": [{"t0": 1.5, "t1": 2.7, "z": 1.6, "cx": 0.40, "cy": 0.50}],
+      "boxes": [{"t0": 3.0, "t1": 12.0, "x": 0.30, "y": 0.40, "w": 0.40, "h": 0.18, "color": "medium", "label": "reason: {reason_4}"}],
+      "caption": {"t0": 0.5, "t1": 19.5, "text": "Two prompts on the device disagree, so only this photo goes to the cloud."},
+      "say": [{"id": "L2", "at": 0.6}]
+    },
+    {
+      "id": "s05_text_only",
+      "dur": 13.0,
+      "source": {"file": "inputs/privacy.mp4", "in": 0.0, "what": "Screen: a person or a plate may be in frame, the router sends a text description, no image bytes"},
+      "zoom": [{"t0": 1.0, "t1": 2.2, "z": 1.5, "cx": 0.70, "cy": 0.45}],
+      "boxes": [{"t0": 2.4, "t1": 11.5, "x": 0.55, "y": 0.30, "w": 0.34, "h": 0.20, "color": "accent", "label": "{img_bytes_5} image bytes sent"}],
+      "result": {"t0": 0.5, "t1": 12.6, "risk": "low", "text": "{item_5} · sent as text only · {text_bytes_5} text bytes"},
+      "say": [{"id": "L3", "at": 0.6}]
+    },
+    {
+      "id": "s06_offline",
+      "dur": 15.0,
+      "source": {"file": "inputs/offline.mp4", "in": 0.0, "what": "Screen: network off, results still render, cloud requests wait in a queue"},
+      "zoom": [{"t0": 2.0, "t1": 3.2, "z": 1.7, "cx": 0.85, "cy": 0.12}, {"t0": 8.0, "t1": 9.2, "z": 1.0, "cx": 0.5, "cy": 0.5}],
+      "boxes": [{"t0": 3.4, "t1": 7.8, "x": 0.62, "y": 0.06, "w": 0.30, "h": 0.16, "color": "accent", "label": "offline"}],
+      "caption": {"t0": 0.5, "t1": 14.6, "text": "With the network off, results still render. Cloud requests wait in a queue."}
+    },
+    {
+      "id": "s07_bench",
+      "dur": 24.0,
+      "source": {"file": "inputs/bench-table.png", "in": 0.0, "what": "Bench table from bench/out/summary.md: device only, cloud only, router on the test split"},
+      "zoom": [{"t0": 2.0, "t1": 3.4, "z": 1.45, "cx": 0.5, "cy": 0.62}],
+      "boxes": [{"t0": 3.6, "t1": 20.0, "x": 0.08, "y": 0.52, "w": 0.84, "h": 0.14, "color": "accent", "label": "router"}],
+      "number": {"t0": 0.5, "t1": 23.6, "text": "Router {router_item_k}/{router_item_n} · Cloud only {cloud_item_k}/{cloud_item_n} · Device only {device_item_k}/{device_item_n} (items right, test split)"}
+    },
+    {
+      "id": "s08_walk",
+      "dur": 12.0,
+      "source": {"file": "inputs/walk.mp4", "in": 0.0, "what": "Walk set: one pass through the garage, cloud calls per photo"},
+      "number": {"t0": 0.5, "t1": 11.6, "text": "{walk_n} photos in one walk · {walk_cloud_calls} cloud calls · {walk_offline_k}/{walk_n} finished offline"}
+    },
+    {
+      "id": "s09_report",
+      "dur": 12.0,
+      "source": {"file": "inputs/report.mp4", "in": 0.0, "what": "Screen: printable report, then the language menu switching through 10 languages"},
+      "zoom": [{"t0": 6.0, "t1": 7.2, "z": 1.5, "cx": 0.85, "cy": 0.10}],
+      "caption": {"t0": 0.5, "t1": 11.6, "text": "A printable report for the building manager. The interface switches between 10 languages."}
+    },
+    {
+      "id": "s10_why_hybrid",
+      "dur": 15.0,
+      "source": {"file": "inputs/why-hybrid.png", "in": 0.0, "what": "Diagram: Firebase AI Logic on device first, cloud only with a reason, App Check on the cloud path"},
+      "zoom": [{"t0": 0.0, "t1": 15.0, "z": 1.08, "cx": 0.5, "cy": 0.5}],
+      "caption": {"t0": 0.5, "t1": 14.6, "text": "Why hybrid: the photo stays on the device unless the router has a reason to send it."}
+    },
+    {
+      "id": "s11_end",
+      "dur": 9.0,
+      "source": {"file": "inputs/end.png", "in": 0.0, "what": "End: app URL, repository, built with Firebase AI Logic"},
+      "caption": {"t0": 0.5, "t1": 8.6, "text": "Dead-Zone Inspector · {app_url}"}
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+start 07:30:21
+✓ Initialized. View run at 
+https://modal.com/apps/g1mn/main/ap-sdz8TacXEKBCB7OcBjAa8j
+✓ Created objects.
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/cloud/modal_l0.py
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/probe.mjs
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/images/public-cc
+└── ✓ Created Function probe.
+run: node /work/spike/l0/probe.mjs --tag modal --out /work/spike/l0/results --chrome-arg --no-sandbox --chrome-arg --disable-dev-shm-usage --chrome-arg --ozone-platform=x11 --images /work/spike/l0/images/public-cc --download-timeout-min 35 --prompt-timeout-s 400 --retry-errors 2 --session-mode firebase --chrome-log /work/chrome.log --chrome-arg --enable-logging=stderr --chrome-arg --v=0 --prompts a,b
+  내려받는 중 2s 1%
+  내려받는 중 62s 42%
+  내려받는 중 122s 69%
+  내려받는 중 182s 90%
+  leak-1.jpg: water_leak/problem/high 12719ms tries 1 | b water_leak/problem/medium
+  leak-2.jpg: water_leak/problem/high 12673ms tries 1 | b water_leak/problem/medium
+  crack-1.jpg: crack/problem/high 11535ms tries 1 | b water_leak/problem/medium
+  crack-2.jpg: crack/problem/medium 11448ms tries 1 | b crack/problem/medium
+  blocked-1.jpg: passage/problem/high 11342ms tries 1 | b passage/problem/high
+  blocked-2.jpg: passage/problem/medium 11147ms tries 1 | b exit_sign/problem/high
+  propped-1.jpg: fire_door/problem/high 11775ms tries 1 | b passage/problem/high
+  propped-2.jpg: passage/problem/high 12727ms tries 1 | b passage/problem/high
+  ext-blocked-1.jpg: extinguisher_access/problem/high 12000ms tries 1 | b extinguisher_access/problem/high
+  ext-blocked-2.jpg: extinguisher_access/ok/low 13760ms tries 1 | b extinguisher_gauge/problem/high
+{"mode": "diag2", "rc": 0, "wall_s": 471, "saved": ["/Users/g1mn/work/firebase-2026/spike/l0/results/l0-modal-20261111-0730.json"], "verdicts": {"l0-modal-20261111-0730.json": "pass"}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/g1mn/main/ap-sdz8TacXEKBCB7OcBjAa8j
+exit 0
+end 07:38:22

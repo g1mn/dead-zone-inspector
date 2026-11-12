@@ -1,0 +1,28 @@
+✓ Initialized. View run at 
+https://modal.com/apps/g1mn/main/ap-xsbHm8NhdgZ9XuJVWahe4z
+✓ Created objects.
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/cloud/modal_l0.py
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/probe.mjs
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/images/public-cc
+└── ✓ Created Function probe.
+run: node /work/spike/l0/probe.mjs --tag modal --out /work/spike/l0/results --chrome-arg --no-sandbox --chrome-arg --disable-dev-shm-usage --chrome-arg --ozone-platform=x11 --images /work/spike/l0/images/public-cc --download-timeout-min 35 --prompt-timeout-s 400
+  내려받는 중 2s 1%
+  내려받는 중 63s 22%
+  내려받는 중 123s 33%
+  내려받는 중 183s 60%
+  내려받는 중 243s 88%
+  leak-1.jpg: water_leak/problem/medium 10926ms
+  leak-2.jpg: water_leak/problem/medium 11331ms
+  crack-1.jpg: UnknownError: An unknown error occurred: kErrorUnknown 8564ms
+  crack-2.jpg: crack/problem/medium 13449ms
+  blocked-1.jpg: passage/problem/high 8488ms
+  blocked-2.jpg: UnknownError: An unknown error occurred: kErrorUnknown 5325ms
+  propped-1.jpg: passage/problem/high 10984ms
+  propped-2.jpg: passage/problem/high 9009ms
+  ext-blocked-1.jpg: UnknownError: An unknown error occurred: kErrorUnknown 5400ms
+  ext-blocked-2.jpg: extinguisher_access/ok/none 12081ms
+{"mode": "full", "rc": 0, "wall_s": 413, "saved": ["/Users/g1mn/work/firebase-2026/spike/l0/results/l0-modal-20261111-0100.json"], "verdicts": {"l0-modal-20261111-0100.json": "partial"}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/g1mn/main/ap-xsbHm8NhdgZ9XuJVWahe4z
+exit 0

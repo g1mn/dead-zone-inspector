@@ -1,0 +1,142 @@
+{
+ "dataset": "public-cc",
+ "generated": "2026-11-10 19:11:45 KST",
+ "seed": 20261110,
+ "rule": "항목별로 id 정렬 뒤 random.Random(seed).shuffle. 보정 반은 문제·정상을 번갈아 k장(k = n>=12면 4, 아니면 3, 단 n//2 이하)까지 뽑되 각 상태에서 절반(내림)을 넘기지 않는다. 나머지는 시험 반",
+ "sealed": "시험 반은 FB11 전까지 열지 않는다(채점에 쓰지 않는다). 라우터 임계(router/thresholds.json)는 보정 반으로만 정한다. test_sha256로 목록이 바뀌지 않았는지 확인한다",
+ "test_sha256": "74c67d2a974be3c872abff1e9ba1af83a9b6e9adbbc1300a01f3b3364f4e493b",
+ "counts": {
+  "calibration": 20,
+  "test": 36,
+  "walk": 0,
+  "test_min": 30,
+  "sample_note": ""
+ },
+ "per_item": {
+  "균열": {
+   "n": 7,
+   "calibration": 3,
+   "test": 4,
+   "problem": 7,
+   "calibration_problem": 3,
+   "test_problem": 4
+  },
+  "누수 얼룩": {
+   "n": 8,
+   "calibration": 3,
+   "test": 5,
+   "problem": 7,
+   "calibration_problem": 3,
+   "test_problem": 4
+  },
+  "배수구 막힘": {
+   "n": 6,
+   "calibration": 3,
+   "test": 3,
+   "problem": 4,
+   "calibration_problem": 2,
+   "test_problem": 2
+  },
+  "비상구·유도 표시 가림·훼손": {
+   "n": 8,
+   "calibration": 3,
+   "test": 5,
+   "problem": 3,
+   "calibration_problem": 1,
+   "test_problem": 2
+  },
+  "소화기 압력계 범위": {
+   "n": 2,
+   "calibration": 1,
+   "test": 1,
+   "problem": 0,
+   "calibration_problem": 0,
+   "test_problem": 0
+  },
+  "소화기 접근 막힘": {
+   "n": 11,
+   "calibration": 3,
+   "test": 8,
+   "problem": 1,
+   "calibration_problem": 0,
+   "test_problem": 1
+  },
+  "열어 고정한 방화문": {
+   "n": 4,
+   "calibration": 1,
+   "test": 3,
+   "problem": 1,
+   "calibration_problem": 0,
+   "test_problem": 1
+  },
+  "통로 적치": {
+   "n": 10,
+   "calibration": 3,
+   "test": 7,
+   "problem": 2,
+   "calibration_problem": 1,
+   "test_problem": 1
+  }
+ },
+ "calibration": [
+  "crack-1",
+  "drain-5",
+  "exit-sign-1",
+  "exit-sign-3",
+  "exit-sign-5",
+  "ext-ok-2",
+  "q-door-6",
+  "q-drain-1",
+  "q-ext-6",
+  "q-garage-3",
+  "q-garage-5",
+  "q-gauge-1",
+  "q-gauge-3",
+  "q-passage-1",
+  "q2-crack-3",
+  "q2-crack-5",
+  "q2-drain-6",
+  "q2-leak-2",
+  "q2-leak-7",
+  "q2-leak-8"
+ ],
+ "test": [
+  "blocked-1",
+  "crack-2",
+  "crack-4",
+  "drain-6",
+  "exit-sign-2",
+  "exit-sign-6",
+  "exit-sign-7",
+  "ext-ok-1",
+  "ext-ok-6",
+  "gauge-1",
+  "gauge-3",
+  "leak-1",
+  "q-crack-1",
+  "q-crack-4",
+  "q-door-1",
+  "q-door-4",
+  "q-door-8",
+  "q-exit-1",
+  "q-exit-3",
+  "q-exit-4",
+  "q-exit-5",
+  "q-exit-6",
+  "q-ext-2",
+  "q-ext-4",
+  "q-ext-5",
+  "q-garage-1",
+  "q-garage-2",
+  "q-garage-4",
+  "q2-crack-4",
+  "q2-drain-2",
+  "q2-drain-4",
+  "q2-gauge-3",
+  "q2-gauge-4",
+  "q2-leak-1",
+  "q2-leak-3",
+  "q2-leak-5"
+ ],
+ "walk": []
+}

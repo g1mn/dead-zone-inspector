@@ -1,0 +1,1210 @@
+{
+ "dataset": "public-cc",
+ "generated": "2026-11-10 19:11:21 KST",
+ "truth": "우리 라벨. Claude가 이미지를 한 장씩 보고 붙였다. 실촬영 묶음의 정답(카드 줄 = 촬영자 의도)과 다르고 독립 2인 라벨이 없다",
+ "risk_basis": "risk-map.json",
+ "items": [
+  "누수 얼룩",
+  "균열",
+  "통로 적치",
+  "열어 고정한 방화문",
+  "소화기 접근 막힘",
+  "비상구·유도 표시 가림·훼손",
+  "배수구 막힘",
+  "소화기 압력계 범위",
+  "정상"
+ ],
+ "rows": [
+  {
+   "id": "leak-1",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 2.0",
+   "author": "w_lemay",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling,_Second_Floor_Hallway,_%E2%80%98Iolani_Palace,_King_Street,_Honolulu,_HI.jpg",
+   "privacy": [],
+   "note": "장식 천장, 얼룩 없음"
+  },
+  {
+   "id": "crack-1",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "JonRichfield",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Concrete_wall_cracking_as_its_steel_reinforcing_cracks_and_swells_9061v.jpg",
+   "privacy": [],
+   "note": "콘크리트 패널 균열과 박락, 철근 녹물"
+  },
+  {
+   "id": "crack-2",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "Sunolafjagtenben-hur",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_vertical_crack_in_concrete_retaining_wall_at_Medway_Park_Sports_Centre,_Gillingham,_Kent,_England.jpg",
+   "privacy": [],
+   "note": "벽돌 옹벽 세로 균열"
+  },
+  {
+   "id": "crack-4",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Shixart1985",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pipe_connected_to_wall_with_damaged_surface_in_urban_setting.jpg",
+   "privacy": [],
+   "note": "외벽 미장 가로 균열과 박락"
+  },
+  {
+   "id": "blocked-1",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Ruth Hartnup from Vancouver, Canada",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_Exit_-_Do_Not_Block_(53286277500).jpg",
+   "privacy": [],
+   "note": "비상구 문 앞 비어 있음, 'Do Not Block' 표지"
+  },
+  {
+   "id": "exit-sign-1",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "Georg Pik",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Broken_exit_sign_in_Russia.jpg",
+   "privacy": [],
+   "note": "비상구 표시 덮개 깨짐"
+  },
+  {
+   "id": "exit-sign-2",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glass_exit_sign_with_green_text.JPG",
+   "privacy": [],
+   "note": "유리 유도등 점등"
+  },
+  {
+   "id": "exit-sign-3",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Green_English-Chinese_exit_sign_on_clear_glass.JPG",
+   "privacy": [],
+   "note": "유리 유도등, 글자 보임"
+  },
+  {
+   "id": "exit-sign-5",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Green_English-Chinese_exit_sign_on_white_BG.JPG",
+   "privacy": [],
+   "note": "유도등 점등"
+  },
+  {
+   "id": "exit-sign-6",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Exit_sign_with_lighting_off.JPG",
+   "privacy": [],
+   "note": "유도등 꺼짐(제목 'lighting off'), 페인트 얼룩"
+  },
+  {
+   "id": "exit-sign-7",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "BrokenSphere",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Evergreen_Hotel_white_exit_sign_with_green_symbols.JPG",
+   "privacy": [],
+   "note": "그림 유도등 점등"
+  },
+  {
+   "id": "drain-5",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Bart Everson",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Storm_Drain_Clogged_-_Mid-City_New_Orleans.jpg",
+   "privacy": [],
+   "note": "빗물받이 덮개 위 쓰레기, 물 고임"
+  },
+  {
+   "id": "drain-6",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "L. Ulrich",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_reason_for_a_clogged_waterless_urinal_(3127748931).jpg",
+   "privacy": [],
+   "note": "세면대 배수구에서 꺼낸 머리카락 뭉치"
+  },
+  {
+   "id": "gauge-1",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "문제"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "Nhrjmhll",
+   "source_url": "https://commons.wikimedia.org/wiki/File:ABCs_of_Fire_Safety.jpg",
+   "privacy": [],
+   "note": "벽에 건 소화기, 앞 비어 있음(압력계는 안 보임)"
+  },
+  {
+   "id": "gauge-3",
+   "card_row": null,
+   "item": "소화기 압력계 범위",
+   "item_code": "extinguisher_gauge",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Muffet",
+   "source_url": "https://www.flickr.com/photos/53133240@N00/3279951",
+   "privacy": [],
+   "note": "바늘이 초록 FULL 칸"
+  },
+  {
+   "id": "ext-ok-1",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Roman Eisele",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hohenloher_Freilandmuseum_-_Baugruppe_M%C3%BChlental_-_Mahlm%C3%BChle_aus_Weipertshofen_-_Flur_-_blaue_Wand_mit_Feuerl%C3%B6scher_(2).jpg",
+   "privacy": [],
+   "note": "벽걸이 소화기, 앞 비어 있음"
+  },
+  {
+   "id": "ext-ok-2",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "by",
+   "license_raw": "CC BY 3.0",
+   "author": "Mibrahim74",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_in_wall_mount.jpg",
+   "privacy": [],
+   "note": "소화기함 안, 앞 비어 있음"
+  },
+  {
+   "id": "ext-ok-6",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Wolfmann",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_foam_extinguisher_(h%C3%A5ndslokker,_brannslukningsapparat,_pulverapparat,_skumapparat,_type_HOUSEGARD)_on_wall_in_primary_school_in_Eikelandsosen,_Fusa,_Hordaland,_Norway._Also_sign_and_fire_blanket._2018-03-23_C.jpg",
+   "privacy": [],
+   "note": "벽걸이 소화기와 표지, 앞 비어 있음"
+  },
+  {
+   "id": "q-crack-1",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "PattayaPatrol",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DSC_7573_A_long_dim_corridor_in_an_unfinished_or_abandoned_building_with_cracked_plaster_walls_and_puddles_reflecting_the_ceiling.jpg",
+   "privacy": [],
+   "note": "버려진 건물 복도, 벽 습기 얼룩·벗겨짐, 바닥 물 고임"
+  },
+  {
+   "id": "q-crack-4",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "Amal Kumar",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Damaged_plaster_diff_16k_(Amal_Kumar_via_Poly_Haven).jpg",
+   "privacy": [],
+   "note": "미장 박락과 균열, 벽돌 드러남(질감 사진)"
+  },
+  {
+   "id": "q-passage-1",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "ProjectManhattan .",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Corridor_at_an_HDB_flat.jpg",
+   "privacy": [],
+   "note": "아파트 공용 복도에 화분·자전거·선반 적치"
+  },
+  {
+   "id": "q-garage-1",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Cyueomchem",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_ALC_%E9%B4%A8%E8%84%B7%E6%B4%B2_%E5%88%A9%E6%9D%B1%E9%82%A8_Lei_Tung_Estate_%E5%88%A9%E6%9D%B1%E5%81%9C%E8%BB%8A%E5%A0%B4_Carpark_no_2_interior_yellow_line_arrow.jpg",
+   "privacy": [
+    "plate"
+   ],
+   "note": "주차 건물 안 차로 비어 있음, 기둥 소화기, 오토바이 번호판 일부 보임"
+  },
+  {
+   "id": "q-garage-2",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Gmontmagamet",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_Ocean_Terminal_%E6%B5%B7%E9%81%8B%E5%A4%A7%E5%BB%88_indoor_carpark_interior_Hourly_parking_sign_evening_Sept-2013.JPG",
+   "privacy": [
+    "face",
+    "plate"
+   ],
+   "note": "주차장 통로 비어 있음, 걷는 사람 2명 얼굴·번호판 보임"
+  },
+  {
+   "id": "q-garage-3",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Fouzhaupm",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Des_Voeux_Road_Central_Morrison_Street_West_Exchange_Tower_carpark_entrance_Aug-2010.JPG",
+   "privacy": [
+    "plate"
+   ],
+   "note": "주차장 회전판 구역 비어 있음, 트럭 번호판 보임"
+  },
+  {
+   "id": "q-garage-4",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Cucadremi",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_night_Harbour_City_indoor_Carpark_interior_reserved_May-2013.JPG",
+   "privacy": [
+    "plate"
+   ],
+   "note": "주차장 통로 비어 있음, 앞 번호판 보임"
+  },
+  {
+   "id": "q-garage-5",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "통로 적치",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Summahollicya",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_Shatin_night_%E6%B2%B3%E7%95%94%E8%8A%B1%E5%9C%92_Garden_Rivera_indoor_carpark_%E5%A4%A7%E6%B6%8C%E6%A9%8B%E8%B7%AF_Tai_Chung_Kiu_Road_April_2017_IX1_02.jpg",
+   "privacy": [
+    "plate"
+   ],
+   "note": "주차장 바닥 비어 있음, 번호판 보임"
+  },
+  {
+   "id": "q-door-1",
+   "card_row": null,
+   "item": "열어 고정한 방화문",
+   "item_code": "fire_door",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "열어 고정한 방화문",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Xufor",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_door_red.jpg",
+   "privacy": [],
+   "note": "빨간 방화문 닫힘(손만 보임)"
+  },
+  {
+   "id": "q-door-4",
+   "card_row": null,
+   "item": "열어 고정한 방화문",
+   "item_code": "fire_door",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "열어 고정한 방화문",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Bic",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Branddeur_Meelfabriek_Leiden_2.JPG",
+   "privacy": [],
+   "note": "미닫이 방화문이 열린 채"
+  },
+  {
+   "id": "q-door-6",
+   "card_row": null,
+   "item": "열어 고정한 방화문",
+   "item_code": "fire_door",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "열어 고정한 방화문",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Freireslo Miuexop OLp10",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_ML_Mid-levels_%E5%B9%B2%E5%BE%B7%E9%81%93_8_Conduct_Road_FV_A1303_Tycoon_Court_%E9%BA%97%E8%B1%AA%E9%96%A3_January_2016_DSC_006.jpg",
+   "privacy": [],
+   "note": "비상구 표시 아래 방화문 닫힘"
+  },
+  {
+   "id": "q-door-8",
+   "card_row": null,
+   "item": "열어 고정한 방화문",
+   "item_code": "fire_door",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "열어 고정한 방화문",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 4.0",
+   "author": "Hirho",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Art_K-s_Daimy%C5%8D_The_fire_door_on_the_5th_floor_Daimy%C5%8D_1-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20250630.jpg",
+   "privacy": [],
+   "note": "계단실 방화문 닫힘"
+  },
+  {
+   "id": "q-ext-2",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "ديفيد عادل وهبة خليل 2",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%AA%D8%AC%D8%B9_%D8%A7%D9%84%D8%AC%D8%A7%D9%81%D9%8A_158.jpg",
+   "privacy": [],
+   "note": "소화기함 2개, 앞 비어 있음"
+  },
+  {
+   "id": "q-ext-4",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "MarkBuckawicki",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Fire_Extinguisher.jpg",
+   "privacy": [],
+   "note": "벽 매립 소화기함, 앞 비어 있음"
+  },
+  {
+   "id": "q-ext-5",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "Kellykaneshiro",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Japan_earthquake_store_shelves.jpg",
+   "privacy": [
+    "face"
+   ],
+   "note": "매장 통로 바닥 소화기, 앞 비어 있음, 마스크 쓴 사람 멀리 보임"
+  },
+  {
+   "id": "q-ext-6",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 접근 막힘",
+    "status": "정상"
+   },
+   "license": "cc0",
+   "license_raw": "CC0",
+   "author": "ProjectManhattan",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Abc_fire_extinguisher.jpg",
+   "privacy": [],
+   "note": "벽걸이 소화기와 표지"
+  },
+  {
+   "id": "q-exit-1",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Panamitsu",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Warehouse_15_ceiling.jpg",
+   "privacy": [
+    "face"
+   ],
+   "note": "창고형 매장 천장 FIRE EXIT 표지, 광고판 속 얼굴"
+  },
+  {
+   "id": "q-exit-3",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 2.0",
+   "author": "Craig Wallace",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Corridor,_Raigmore_Emergency_Bunker_-_geograph.org.uk_-_6258049.jpg",
+   "privacy": [],
+   "note": "벙커 복도 비어 있음"
+  },
+  {
+   "id": "q-exit-4",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Panamitsu",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_The_Warehouse_04_aisles.jpg",
+   "privacy": [],
+   "note": "매장 진열 통로 비어 있음, 끝에 비상구 표지"
+  },
+  {
+   "id": "q-exit-5",
+   "card_row": null,
+   "item": "통로 적치",
+   "item_code": "passage",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 2.0",
+   "author": "Chris Downer",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Old-fashioned_Fire_Exit_sign_-_geograph.org.uk_-_959836.jpg",
+   "privacy": [],
+   "note": "'FIRE EXIT PLEASE KEEP CLEAR' 아래 출구를 벽돌로 막음"
+  },
+  {
+   "id": "q-exit-6",
+   "card_row": null,
+   "item": "비상구·유도 표시 가림·훼손",
+   "item_code": "exit_sign",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "비상구·유도 표시 가림·훼손",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "BeŻet",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fire_Exit_sign_missing_letters.jpg",
+   "privacy": [],
+   "note": "FIRE EXIT 표지 글자 빠짐"
+  },
+  {
+   "id": "q-drain-1",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "W.carter",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Drain_cover_on_a_lawn_in_Tuntorp.jpg",
+   "privacy": [],
+   "note": "잔디 위 돔형 배수구 덮개, 구멍 열려 있음"
+  },
+  {
+   "id": "q-gauge-1",
+   "card_row": null,
+   "item": "소화기 압력계 범위",
+   "item_code": "extinguisher_gauge",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "User:connortk",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gauge_of_fire_extinguisher.jpg",
+   "privacy": [],
+   "note": "바늘 195psi 초록 칸"
+  },
+  {
+   "id": "q-gauge-3",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Wolfmann",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Teknisk_rom_(School_build._Lilleh._Norway_2024-09._Mechan._room_Air_ventil._Hot_water_Heat_recov._unit)_Hovedfordeler_Varmeanlegg_Ventilasjon_Aggregat_Isolerte_r%C3%B8r_kanaler_elkabler_Varmegjenvinner_Avtrekksvifte_luftfilter_lager_vask_b.jpg",
+   "privacy": [],
+   "note": "기계실 벽 소화기, 앞 비어 있음"
+  },
+  {
+   "id": "q2-leak-1",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Frank Vincentz",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Am_Eskesberg_-_Kalktrichterofen_10_ies.jpg",
+   "privacy": [],
+   "note": "콘크리트 벽 백화 줄무늬"
+  },
+  {
+   "id": "q2-leak-2",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Kebabknight",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Porous-bricks.jpg",
+   "privacy": [],
+   "note": "벽돌 외벽 젖은 얼룩"
+  },
+  {
+   "id": "q2-leak-3",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Lionel Allorge",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voie_exp%C3%A9rimentale_de_l%27A%C3%A9rotrain_le_1er_mai_2012_%C3%A0_Limours_18.jpg",
+   "privacy": [],
+   "note": "콘크리트 아래면 백화 고드름"
+  },
+  {
+   "id": "q2-leak-5",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Patrick Oberdörfer",
+   "source_url": "https://commons.wikimedia.org/wiki/File:U-Bahn-Moosach_Wasserschaden.jpg",
+   "privacy": [],
+   "note": "지하철역 벽 누수 얼룩"
+  },
+  {
+   "id": "q2-leak-7",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Frank Vincentz",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Am_Eskesberg_-_Kalktrichterofen_07_ies.jpg",
+   "privacy": [],
+   "note": "벽돌 백화와 고드름"
+  },
+  {
+   "id": "q2-leak-8",
+   "card_row": null,
+   "item": "누수 얼룩",
+   "item_code": "water_leak",
+   "status": "문제",
+   "risk": "low",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "누수 얼룩",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.1 jp",
+   "author": "日: Jnn",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Efflorescence0663253.JPG",
+   "privacy": [],
+   "note": "콘크리트 슬래브 끝 녹물 얼룩과 백화"
+  },
+  {
+   "id": "q2-crack-3",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Cewjones01",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Crack_above_fireplace.jpg",
+   "privacy": [],
+   "note": "벽난로 위 큰 균열"
+  },
+  {
+   "id": "q2-crack-4",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Draceane",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ostr%C3%A9,_kalv%C3%A1rie,_2020_(05).jpg",
+   "privacy": [],
+   "note": "석조 벽 세로 균열"
+  },
+  {
+   "id": "q2-crack-5",
+   "card_row": null,
+   "item": "균열",
+   "item_code": "crack",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "균열",
+    "status": "문제"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 2.0",
+   "author": "James T M Towill",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_%27Tell-Tale%27_on_Clyde_Bridge_-_geograph.org.uk_-_6903069.jpg",
+   "privacy": [],
+   "note": "균열 위 균열 측정 게이지"
+  },
+  {
+   "id": "q2-drain-2",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 4.0",
+   "author": "Sgconlaw",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blocked_floor_drain.jpg",
+   "privacy": [],
+   "note": "바닥 배수구 덮개 열림, 안쪽 찌꺼기"
+  },
+  {
+   "id": "q2-drain-4",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Aquadeko",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Odp%C5%82yw_liniowy_w_kabinie_otwartej.jpg",
+   "privacy": [],
+   "note": "샤워실 선형 배수구 깨끗함(제품 사진에 가까움)"
+  },
+  {
+   "id": "q2-drain-6",
+   "card_row": null,
+   "item": "배수구 막힘",
+   "item_code": "drain",
+   "status": "문제",
+   "risk": "medium",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "배수구 막힘",
+    "status": "정상"
+   },
+   "license": "by-sa",
+   "license_raw": "CC BY-SA 3.0",
+   "author": "Werner Steinheuser",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Schmetterlingsm%C3%BCcke_Substrat_in_Abfluss.JPG",
+   "privacy": [],
+   "note": "배수관 안 찌꺼기 막힘"
+  },
+  {
+   "id": "q2-gauge-3",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "정상",
+   "risk": "none",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Joelk75",
+   "source_url": "https://www.flickr.com/photos/75001512@N00/6663059223",
+   "privacy": [],
+   "note": "소화기함 안 소화기, 앞 비어 있음"
+  },
+  {
+   "id": "q2-gauge-4",
+   "card_row": null,
+   "item": "소화기 접근 막힘",
+   "item_code": "extinguisher_access",
+   "status": "문제",
+   "risk": "high",
+   "staged": false,
+   "walk": false,
+   "label_source": "우리 라벨(Claude 육안, 독립 2인 라벨 아님)",
+   "query_label": {
+    "item": "소화기 압력계 범위",
+    "status": "문제"
+   },
+   "license": "by",
+   "license_raw": "CC BY 2.0",
+   "author": "Javier Aroche",
+   "source_url": "https://www.flickr.com/photos/31479545@N00/2056573230",
+   "privacy": [],
+   "note": "소화기함이 비어 있음(소화기 없음)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-bench/
+# 공개 CC 사진 사본(심사용 기록용). 저장소 공개 범위는 A6 때 정한다(FB07)
+public/replay/photos/
+dist-device-bench/

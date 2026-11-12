@@ -1,0 +1,1859 @@
+{
+ "file": "spike/l0/results/l0-modal-20261111-0554.json",
+ "tool": "spike/l0/probe.mjs",
+ "started": "2026-11-11 05:54:02 KST",
+ "machine": {
+  "platform": "linux",
+  "release": "4.19.0-gvisor",
+  "arch": "x64",
+  "cpus": 4,
+  "cpu_model": "unknown",
+  "ram_gb": 25.8,
+  "node": "v24.15.0",
+  "cpu": {
+   "count_seen": 4,
+   "model": "unknown"
+  },
+  "os": "Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64",
+  "modal": {
+   "cpu_request": [
+    4.0,
+    4.0
+   ],
+   "memory_mib": [
+    16384,
+    24576
+   ],
+   "timeout_s": 7200,
+   "chrome_args": [
+    "--no-sandbox",
+    "--disable-dev-shm-usage",
+    "--ozone-platform=x11"
+   ],
+   "chrome_deb": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
+   "node": "v24.15.0",
+   "region": "ap-southeast",
+   "cloud": "CLOUD_PROVIDER_AZURE"
+  },
+  "container": {
+   "os_cpu_count": 4,
+   "sched_affinity": 4,
+   "cpuinfo_processors": 4,
+   "cpu_models": [
+    "unknown"
+   ],
+   "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+   "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+   "meminfo_head": [
+    "MemTotal:       25165824 kB",
+    "MemFree:        25110320 kB",
+    "MemAvailable:   25110320 kB",
+    "Buffers:               0 kB"
+   ],
+   "df": "Filesystem        1B-blocks    Used    Available Use% Mounted on\nnone           549755813888 5820416 549749993472   1% /\nnone           549755813888 5820416 549749993472   1% /\nnone           549755813888 5820416 549749993472   1% /",
+   "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+   "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.412249] Searching for socket adapter...\n[    0.412472] Gathering forks...\n[    0.518073] Synthesizing system calls...\n[    0.796706] Verifying that no non-zero bytes made their way into /dev/zero...\n[    1.276720] Preparing for the zombie uprising...\n[    1.690292] Reticulating splines...\n[    1.950242] Checking naughty and nice process list...\n[    2.184114] Accelerating teletypewriter to 9600 baud...\n[    2.672133] Asking an AI agent to fix the bugs...\n[    3.115485] Recruiting cron-ies...\n[    3.172069] Ready!"
+  },
+  "chrome_rss": {
+   "max_mb": 10174,
+   "timeline": [
+    {
+     "t_s": 10,
+     "chrome_rss_mb": 5369
+    },
+    {
+     "t_s": 70,
+     "chrome_rss_mb": 4203
+    },
+    {
+     "t_s": 130,
+     "chrome_rss_mb": 9834
+    },
+    {
+     "t_s": 190,
+     "chrome_rss_mb": 9930
+    }
+   ],
+   "how": "ps rss 합, 10초 간격(표는 60초마다)"
+  },
+  "service_rss": {
+   "how": "ps rss, 2초 간격, args에 on_device_model이 든 chrome 프로세스",
+   "service_pids": [
+    {
+     "pid": 225,
+     "first_t_s": 4.0,
+     "last_t_s": 6.0,
+     "max_rss_mb": 359,
+     "samples": 2
+    },
+    {
+     "pid": 459,
+     "first_t_s": 94.5,
+     "last_t_s": 197.3,
+     "max_rss_mb": 5945,
+     "samples": 52
+    },
+    {
+     "pid": 781,
+     "first_t_s": 197.3,
+     "last_t_s": 197.3,
+     "max_rss_mb": 359,
+     "samples": 1
+    },
+    {
+     "pid": 459,
+     "first_t_s": 199.3,
+     "last_t_s": 199.3,
+     "max_rss_mb": 5638,
+     "samples": 1
+    },
+    {
+     "pid": 781,
+     "first_t_s": 199.3,
+     "last_t_s": 199.3,
+     "max_rss_mb": 359,
+     "samples": 1
+    }
+   ],
+   "restarts": 4,
+   "rows": [
+    {
+     "t_s": 4.0,
+     "pid": 225,
+     "rss_mb": 359
+    },
+    {
+     "t_s": 6.0,
+     "pid": 225,
+     "rss_mb": 359
+    },
+    {
+     "t_s": 94.5,
+     "pid": 459,
+     "rss_mb": 2572
+    },
+    {
+     "t_s": 96.7,
+     "pid": 459,
+     "rss_mb": 2781
+    },
+    {
+     "t_s": 98.7,
+     "pid": 459,
+     "rss_mb": 3996
+    },
+    {
+     "t_s": 100.7,
+     "pid": 459,
+     "rss_mb": 4649
+    },
+    {
+     "t_s": 102.7,
+     "pid": 459,
+     "rss_mb": 4649
+    },
+    {
+     "t_s": 104.7,
+     "pid": 459,
+     "rss_mb": 4754
+    },
+    {
+     "t_s": 106.7,
+     "pid": 459,
+     "rss_mb": 5461
+    },
+    {
+     "t_s": 108.7,
+     "pid": 459,
+     "rss_mb": 5486
+    },
+    {
+     "t_s": 110.8,
+     "pid": 459,
+     "rss_mb": 5495
+    },
+    {
+     "t_s": 112.8,
+     "pid": 459,
+     "rss_mb": 5495
+    },
+    {
+     "t_s": 114.8,
+     "pid": 459,
+     "rss_mb": 5569
+    },
+    {
+     "t_s": 116.8,
+     "pid": 459,
+     "rss_mb": 5558
+    },
+    {
+     "t_s": 118.8,
+     "pid": 459,
+     "rss_mb": 5567
+    },
+    {
+     "t_s": 120.8,
+     "pid": 459,
+     "rss_mb": 5571
+    },
+    {
+     "t_s": 122.8,
+     "pid": 459,
+     "rss_mb": 5571
+    },
+    {
+     "t_s": 124.9,
+     "pid": 459,
+     "rss_mb": 5560
+    },
+    {
+     "t_s": 126.9,
+     "pid": 459,
+     "rss_mb": 5562
+    },
+    {
+     "t_s": 128.9,
+     "pid": 459,
+     "rss_mb": 5569
+    },
+    {
+     "t_s": 130.9,
+     "pid": 459,
+     "rss_mb": 5573
+    },
+    {
+     "t_s": 132.9,
+     "pid": 459,
+     "rss_mb": 5573
+    },
+    {
+     "t_s": 134.9,
+     "pid": 459,
+     "rss_mb": 5562
+    },
+    {
+     "t_s": 136.9,
+     "pid": 459,
+     "rss_mb": 5945
+    },
+    {
+     "t_s": 138.9,
+     "pid": 459,
+     "rss_mb": 5577
+    },
+    {
+     "t_s": 140.9,
+     "pid": 459,
+     "rss_mb": 5577
+    },
+    {
+     "t_s": 143.0,
+     "pid": 459,
+     "rss_mb": 5567
+    },
+    {
+     "t_s": 145.0,
+     "pid": 459,
+     "rss_mb": 5566
+    },
+    {
+     "t_s": 147.0,
+     "pid": 459,
+     "rss_mb": 5573
+    },
+    {
+     "t_s": 149.0,
+     "pid": 459,
+     "rss_mb": 5577
+    },
+    {
+     "t_s": 151.0,
+     "pid": 459,
+     "rss_mb": 5577
+    },
+    {
+     "t_s": 153.0,
+     "pid": 459,
+     "rss_mb": 5566
+    },
+    {
+     "t_s": 155.0,
+     "pid": 459,
+     "rss_mb": 5642
+    },
+    {
+     "t_s": 157.0,
+     "pid": 459,
+     "rss_mb": 5645
+    },
+    {
+     "t_s": 159.1,
+     "pid": 459,
+     "rss_mb": 5645
+    },
+    {
+     "t_s": 161.1,
+     "pid": 459,
+     "rss_mb": 5637
+    },
+    {
+     "t_s": 163.1,
+     "pid": 459,
+     "rss_mb": 5644
+    },
+    {
+     "t_s": 165.1,
+     "pid": 459,
+     "rss_mb": 5647
+    },
+    {
+     "t_s": 167.1,
+     "pid": 459,
+     "rss_mb": 5647
+    },
+    {
+     "t_s": 169.1,
+     "pid": 459,
+     "rss_mb": 5637
+    },
+    {
+     "t_s": 171.1,
+     "pid": 459,
+     "rss_mb": 5644
+    },
+    {
+     "t_s": 173.1,
+     "pid": 459,
+     "rss_mb": 5647
+    },
+    {
+     "t_s": 175.2,
+     "pid": 459,
+     "rss_mb": 5647
+    },
+    {
+     "t_s": 177.2,
+     "pid": 459,
+     "rss_mb": 5637
+    },
+    {
+     "t_s": 179.2,
+     "pid": 459,
+     "rss_mb": 5639
+    },
+    {
+     "t_s": 181.2,
+     "pid": 459,
+     "rss_mb": 5649
+    },
+    {
+     "t_s": 183.2,
+     "pid": 459,
+     "rss_mb": 5649
+    },
+    {
+     "t_s": 185.2,
+     "pid": 459,
+     "rss_mb": 5639
+    },
+    {
+     "t_s": 187.2,
+     "pid": 459,
+     "rss_mb": 5639
+    },
+    {
+     "t_s": 189.2,
+     "pid": 459,
+     "rss_mb": 5645
+    },
+    {
+     "t_s": 191.3,
+     "pid": 459,
+     "rss_mb": 5649
+    },
+    {
+     "t_s": 193.3,
+     "pid": 459,
+     "rss_mb": 5649
+    },
+    {
+     "t_s": 195.3,
+     "pid": 459,
+     "rss_mb": 5639
+    },
+    {
+     "t_s": 197.3,
+     "pid": 459,
+     "rss_mb": 5638
+    },
+    {
+     "t_s": 197.3,
+     "pid": 781,
+     "rss_mb": 359
+    },
+    {
+     "t_s": 199.3,
+     "pid": 459,
+     "rss_mb": 5638
+    },
+    {
+     "t_s": 199.3,
+     "pid": 781,
+     "rss_mb": 359
+    }
+   ],
+   "distinct_pids": 3,
+   "restarts_note": "restarts 4는 두 프로세스가 같이 있을 때 표본이 번갈아 나온 것까지 센 값이라 크래시 수가 아니다. 크래시 수는 crash_dumps.count=0(FB04 11-11 05:5x 정정)"
+  },
+  "latency_note": "지연은 이 사양(Modal CPU 4코어 요청·상한, 메모리 16GiB 요청·24GiB 상한, GPU 없음, gVisor, Xvfb)에서만 뜻이 있다. cpus 4·ram_gb 25.8은 상한 값이다(gVisor가 상한을 보여 준다). 상한 없이 요청만 준 pre 회차는 호스트 값(20코어·425.7GB)이 보였다"
+ },
+ "args": [
+  "--tag",
+  "modal",
+  "--out",
+  "/work/spike/l0/results",
+  "--chrome-arg",
+  "--no-sandbox",
+  "--chrome-arg",
+  "--disable-dev-shm-usage",
+  "--chrome-arg",
+  "--ozone-platform=x11",
+  "--images",
+  "/work/spike/l0/images/public-cc",
+  "--download-timeout-min",
+  "35",
+  "--prompt-timeout-s",
+  "400",
+  "--retry-errors",
+  "2",
+  "--session-mode",
+  "fresh-drop",
+  "--chrome-log",
+  "/work/chrome.log",
+  "--chrome-arg",
+  "--enable-logging=stderr",
+  "--chrome-arg",
+  "--v=0"
+ ],
+ "smoke": false,
+ "bypass": false,
+ "profile": "/work/.chrome-bench",
+ "cdp_port": 9341,
+ "chrome": {
+  "path": "/usr/bin/google-chrome",
+  "version": "Chrome/157.0.8103.50",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "cmdline": "/usr/bin/google-chrome --no-sandbox --disable-dev-shm-usage --ozone-platform=x11 --enable-logging=stderr --v=0 --user-data-dir=/work/.chrome-bench --remote-debugging-port=9341 --remote-debugging-address=127.0.0.1 --no-first-run --no-default-browser-check --disable-default-apps --window-size=1280,900 about:blank",
+  "pid": 29
+ },
+ "options": {
+  "expectedInputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   },
+   {
+    "type": "image"
+   }
+  ],
+  "expectedOutputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   }
+  ]
+ },
+ "prompts": [
+  "a"
+ ],
+ "session_mode": "fresh-drop",
+ "risk_map_source": "probe.mjs 기본값",
+ "labels_note": "라벨은 우리 라벨(공개 CC 사진, Claude가 고름). 일치 수는 시범 참고용이고 증거가 아니다",
+ "free_disk_before": {
+  "statfs_gb": 549.75,
+  "gb": 549.75
+ },
+ "free_gb_before": 549.75,
+ "memory_before": {
+  "pct": 99,
+  "source": "/proc/meminfo MemAvailable"
+ },
+ "local_state_flags_written": [
+  "prompt-api@1",
+  "prompt-api-multimodal-input@1"
+ ],
+ "local_state_flags_after": null,
+ "flags_ui": {
+  "check": {
+   "prompt-api": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Enabled Multilingual",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "prompt-api-multimodal-input": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "optimization-guide-on-device-model": {
+    "found": false
+   }
+  }
+ },
+ "internals_before_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nGPU blocked\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nBroker Type\nManifestBrokerState\nPerformance Class\nNot available yet\nManifest Path\nN/A\nManifest Loaded\nfalse\nModel crash count (current/maximum):\n0\n/\n3\nReset\nView global crash reports (chrome://crashes)\nManifest Criteria\nEnabled by feature flag\ntrue\nEnabled by enterprise policy\ntrue\nEnabled by user setting\ntrue\nEnough disk space to install\nN/A\nEnough disk space to retain\nN/A\nAssets\nName\nVersion\nState\nProgress\nError\nUse Cases\nName\nRequested\nUnavailable Reason\nModels\nName\nFolder Size\nWeights Path\nBackend Type\nUninstall Models",
+ "internals_after_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nGPU blocked\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nBroker Type\nManifestBrokerState\nPerformance Class\nGpuBlocked\nPossible Capabilities\nImage\nManifest Path\n/work/.chrome-bench/OptimizationGuideModelsManifest/1.20261018.2\nManifest Loaded\ntrue\nModel crash count (current/maximum):\n0\n/\n3\nReset\nView global crash reports (chrome://crashes)\nManifest Criteria\nEnabled by feature flag\ntrue\nEnabled by enterprise policy\ntrue\nEnabled by user setting\ntrue\nEnough VRAM\nfalse (0 MiB actual, 3000 MiB required)\nDevice Capable\ntrue\nEnough disk space to install\ntrue (524275 MiB available, 20480 MiB required)\nEnough disk space to retain\ntrue (524275 MiB available, 5120 MiB required)\nAssets\nName\nVersion\nState\nProgress\nError\nlaya_en_s512_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nlaya_ml_s256_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nnano_v3_cpu_component\n2025.8.21.1028\nReady\n100%\nNone\nproofreader_small_expert_model_component\n2026.6.3.1603\nNot Installed\n0%\nNone\ngemma4_component\n2026.8.7.929\nNot Installed\n0%\nNone\nsummarizer_small_expert_model_component\n2026.6.3.1604\nNot Installed\n0%\nNone\nlaya_en_s256_wint8_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nUse Cases\nName\nRequested\nUnavailable Reason\ncompose\nNot Supported\nhistory_query_intent\nNot Supported\nhistory_search\nNot Supported\nlaya_en_s256_wint8\nPending Usage\nlaya_en_s512_wfp16\nPending Usage\nlaya_ml_s256_wfp16\nPending Usage\npermissions_ai\nNot Supported\nprompt_api\nAvailable\nprompt_api_gemma4\nPending Usage\nproofreader_api\nPending Usage\nscam_detection\nAvailable\nspeech_recognition\nNot Supported\nspeech_recognition_small_expert_model\nNot Supported\nsummarizer_api\nAvailable\nsummarizer_gemma4\nPending Usage\nsummarizer_small_expert_model\nPending Usage\ntest\nNot Supported\nwriting_assistance_api\nAvailable\nwriting_assistance_api_gemma4\nPending Usage\nModels\nName\nFolder Size\nWeights Path\nBackend Type\ngemma4_cpu_model\n0\nMiB\nCPU\nlaya_en_s256_wint8\n0\nMiB\nCPU\nlaya_en_s512_wfp16\n0\nMiB\nCPU\nlaya_ml_s256_wfp16\n0\nMiB\nCPU\nnano_v3_cpu_model\n4,238.72\nMiB\n/work/.chrome-bench/OptGuideOnDeviceModel/2025.8.21.1028/weights.bin\nCPU\nproofreader_small_expert_model\n0\nMiB\nCPU\nsummarizer_small_expert_model\n0\nMiB\nCPU\nUninstall Models",
+ "internals_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nGPU blocked\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nBroker Type\nManifestBrokerState\nPerformance Class\nGpuBlocked\nPossible Capabilities\nImage\nManifest Path\n/work/.chrome-bench/OptimizationGuideModelsManifest/1.20261018.2\nManifest Loaded\ntrue\nModel crash count (current/maximum):\n0\n/\n3\nReset\nView global crash reports (chrome://crashes)\nManifest Criteria\nEnabled by feature flag\ntrue\nEnabled by enterprise policy\ntrue\nEnabled by user setting\ntrue\nEnough VRAM\nfalse (0 MiB actual, 3000 MiB required)\nDevice Capable\ntrue\nEnough disk space to install\ntrue (524275 MiB available, 20480 MiB required)\nEnough disk space to retain\ntrue (524275 MiB available, 5120 MiB required)\nAssets\nName\nVersion\nState\nProgress\nError\nlaya_en_s512_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nlaya_ml_s256_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nnano_v3_cpu_component\n2025.8.21.1028\nReady\n100%\nNone\nproofreader_small_expert_model_component\n2026.6.3.1603\nNot Installed\n0%\nNone\ngemma4_component\n2026.8.7.929\nNot Installed\n0%\nNone\nsummarizer_small_expert_model_component\n2026.6.3.1604\nNot Installed\n0%\nNone\nlaya_en_s256_wint8_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nUse Cases\nName\nRequested\nUnavailable Reason\ncompose\nNot Supported\nhistory_query_intent\nNot Supported\nhistory_search\nNot Supported\nlaya_en_s256_wint8\nPending Usage\nlaya_en_s512_wfp16\nPending Usage\nlaya_ml_s256_wfp16\nPending Usage\npermissions_ai\nNot Supported\nprompt_api\nAvailable\nprompt_api_gemma4\nPending Usage\nproofreader_api\nPending Usage\nscam_detection\nAvailable\nspeech_recognition\nNot Supported\nspeech_recognition_small_expert_model\nNot Supported\nsummarizer_api\nAvailable\nsummarizer_gemma4\nPending Usage\nsummarizer_small_expert_model\nPending Usage\ntest\nNot Supported\nwriting_assistance_api\nAvailable\nwriting_assistance_api_gemma4\nPending Usage\nModels\nName\nFolder Size\nWeights Path\nBackend Type\ngemma4_cpu_model\n0\nMiB\nCPU\nlaya_en_s256_wint8\n0\nMiB\nCPU\nlaya_en_s512_wfp16\n0\nMiB\nCPU\nlaya_ml_s256_wfp16\n0\nMiB\nCPU\nnano_v3_cpu_model\n4,238.72\nMiB\n/work/.chrome-bench/OptGuideOnDeviceModel/2025.8.21.1028/weights.bin\nCPU\nproofreader_small_expert_model\n0\nMiB\nCPU\nsummarizer_small_expert_model\n0\nMiB\nCPU\nUninstall Models",
+ "internals_facts": {
+  "performance_class": "GpuBlocked",
+  "device_performance_class": "GPU blocked",
+  "enough_disk_install": "true (524275 MiB available, 20480 MiB required)",
+  "enough_disk_retain": "true (524275 MiB available, 5120 MiB required)",
+  "enabled_by_feature_flag": "true",
+  "prompt_api_use_case": "Available"
+ },
+ "api_present": true,
+ "availability": "downloadable",
+ "availability_after": "available",
+ "download": {
+  "clicked": true,
+  "activation": true,
+  "events": [
+   {
+    "t_ms": 316,
+    "loaded": 0
+   },
+   {
+    "t_ms": 466,
+    "loaded": 0.0040740966796875
+   },
+   {
+    "t_ms": 617,
+    "loaded": 0.00885009765625
+   },
+   {
+    "t_ms": 811,
+    "loaded": 0.011566162109375
+   },
+   {
+    "t_ms": 1019,
+    "loaded": 0.017669677734375
+   },
+   {
+    "t_ms": 1325,
+    "loaded": 0.0210723876953125
+   },
+   {
+    "t_ms": 1533,
+    "loaded": 0.025146484375
+   },
+   {
+    "t_ms": 1713,
+    "loaded": 0.0292205810546875
+   },
+   {
+    "t_ms": 1939,
+    "loaded": 0.0333251953125
+   },
+   {
+    "t_ms": 2142,
+    "loaded": 0.0374603271484375
+   },
+   {
+    "t_ms": 2315,
+    "loaded": 0.0418548583984375
+   },
+   {
+    "t_ms": 2497,
+    "loaded": 0.0463104248046875
+   },
+   {
+    "t_ms": 2662,
+    "loaded": 0.050750732421875
+   },
+   {
+    "t_ms": 2839,
+    "loaded": 0.05596923828125
+   },
+   {
+    "t_ms": 3145,
+    "loaded": 0.0605926513671875
+   },
+   {
+    "t_ms": 3312,
+    "loaded": 0.0665130615234375
+   },
+   {
+    "t_ms": 3504,
+    "loaded": 0.0718841552734375
+   },
+   {
+    "t_ms": 3825,
+    "loaded": 0.0756683349609375
+   },
+   {
+    "t_ms": 4609,
+    "loaded": 0.0814971923828125
+   },
+   {
+    "t_ms": 4841,
+    "loaded": 0.0869598388671875
+   },
+   {
+    "t_ms": 5008,
+    "loaded": 0.09271240234375
+   },
+   {
+    "t_ms": 5177,
+    "loaded": 0.098236083984375
+   },
+   {
+    "t_ms": 5337,
+    "loaded": 0.103271484375
+   },
+   {
+    "t_ms": 5524,
+    "loaded": 0.1076507568359375
+   },
+   {
+    "t_ms": 5710,
+    "loaded": 0.113311767578125
+   },
+   {
+    "t_ms": 5881,
+    "loaded": 0.11895751953125
+   },
+   {
+    "t_ms": 6062,
+    "loaded": 0.1236724853515625
+   },
+   {
+    "t_ms": 6219,
+    "loaded": 0.1277008056640625
+   },
+   {
+    "t_ms": 6422,
+    "loaded": 0.13336181640625
+   },
+   {
+    "t_ms": 6591,
+    "loaded": 0.1387786865234375
+   },
+   {
+    "t_ms": 6824,
+    "loaded": 0.144012451171875
+   },
+   {
+    "t_ms": 6976,
+    "loaded": 0.1463775634765625
+   },
+   {
+    "t_ms": 7131,
+    "loaded": 0.148406982421875
+   },
+   {
+    "t_ms": 7282,
+    "loaded": 0.150787353515625
+   },
+   {
+    "t_ms": 7720,
+    "loaded": 0.1533203125
+   },
+   {
+    "t_ms": 7959,
+    "loaded": 0.1582183837890625
+   },
+   {
+    "t_ms": 8395,
+    "loaded": 0.16168212890625
+   },
+   {
+    "t_ms": 8593,
+    "loaded": 0.1662445068359375
+   },
+   {
+    "t_ms": 8752,
+    "loaded": 0.170806884765625
+   },
+   {
+    "t_ms": 8930,
+    "loaded": 0.175811767578125
+   },
+   {
+    "t_ms": 9313,
+    "loaded": 0.1790771484375
+   },
+   {
+    "t_ms": 9551,
+    "loaded": 0.182891845703125
+   },
+   {
+    "t_ms": 9753,
+    "loaded": 0.18670654296875
+   },
+   {
+    "t_ms": 9928,
+    "loaded": 0.1908721923828125
+   },
+   {
+    "t_ms": 20570,
+    "loaded": 0.1935577392578125
+   },
+   {
+    "t_ms": 20851,
+    "loaded": 0.197357177734375
+   },
+   {
+    "t_ms": 21025,
+    "loaded": 0.201934814453125
+   },
+   {
+    "t_ms": 21191,
+    "loaded": 0.2056884765625
+   },
+   {
+    "t_ms": 21403,
+    "loaded": 0.2102508544921875
+   },
+   {
+    "t_ms": 21567,
+    "loaded": 0.2140960693359375
+   },
+   {
+    "t_ms": 21997,
+    "loaded": 0.2163848876953125
+   },
+   {
+    "t_ms": 22409,
+    "loaded": 0.220794677734375
+   },
+   {
+    "t_ms": 22602,
+    "loaded": 0.2254638671875
+   },
+   {
+    "t_ms": 22775,
+    "loaded": 0.228515625
+   },
+   {
+    "t_ms": 23350,
+    "loaded": 0.2322998046875
+   },
+   {
+    "t_ms": 23557,
+    "loaded": 0.23687744140625
+   },
+   {
+    "t_ms": 24075,
+    "loaded": 0.24066162109375
+   },
+   {
+    "t_ms": 24260,
+    "loaded": 0.2452392578125
+   },
+   {
+    "t_ms": 24445,
+    "loaded": 0.2498321533203125
+   },
+   {
+    "t_ms": 24683,
+    "loaded": 0.2543792724609375
+   },
+   {
+    "t_ms": 24861,
+    "loaded": 0.25897216796875
+   },
+   {
+    "t_ms": 25050,
+    "loaded": 0.26348876953125
+   },
+   {
+    "t_ms": 25229,
+    "loaded": 0.2672882080078125
+   },
+   {
+    "t_ms": 25398,
+    "loaded": 0.2711029052734375
+   },
+   {
+    "t_ms": 25614,
+    "loaded": 0.2757110595703125
+   },
+   {
+    "t_ms": 26309,
+    "loaded": 0.2794952392578125
+   },
+   {
+    "t_ms": 26484,
+    "loaded": 0.2833099365234375
+   },
+   {
+    "t_ms": 26711,
+    "loaded": 0.287109375
+   },
+   {
+    "t_ms": 26893,
+    "loaded": 0.2909088134765625
+   },
+   {
+    "t_ms": 27057,
+    "loaded": 0.29547119140625
+   },
+   {
+    "t_ms": 27222,
+    "loaded": 0.300048828125
+   },
+   {
+    "t_ms": 29448,
+    "loaded": 0.3030853271484375
+   },
+   {
+    "t_ms": 29632,
+    "loaded": 0.30767822265625
+   },
+   {
+    "t_ms": 30306,
+    "loaded": 0.312255859375
+   },
+   {
+    "t_ms": 30834,
+    "loaded": 0.316802978515625
+   },
+   {
+    "t_ms": 30998,
+    "loaded": 0.3216552734375
+   },
+   {
+    "t_ms": 31199,
+    "loaded": 0.325225830078125
+   },
+   {
+    "t_ms": 31735,
+    "loaded": 0.3294525146484375
+   },
+   {
+    "t_ms": 32004,
+    "loaded": 0.3328399658203125
+   },
+   {
+    "t_ms": 32160,
+    "loaded": 0.336669921875
+   },
+   {
+    "t_ms": 32348,
+    "loaded": 0.3412017822265625
+   },
+   {
+    "t_ms": 32565,
+    "loaded": 0.34576416015625
+   },
+   {
+    "t_ms": 32748,
+    "loaded": 0.349578857421875
+   },
+   {
+    "t_ms": 33049,
+    "loaded": 0.3533782958984375
+   },
+   {
+    "t_ms": 33232,
+    "loaded": 0.357940673828125
+   },
+   {
+    "t_ms": 33522,
+    "loaded": 0.3617401123046875
+   },
+   {
+    "t_ms": 33686,
+    "loaded": 0.3657684326171875
+   },
+   {
+    "t_ms": 33892,
+    "loaded": 0.3701324462890625
+   },
+   {
+    "t_ms": 34243,
+    "loaded": 0.3731689453125
+   },
+   {
+    "t_ms": 34393,
+    "loaded": 0.37554931640625
+   },
+   {
+    "t_ms": 34576,
+    "loaded": 0.380035400390625
+   },
+   {
+    "t_ms": 34769,
+    "loaded": 0.3831024169921875
+   },
+   {
+    "t_ms": 34989,
+    "loaded": 0.388885498046875
+   },
+   {
+    "t_ms": 35193,
+    "loaded": 0.3938751220703125
+   },
+   {
+    "t_ms": 35406,
+    "loaded": 0.398895263671875
+   },
+   {
+    "t_ms": 35602,
+    "loaded": 0.4030609130859375
+   },
+   {
+    "t_ms": 35794,
+    "loaded": 0.4080810546875
+   },
+   {
+    "t_ms": 35977,
+    "loaded": 0.4138641357421875
+   },
+   {
+    "t_ms": 36181,
+    "loaded": 0.4191741943359375
+   },
+   {
+    "t_ms": 36402,
+    "loaded": 0.4231414794921875
+   },
+   {
+    "t_ms": 36597,
+    "loaded": 0.428131103515625
+   },
+   {
+    "t_ms": 36764,
+    "loaded": 0.4321441650390625
+   },
+   {
+    "t_ms": 36954,
+    "loaded": 0.4365081787109375
+   },
+   {
+    "t_ms": 37157,
+    "loaded": 0.442352294921875
+   },
+   {
+    "t_ms": 37348,
+    "loaded": 0.4473876953125
+   },
+   {
+    "t_ms": 37534,
+    "loaded": 0.451568603515625
+   },
+   {
+    "t_ms": 37685,
+    "loaded": 0.456573486328125
+   },
+   {
+    "t_ms": 37866,
+    "loaded": 0.4607391357421875
+   },
+   {
+    "t_ms": 38023,
+    "loaded": 0.46575927734375
+   },
+   {
+    "t_ms": 38410,
+    "loaded": 0.470794677734375
+   },
+   {
+    "t_ms": 38566,
+    "loaded": 0.4755096435546875
+   },
+   {
+    "t_ms": 38885,
+    "loaded": 0.47998046875
+   },
+   {
+    "t_ms": 39052,
+    "loaded": 0.485321044921875
+   },
+   {
+    "t_ms": 39382,
+    "loaded": 0.48834228515625
+   },
+   {
+    "t_ms": 39533,
+    "loaded": 0.4925384521484375
+   },
+   {
+    "t_ms": 39715,
+    "loaded": 0.496673583984375
+   },
+   {
+    "t_ms": 39901,
+    "loaded": 0.5017852783203125
+   },
+   {
+    "t_ms": 40127,
+    "loaded": 0.50482177734375
+   },
+   {
+    "t_ms": 40302,
+    "loaded": 0.5101318359375
+   },
+   {
+    "t_ms": 40458,
+    "loaded": 0.515380859375
+   },
+   {
+    "t_ms": 41047,
+    "loaded": 0.51849365234375
+   },
+   {
+    "t_ms": 41236,
+    "loaded": 0.5230712890625
+   },
+   {
+    "t_ms": 41404,
+    "loaded": 0.5269622802734375
+   },
+   {
+    "t_ms": 41603,
+    "loaded": 0.5315399169921875
+   },
+   {
+    "t_ms": 41821,
+    "loaded": 0.53533935546875
+   },
+   {
+    "t_ms": 42017,
+    "loaded": 0.539886474609375
+   },
+   {
+    "t_ms": 42188,
+    "loaded": 0.5447998046875
+   },
+   {
+    "t_ms": 42364,
+    "loaded": 0.5482635498046875
+   },
+   {
+    "t_ms": 42804,
+    "loaded": 0.552825927734375
+   },
+   {
+    "t_ms": 42965,
+    "loaded": 0.555877685546875
+   },
+   {
+    "t_ms": 43171,
+    "loaded": 0.5590057373046875
+   },
+   {
+    "t_ms": 43377,
+    "loaded": 0.56195068359375
+   },
+   {
+    "t_ms": 43693,
+    "loaded": 0.5657501220703125
+   },
+   {
+    "t_ms": 44210,
+    "loaded": 0.5689697265625
+   },
+   {
+    "t_ms": 44626,
+    "loaded": 0.57183837890625
+   },
+   {
+    "t_ms": 44995,
+    "loaded": 0.5756378173828125
+   },
+   {
+    "t_ms": 45175,
+    "loaded": 0.580657958984375
+   },
+   {
+    "t_ms": 45336,
+    "loaded": 0.5832366943359375
+   },
+   {
+    "t_ms": 45564,
+    "loaded": 0.5879058837890625
+   },
+   {
+    "t_ms": 45739,
+    "loaded": 0.593414306640625
+   },
+   {
+    "t_ms": 45907,
+    "loaded": 0.597991943359375
+   },
+   {
+    "t_ms": 46089,
+    "loaded": 0.6010894775390625
+   },
+   {
+    "t_ms": 46248,
+    "loaded": 0.605224609375
+   },
+   {
+    "t_ms": 46443,
+    "loaded": 0.6093597412109375
+   },
+   {
+    "t_ms": 46651,
+    "loaded": 0.61328125
+   },
+   {
+    "t_ms": 46824,
+    "loaded": 0.617095947265625
+   },
+   {
+    "t_ms": 47008,
+    "loaded": 0.620880126953125
+   },
+   {
+    "t_ms": 47197,
+    "loaded": 0.6239166259765625
+   },
+   {
+    "t_ms": 47347,
+    "loaded": 0.627899169921875
+   },
+   {
+    "t_ms": 47533,
+    "loaded": 0.631561279296875
+   },
+   {
+    "t_ms": 47702,
+    "loaded": 0.635345458984375
+   },
+   {
+    "t_ms": 47872,
+    "loaded": 0.639923095703125
+   },
+   {
+    "t_ms": 48096,
+    "loaded": 0.6444549560546875
+   },
+   {
+    "t_ms": 48321,
+    "loaded": 0.64825439453125
+   },
+   {
+    "t_ms": 48547,
+    "loaded": 0.6520843505859375
+   },
+   {
+    "t_ms": 48737,
+    "loaded": 0.656646728515625
+   },
+   {
+    "t_ms": 48923,
+    "loaded": 0.66046142578125
+   },
+   {
+    "t_ms": 49159,
+    "loaded": 0.665802001953125
+   },
+   {
+    "t_ms": 49348,
+    "loaded": 0.669586181640625
+   },
+   {
+    "t_ms": 49544,
+    "loaded": 0.6726531982421875
+   },
+   {
+    "t_ms": 49751,
+    "loaded": 0.6766510009765625
+   },
+   {
+    "t_ms": 49919,
+    "loaded": 0.6810150146484375
+   },
+   {
+    "t_ms": 50148,
+    "loaded": 0.6863250732421875
+   },
+   {
+    "t_ms": 50323,
+    "loaded": 0.68939208984375
+   },
+   {
+    "t_ms": 50485,
+    "loaded": 0.6931915283203125
+   },
+   {
+    "t_ms": 50643,
+    "loaded": 0.6969757080078125
+   },
+   {
+    "t_ms": 50822,
+    "loaded": 0.7015533447265625
+   },
+   {
+    "t_ms": 50987,
+    "loaded": 0.7053680419921875
+   },
+   {
+    "t_ms": 51162,
+    "loaded": 0.710174560546875
+   },
+   {
+    "t_ms": 51339,
+    "loaded": 0.7137298583984375
+   },
+   {
+    "t_ms": 51549,
+    "loaded": 0.718292236328125
+   },
+   {
+    "t_ms": 51729,
+    "loaded": 0.7220916748046875
+   },
+   {
+    "t_ms": 51900,
+    "loaded": 0.7273406982421875
+   },
+   {
+    "t_ms": 52075,
+    "loaded": 0.73138427734375
+   },
+   {
+    "t_ms": 52248,
+    "loaded": 0.7350311279296875
+   },
+   {
+    "t_ms": 52409,
+    "loaded": 0.7395782470703125
+   },
+   {
+    "t_ms": 52635,
+    "loaded": 0.743438720703125
+   },
+   {
+    "t_ms": 52801,
+    "loaded": 0.7464752197265625
+   },
+   {
+    "t_ms": 52951,
+    "loaded": 0.749786376953125
+   },
+   {
+    "t_ms": 53122,
+    "loaded": 0.7541351318359375
+   },
+   {
+    "t_ms": 53293,
+    "loaded": 0.7587127685546875
+   },
+   {
+    "t_ms": 53488,
+    "loaded": 0.7636871337890625
+   },
+   {
+    "t_ms": 54109,
+    "loaded": 0.767852783203125
+   },
+   {
+    "t_ms": 54285,
+    "loaded": 0.772430419921875
+   },
+   {
+    "t_ms": 54505,
+    "loaded": 0.7777557373046875
+   },
+   {
+    "t_ms": 54657,
+    "loaded": 0.78192138671875
+   },
+   {
+    "t_ms": 54879,
+    "loaded": 0.78533935546875
+   },
+   {
+    "t_ms": 55063,
+    "loaded": 0.7899017333984375
+   },
+   {
+    "t_ms": 55253,
+    "loaded": 0.7929534912109375
+   },
+   {
+    "t_ms": 55414,
+    "loaded": 0.79730224609375
+   },
+   {
+    "t_ms": 55598,
+    "loaded": 0.800628662109375
+   },
+   {
+    "t_ms": 60370,
+    "loaded": 0.8059844970703125
+   },
+   {
+    "t_ms": 60688,
+    "loaded": 0.80816650390625
+   },
+   {
+    "t_ms": 60839,
+    "loaded": 0.812408447265625
+   },
+   {
+    "t_ms": 61043,
+    "loaded": 0.81658935546875
+   },
+   {
+    "t_ms": 61209,
+    "loaded": 0.8218841552734375
+   },
+   {
+    "t_ms": 61386,
+    "loaded": 0.8275299072265625
+   },
+   {
+    "t_ms": 61554,
+    "loaded": 0.833282470703125
+   },
+   {
+    "t_ms": 61744,
+    "loaded": 0.8388214111328125
+   },
+   {
+    "t_ms": 62034,
+    "loaded": 0.841888427734375
+   },
+   {
+    "t_ms": 62272,
+    "loaded": 0.846343994140625
+   },
+   {
+    "t_ms": 62438,
+    "loaded": 0.8509063720703125
+   },
+   {
+    "t_ms": 62655,
+    "loaded": 0.854827880859375
+   },
+   {
+    "t_ms": 62819,
+    "loaded": 0.8604583740234375
+   },
+   {
+    "t_ms": 62969,
+    "loaded": 0.8642425537109375
+   },
+   {
+    "t_ms": 63170,
+    "loaded": 0.8689727783203125
+   },
+   {
+    "t_ms": 63334,
+    "loaded": 0.872955322265625
+   },
+   {
+    "t_ms": 63554,
+    "loaded": 0.8783721923828125
+   },
+   {
+    "t_ms": 64203,
+    "loaded": 0.884002685546875
+   },
+   {
+    "t_ms": 64354,
+    "loaded": 0.8885955810546875
+   },
+   {
+    "t_ms": 64557,
+    "loaded": 0.8934326171875
+   },
+   {
+    "t_ms": 64743,
+    "loaded": 0.899993896484375
+   },
+   {
+    "t_ms": 85250,
+    "loaded": 1
+   }
+  ],
+  "create_ms": 85250,
+  "error": null,
+  "retried_with_user_gesture": false,
+  "clicked_at": {
+   "x": 220,
+   "y": 100
+  },
+  "events_total": 635,
+  "wall_s": 86,
+  "phase": "ready"
+ },
+ "two_image": {
+  "images": [
+   "crack-1.jpg",
+   "crack-2.jpg"
+  ],
+  "api": "Prompt API 한 요청에 image 2개(Firebase 하이브리드에서 2장은 미확인)",
+  "ok": true,
+  "latency_ms": 12544,
+  "response_raw": "{\"item_a\":\"crack\",\"item_b\":\"crack\",\"same_item\":true,\"change\":\"Both photos depict cracked masonry, possibly concrete blocks on a wall.\"}",
+  "parsed": {
+   "item_a": "crack",
+   "item_b": "crack",
+   "same_item": true,
+   "change": "Both photos depict cracked masonry, possibly concrete blocks on a wall."
+  },
+  "parse_note": null,
+  "error": null,
+  "memory_after": {
+   "pct": 91,
+   "source": "/proc/meminfo MemAvailable"
+  },
+  "attempts": [
+   {
+    "ok": true,
+    "latency_ms": 12544,
+    "error": null
+   }
+  ],
+  "first_try_ok": true
+ },
+ "pilot": [
+  {
+   "id": "leak-1",
+   "file": "leak-1.jpg",
+   "image_sha256": "bbb847641beebceb45f8bc12955fab57bc308c30e0f3dc3c83a521c687633d88",
+   "manifest_sha256": "bbb847641beebceb45f8bc12955fab57bc308c30e0f3dc3c83a521c687633d88",
+   "sha_ok": true,
+   "label": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 10386,
+   "response_raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Clogged floor drain is visible under the parking garage ceiling.\"}",
+   "parsed": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium",
+    "note": "Clogged floor drain is visible under the parking garage ceiling."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": false,
+    "status": true,
+    "risk": false
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 10386,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "leak-2",
+   "file": "leak-2.jpg",
+   "image_sha256": "2e301c609c947d12a1fc878426a31bd57e20e8e36038956933a97d2ec4e97829",
+   "manifest_sha256": "2e301c609c947d12a1fc878426a31bd57e20e8e36038956933a97d2ec4e97829",
+   "sha_ok": true,
+   "label": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 9805,
+   "response_raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Significant water stain and dampness is present on the ceiling, indicating a potential water leak issue.\"}",
+   "parsed": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "medium",
+    "note": "Significant water stain and dampness is present on the ceiling, indicating a potential water leak issue."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": false
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 9805,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "crack-1",
+   "file": "crack-1.jpg",
+   "image_sha256": "1afe565ac4313b5b79615047b0f44245607d95886c906c0812ee2ed1eaf2e219",
+   "manifest_sha256": "1afe565ac4313b5b79615047b0f44245607d95886c906c0812ee2ed1eaf2e219",
+   "sha_ok": true,
+   "label": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 8758,
+   "response_raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Concrete shingles show cracks, indicating potential structural damage or instability.\"}",
+   "parsed": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "note": "Concrete shingles show cracks, indicating potential structural damage or instability."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 8758,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "crack-2",
+   "file": "crack-2.jpg",
+   "image_sha256": "69f12f7f0a1bc2c0402192f808f220090e3bd92477fc8617e879532d0341b736",
+   "manifest_sha256": "69f12f7f0a1bc2c0402192f808f220090e3bd92477fc8617e879532d0341b736",
+   "sha_ok": true,
+   "label": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 8747,
+   "response_raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A large crack is visible in the concrete wall, indicating potential structural damage.\"}",
+   "parsed": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "note": "A large crack is visible in the concrete wall, indicating potential structural damage."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 8747,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "blocked-1",
+   "file": "blocked-1.jpg",
+   "image_sha256": "b4271515342cb5432272cdf496d4603a077b44377fa76e56f4c746c89a25b71e",
+   "manifest_sha256": "b4271515342cb5432272cdf496d4603a077b44377fa76e56f4c746c89a25b71e",
+   "sha_ok": true,
+   "label": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 8477,
+   "response_raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Stacked cardboard boxes obstruct the exit route towards an emergency exit door.\"}",
+   "parsed": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "note": "Stacked cardboard boxes obstruct the exit route towards an emergency exit door."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 8477,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "blocked-2",
+   "file": "blocked-2.jpg",
+   "image_sha256": "33a560337c23a83ba33780cc41ee57e0ddedaa65a340da69d21be07667a88bbb",
+   "manifest_sha256": "33a560337c23a83ba33780cc41ee57e0ddedaa65a340da69d21be07667a88bbb",
+   "sha_ok": true,
+   "label": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 7399,
+   "response_raw": "{\"item\":\"passage\",\"status\":\"ok\",\"risk\":\"low\",\"note\":\"Emergency exit is marked, with a warning not to open.\"}",
+   "parsed": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "low",
+    "note": "Emergency exit is marked, with a warning not to open."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": false,
+    "risk": false
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 7399,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "propped-1",
+   "file": "propped-1.jpg",
+   "image_sha256": "24bf59bdaa7cb0b5295ddedf89cae978a1c36ee4dc3ae1418d48416fcb6e4cd5",
+   "manifest_sha256": "24bf59bdaa7cb0b5295ddedf89cae978a1c36ee4dc3ae1418d48416fcb6e4cd5",
+   "sha_ok": true,
+   "label": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 7752,
+   "response_raw": "{\"item\":\"passage\",\"status\":\"problem\",\"risk\":\"high\",\"note\":\"The corridor leads to a closed door, potentially blocking an exit route.\"}",
+   "parsed": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "note": "The corridor leads to a closed door, potentially blocking an exit route."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": false,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 7752,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "propped-2",
+   "file": "propped-2.jpg",
+   "image_sha256": "12e2ad97b4eb909d3804e616b406277a4806d39b43b449deb51200305473a95e",
+   "manifest_sha256": "12e2ad97b4eb909d3804e616b406277a4806d39b43b449deb51200305473a95e",
+   "sha_ok": true,
+   "label": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 9555,
+   "response_raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A closed wooden door is partially blocking an electrical panel, posing a blockage hazard.\"}",
+   "parsed": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "medium",
+    "note": "A closed wooden door is partially blocking an electrical panel, posing a blockage hazard."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": false,
+    "status": true,
+    "risk": false
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 9555,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "ext-blocked-1",
+   "file": "ext-blocked-1.jpg",
+   "image_sha256": "f9c3f406e4f3a0de6982eef014928278471b9214dcd4c8abd51d525fb7ad2a65",
+   "manifest_sha256": "f9c3f406e4f3a0de6982eef014928278471b9214dcd4c8abd51d525fb7ad2a65",
+   "sha_ok": true,
+   "label": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 8142,
+   "response_raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher cabinet door is ajar, potentially blocking access.\"}",
+   "parsed": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high",
+    "note": "Fire extinguisher cabinet door is ajar, potentially blocking access."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 8142,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  },
+  {
+   "id": "ext-blocked-2",
+   "file": "ext-blocked-2.jpg",
+   "image_sha256": "ac5efe6df6765879760c053c5b3a8c265e0296b5a37f36b7d34904a4fe56be2a",
+   "manifest_sha256": "ac5efe6df6765879760c053c5b3a8c265e0296b5a37f36b7d34904a4fe56be2a",
+   "sha_ok": true,
+   "label": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high",
+    "by": "우리 라벨"
+   },
+   "ok": true,
+   "latency_ms": 9416,
+   "response_raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is blocked by objects, preventing access in an emergency.\"}",
+   "parsed": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high",
+    "note": "Fire extinguisher is blocked by objects, preventing access in an emergency."
+   },
+   "parse_note": null,
+   "error": null,
+   "match": {
+    "item": true,
+    "status": true,
+    "risk": true
+   },
+   "attempts": [
+    {
+     "ok": true,
+     "latency_ms": 9416,
+     "error": null
+    }
+   ],
+   "first_try_ok": true,
+   "memory_free_pct": 91
+  }
+ ],
+ "summary": {
+  "images": 10,
+  "responded": 10,
+  "label_match": {
+   "item": 7,
+   "status": 9,
+   "risk": 6,
+   "note": "우리 라벨과 맞은 수. 시범 참고용, 증거 아님"
+  },
+  "latency_ms": {
+   "median": 8753,
+   "p90": 9805,
+   "max": 10386
+  },
+  "agree_ab": null,
+  "responded_b": null,
+  "memory_free_pct_min": 91,
+  "responded_first_try": 10
+ },
+ "verdict": "pass",
+ "verdict_reason": "availability downloadable -> available, 응답 10/10(첫 시도 10, 오류면 2번까지 다시)",
+ "free_disk_after": {
+  "statfs_gb": 545.14,
+  "gb": 545.14
+ },
+ "free_gb_after": 545.14,
+ "chrome_stop": {
+  "stopped": true,
+  "how": "Browser.close then signals if needed",
+  "pid": 29
+ },
+ "finished": "2026-11-11 05:57:21 KST",
+ "errors": [],
+ "memory_after": {
+  "pct": 94,
+  "source": "/proc/meminfo MemAvailable"
+ },
+ "crash_dumps": {
+  "count": 0,
+  "dumps": []
+ },
+ "run_via": "spike/l0/cloud/modal_l0.py (Modal C08, 프로필 g1mn-ws)"
+}

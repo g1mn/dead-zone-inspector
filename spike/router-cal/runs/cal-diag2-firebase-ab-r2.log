@@ -1,0 +1,37 @@
+✓ Initialized. View run at 
+https://modal.com/apps/g1mn/main/ap-yYWDgRbuYu6XGjUx3yYys4
+✓ Created objects.
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/cloud/modal_l0.py
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/probe.mjs
+├── ✓ Uploaded 
+│   /Users/g1mn/work/firebase-2026/spike/router-cal/sets/public-cc-cal
+└── ✓ Created Function probe.
+run: node /work/spike/l0/probe.mjs --tag modal --out /work/spike/l0/results --chrome-arg --no-sandbox --chrome-arg --disable-dev-shm-usage --chrome-arg --ozone-platform=x11 --images /work/spike/l0/images/public-cc --download-timeout-min 35 --prompt-timeout-s 400 --retry-errors 2 --session-mode firebase --chrome-log /work/chrome.log --chrome-arg --enable-logging=stderr --chrome-arg --v=0 --prompts a,b
+  내려받는 중 2s 1%
+  내려받는 중 62s 37%
+  내려받는 중 122s 82%
+  crack-1.jpg: crack/problem/medium 11020ms tries 1 | b crack/problem/medium
+  drain-5.jpg: drain/problem/medium 11432ms tries 1 | b drain/problem/medium
+  exit-sign-1.jpg: exit_sign/problem/high 10715ms tries 1 | b exit_sign/problem/high
+  exit-sign-3.jpg: exit_sign/problem/high 11341ms tries 1 | b exit_sign/problem/high
+  exit-sign-5.jpg: exit_sign/problem/high 11228ms tries 1 | b exit_sign/problem/medium
+  ext-ok-2.jpg: extinguisher_access/problem/medium 12548ms tries 1 | b extinguisher_access/ok/none
+  q-door-6.jpg: exit_sign/ok/none 10554ms tries 1 | b exit_sign/ok/none
+  q-drain-1.jpg: drain/problem/medium 11194ms tries 1 | b drain/problem/medium
+  q-ext-6.jpg: extinguisher_access/problem/high 12792ms tries 1 | b extinguisher_access/ok/low
+  q-garage-3.jpg: passage/problem/high 10976ms tries 1 | b water_leak/problem/medium
+  q-garage-5.jpg: passage/ok/none 10741ms tries 1 | b passage/ok/none
+  q-gauge-1.jpg: extinguisher_gauge/ok/none 12051ms tries 1 | b extinguisher_gauge/problem/high
+  q-gauge-3.jpg: extinguisher_gauge/problem/high 11788ms tries 1 | b extinguisher_access/problem/high
+  q-passage-1.jpg: passage/problem/high 10666ms tries 1 | b passage/problem/high
+  q2-crack-3.jpg: crack/problem/medium 10371ms tries 1 | b crack/problem/medium
+  q2-crack-5.jpg: crack/problem/medium 10950ms tries 1 | b crack/problem/medium
+  q2-drain-6.jpg: drain/problem/medium 10893ms tries 1 | b drain/problem/medium
+  q2-leak-2.jpg: water_leak/problem/medium 11208ms tries 1 | b water_leak/problem/high
+  q2-leak-7.jpg: water_leak/problem/high 11895ms tries 1 | b water_leak/problem/high
+  q2-leak-8.jpg: water_leak/problem/high 10939ms tries 1 | b water_leak/problem/medium
+{"mode": "diag2", "rc": 0, "wall_s": 647, "saved": ["/Users/g1mn/work/firebase-2026/spike/router-cal/runs/l0-modal-20261111-2337.json"], "verdicts": {"l0-modal-20261111-2337.json": "pass"}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/g1mn/main/ap-yYWDgRbuYu6XGjUx3yYys4
+exit 0

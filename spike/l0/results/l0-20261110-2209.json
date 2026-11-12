@@ -1,0 +1,96 @@
+{
+ "file": "spike/l0/results/l0-20261110-2209.json",
+ "tool": "spike/l0/probe.mjs",
+ "started": "2026-11-10 22:09:54 KST",
+ "machine": {
+  "platform": "darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "cpus": 8,
+  "cpu_model": "Apple M3",
+  "ram_gb": 8.6,
+  "node": "v24.15.0",
+  "hw_model": "Mac15,12"
+ },
+ "args": [
+  "--images",
+  "/Users/g1mn/work/firebase-2026/spike/l0/images/public-cc",
+  "--out",
+  "/Users/g1mn/work/firebase-2026/spike/l0/results"
+ ],
+ "smoke": false,
+ "bypass": false,
+ "profile": "/Users/g1mn/work/firebase-2026/.chrome-bench",
+ "cdp_port": 9341,
+ "chrome": {
+  "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+ },
+ "options": {
+  "expectedInputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   },
+   {
+    "type": "image"
+   }
+  ],
+  "expectedOutputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   }
+  ]
+ },
+ "prompts": [
+  "a"
+ ],
+ "risk_map_source": "field/risk-map.json",
+ "labels_note": "라벨은 우리 라벨(공개 CC 사진, Claude가 고름). 일치 수는 시범 참고용이고 증거가 아니다",
+ "free_disk_before": {
+  "statfs_gb": 15.53,
+  "diskutil_gb": 15.53,
+  "gb": 15.53
+ },
+ "free_gb_before": 15.53,
+ "memory_before": {
+  "pct": 37,
+  "source": "memory_pressure"
+ },
+ "local_state_flags_written": null,
+ "local_state_flags_after": null,
+ "flags_ui": null,
+ "internals_before_excerpt": null,
+ "internals_after_excerpt": null,
+ "internals_excerpt": null,
+ "internals_facts": null,
+ "api_present": null,
+ "availability": null,
+ "availability_after": null,
+ "download": {
+  "clicked": false,
+  "activation": null,
+  "events": [],
+  "create_ms": null,
+  "error": null,
+  "retried_with_user_gesture": false
+ },
+ "two_image": null,
+ "pilot": [],
+ "summary": null,
+ "verdict": "disk-fail",
+ "verdict_reason": "여유 15.53GB < 22GB(Chrome 요건 22GB). Chrome을 띄우지 않았다(--force로 무시 가능)",
+ "free_disk_after": {
+  "statfs_gb": 15.53,
+  "diskutil_gb": 15.53,
+  "gb": 15.53
+ },
+ "free_gb_after": 15.53,
+ "chrome_stop": null,
+ "finished": "2026-11-10 22:09:54 KST",
+ "errors": []
+}

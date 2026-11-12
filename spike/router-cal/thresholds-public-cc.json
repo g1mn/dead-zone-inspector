@@ -1,0 +1,657 @@
+{
+ "schema": "dzi-thresholds/1",
+ "made_by": "spike/router-cal/thresholds.py (FB09)",
+ "made_at": "2026-11-11 23:48:26 KST",
+ "dataset": "public-cc",
+ "split_seed": 20261110,
+ "test_sha256": "74c67d2a974be3c872abff1e9ba1af83a9b6e9adbbc1300a01f3b3364f4e493b",
+ "calibration_ids": [
+  "crack-1",
+  "drain-5",
+  "exit-sign-1",
+  "exit-sign-3",
+  "exit-sign-5",
+  "ext-ok-2",
+  "q-door-6",
+  "q-drain-1",
+  "q-ext-6",
+  "q-garage-3",
+  "q-garage-5",
+  "q-gauge-1",
+  "q-gauge-3",
+  "q-passage-1",
+  "q2-crack-3",
+  "q2-crack-5",
+  "q2-drain-6",
+  "q2-leak-2",
+  "q2-leak-7",
+  "q2-leak-8"
+ ],
+ "params": {
+  "min_accuracy": 0.75,
+  "min_n": 2,
+  "risk_from": "item(risk-map), 모델 원문 위험도는 쓰지 않음",
+  "accuracy_by": "기기 지시문 a 가 낸 항목 기준, 항목과 상태가 둘 다 맞아야 정답",
+  "preregistered": "2026-11-11 13:5x KST, 보정 결과를 보기 전에 정함"
+ },
+ "risk_map": {
+  "fire_door": "high",
+  "extinguisher_access": "high",
+  "exit_sign": "high",
+  "passage": "high",
+  "extinguisher_gauge": "high",
+  "crack": "medium",
+  "drain": "medium",
+  "water_leak": "low"
+ },
+ "risk_map_source": "/Users/g1mn/work/firebase-2026/field/risk-map.json",
+ "source_run": {
+  "file": "spike/router-cal/runs/l0-modal-20261111-2337.json",
+  "sha256": "f09cf41179531528038b5e32b493f449739e2d063b902a7712d8dbc21ba10be9",
+  "verdict": "pass",
+  "finished": "2026-11-11 23:48:10 KST",
+  "session_mode": "firebase",
+  "prompts": [
+   "a",
+   "b"
+  ],
+  "chrome": null,
+  "modal_region": "ap-south",
+  "device_model_note": "Modal CPU 컨테이너는 nano_v3_cpu 모델(FB04). 맥 GPU 모델(nano_v3_gpu_low_tier)과 판정이 다를 수 있다(미확인)",
+  "internals_facts": {
+   "performance_class": "GpuBlocked",
+   "device_performance_class": "GPU blocked",
+   "enough_disk_install": "true (524275 MiB available, 20480 MiB required)",
+   "enough_disk_retain": "true (524275 MiB available, 5120 MiB required)",
+   "enabled_by_feature_flag": "true",
+   "prompt_api_use_case": "Available"
+  }
+ },
+ "items": {
+  "water_leak": {
+   "n": 3,
+   "correct": 3,
+   "accuracy": 1.0,
+   "escalate": false,
+   "why": "정확도 3/3 >= 0.75",
+   "evidence": [
+    "q2-leak-2",
+    "q2-leak-7",
+    "q2-leak-8"
+   ],
+   "wrong": []
+  },
+  "crack": {
+   "n": 3,
+   "correct": 3,
+   "accuracy": 1.0,
+   "escalate": false,
+   "why": "정확도 3/3 >= 0.75",
+   "evidence": [
+    "crack-1",
+    "q2-crack-3",
+    "q2-crack-5"
+   ],
+   "wrong": []
+  },
+  "passage": {
+   "n": 3,
+   "correct": 2,
+   "accuracy": 0.6667,
+   "escalate": true,
+   "why": "정확도 2/3 < 0.75",
+   "evidence": [
+    "q-garage-3",
+    "q-garage-5",
+    "q-passage-1"
+   ],
+   "wrong": [
+    "q-garage-3"
+   ]
+  },
+  "fire_door": {
+   "n": 0,
+   "correct": 0,
+   "accuracy": null,
+   "escalate": true,
+   "why": "근거 부족(n 0 < 2)",
+   "evidence": [],
+   "wrong": []
+  },
+  "extinguisher_access": {
+   "n": 2,
+   "correct": 0,
+   "accuracy": 0.0,
+   "escalate": true,
+   "why": "정확도 0/2 < 0.75",
+   "evidence": [
+    "ext-ok-2",
+    "q-ext-6"
+   ],
+   "wrong": [
+    "ext-ok-2",
+    "q-ext-6"
+   ]
+  },
+  "exit_sign": {
+   "n": 4,
+   "correct": 1,
+   "accuracy": 0.25,
+   "escalate": true,
+   "why": "정확도 1/4 < 0.75",
+   "evidence": [
+    "exit-sign-1",
+    "exit-sign-3",
+    "exit-sign-5",
+    "q-door-6"
+   ],
+   "wrong": [
+    "exit-sign-3",
+    "exit-sign-5",
+    "q-door-6"
+   ]
+  },
+  "drain": {
+   "n": 3,
+   "correct": 2,
+   "accuracy": 0.6667,
+   "escalate": true,
+   "why": "정확도 2/3 < 0.75",
+   "evidence": [
+    "drain-5",
+    "q-drain-1",
+    "q2-drain-6"
+   ],
+   "wrong": [
+    "q-drain-1"
+   ]
+  },
+  "extinguisher_gauge": {
+   "n": 2,
+   "correct": 1,
+   "accuracy": 0.5,
+   "escalate": true,
+   "why": "정확도 1/2 < 0.75",
+   "evidence": [
+    "q-gauge-1",
+    "q-gauge-3"
+   ],
+   "wrong": [
+    "q-gauge-3"
+   ]
+  }
+ },
+ "agreement_ab": {
+  "n": 20,
+  "item_and_risk_norm": 15,
+  "item_and_risk_raw": 12,
+  "item_and_status": 15,
+  "b_missing": 0
+ },
+ "truth_side": {
+  "water_leak": {
+   "n": 3,
+   "item_hit": 3,
+   "full_hit": 3
+  },
+  "crack": {
+   "n": 3,
+   "item_hit": 3,
+   "full_hit": 3
+  },
+  "passage": {
+   "n": 3,
+   "item_hit": 3,
+   "full_hit": 2
+  },
+  "fire_door": {
+   "n": 1,
+   "item_hit": 0,
+   "full_hit": 0
+  },
+  "extinguisher_access": {
+   "n": 3,
+   "item_hit": 2,
+   "full_hit": 0
+  },
+  "exit_sign": {
+   "n": 3,
+   "item_hit": 3,
+   "full_hit": 1
+  },
+  "drain": {
+   "n": 3,
+   "item_hit": 3,
+   "full_hit": 2
+  },
+  "extinguisher_gauge": {
+   "n": 1,
+   "item_hit": 1,
+   "full_hit": 1
+  }
+ },
+ "simulate_on_calibration": {
+  "n": 20,
+  "device_kept": 6,
+  "escalated": 14,
+  "by_reason": {
+   "device_error": 0,
+   "mismatch": 5,
+   "high_risk": 9,
+   "low_item_accuracy": 14
+  },
+  "device_kept_wrong": 0,
+  "device_kept_ids": [
+   "crack-1",
+   "q2-crack-3",
+   "q2-crack-5",
+   "q2-leak-2",
+   "q2-leak-7",
+   "q2-leak-8"
+  ],
+  "note": "보정 반 표본 안에서 센 값. 임계를 이 사진으로 정했으니 낙관적이다. 시험 반 숫자가 아니다"
+ },
+ "rows": [
+  {
+   "id": "crack-1",
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "a": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "drain-5",
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "a": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "exit-sign-1",
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "a": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "exit-sign-3",
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "exit-sign-5",
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "ext-ok-2",
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "high"
+   },
+   "b": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   }
+  },
+  {
+   "id": "q-door-6",
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   },
+   "b": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   }
+  },
+  {
+   "id": "q-drain-1",
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "q-ext-6",
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk_raw": "low",
+    "risk": "none"
+   }
+  },
+  {
+   "id": "q-garage-3",
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "passage",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "low"
+   }
+  },
+  {
+   "id": "q-garage-5",
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "passage",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   },
+   "b": {
+    "item": "passage",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   }
+  },
+  {
+   "id": "q-gauge-1",
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk_raw": "none",
+    "risk": "none"
+   },
+   "b": {
+    "item": "extinguisher_gauge",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "q-gauge-3",
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "a": {
+    "item": "extinguisher_gauge",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "q-passage-1",
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "a": {
+    "item": "passage",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   },
+   "b": {
+    "item": "passage",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "high"
+   }
+  },
+  {
+   "id": "q2-crack-3",
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "a": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "q2-crack-5",
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "a": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "crack",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "q2-drain-6",
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "a": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   },
+   "b": {
+    "item": "drain",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "medium"
+   }
+  },
+  {
+   "id": "q2-leak-2",
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "a": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "low"
+   },
+   "b": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "low"
+   }
+  },
+  {
+   "id": "q2-leak-7",
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "a": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "low"
+   },
+   "b": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "low"
+   }
+  },
+  {
+   "id": "q2-leak-8",
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "a": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "high",
+    "risk": "low"
+   },
+   "b": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk_raw": "medium",
+    "risk": "low"
+   }
+  }
+ ],
+ "note": "우리 라벨(Claude 육안, 독립 2인 라벨 아님) 기준. 보정 반 20장 안팎이라 항목별 n 이 작다. 실촬영 사진이 오면 같은 명령으로 다시 만든다"
+}

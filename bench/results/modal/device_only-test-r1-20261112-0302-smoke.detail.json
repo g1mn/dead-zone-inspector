@@ -1,0 +1,173 @@
+{
+ "of": "device_only-test-r1-20261112-0302-smoke.json",
+ "chrome": "Chrome/157.0.8103.50",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": true,
+  "appCheck": "off",
+  "online": true,
+  "device": "available",
+  "cloudEnabled": false,
+  "models": {
+   "device": "gemini-nano (chrome)",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "firebase_hybrid",
+  "deviceRecord": null
+ },
+ "device_record": null,
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": true,
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "retries": 0,
+   "wall_ms": 24149,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "blocked-1",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "A fire exit door is visible and labeled, allowing access for emergencies."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:05:27.542Z",
+      "photoId": "blocked-1",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 24127,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "A fire exit door is visible and labeled, allowing access for emergencies."
+      },
+      "error": null,
+      "raw": "{\"item\": \"fire_door\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A fire exit door is visible and labeled, allowing access for emergencies.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "crack-2",
+   "retries": 0,
+   "wall_ms": 10469,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-2",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A visible crack runs vertically down a concrete block, indicating potential structural instability."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:05:38.017Z",
+      "photoId": "crack-2",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 10449,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A visible crack runs vertically down a concrete block, indicating potential structural instability."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A visible crack runs vertically down a concrete block, indicating potential structural instability.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  },
+  {
+   "photo_id": "crack-4",
+   "retries": 0,
+   "wall_ms": 11147,
+   "opts": {
+    "mode": "device_only",
+    "online": true,
+    "cloudEnabled": false
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-4",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A large crack runs along the wall near the pipe, indicating potential structural damage."
+    },
+    "finalFrom": "device",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-11T18:05:49.169Z",
+      "photoId": "crack-4",
+      "target": "device",
+      "prompt": "a",
+      "reason": "mode_device_only",
+      "ranOn": "device",
+      "model": "gemini-nano (chrome)",
+      "latencyMs": 11137,
+      "bytesOutImage": 0,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A large crack runs along the wall near the pipe, indicating potential structural damage."
+      },
+      "error": null,
+      "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A large crack runs along the wall near the pipe, indicating potential structural damage.\"}"
+     }
+    ],
+    "cloudCalls": 0,
+    "bytesOutImage": 0,
+    "bytesOutText": 0,
+    "offlineComplete": true
+   }
+  }
+ ]
+}

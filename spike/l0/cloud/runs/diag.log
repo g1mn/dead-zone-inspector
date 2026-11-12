@@ -1,0 +1,25 @@
+✓ Initialized. View run at 
+https://modal.com/apps/g1mn/main/ap-h9uyJXYs87eJunA97qYm42
+✓ Created objects.
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/images/public-cc
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/cloud/modal_l0.py
+├── ✓ Uploaded /Users/g1mn/work/firebase-2026/spike/l0/probe.mjs
+└── ✓ Created Function probe.
+run: node /work/spike/l0/probe.mjs --tag modal --out /work/spike/l0/results --chrome-arg --no-sandbox --chrome-arg --disable-dev-shm-usage --chrome-arg --ozone-platform=x11 --images /work/spike/l0/images/public-cc --download-timeout-min 35 --prompt-timeout-s 400 --retry-errors 2 --prompts a,b --chrome-log /work/chrome.log --chrome-arg --enable-logging=stderr --chrome-arg --v=0
+  내려받는 중 2s 4%
+  내려받는 중 62s 90%
+  leak-1.jpg: water_leak/problem/high 19725ms tries 1 | b crack/problem/medium
+  leak-2.jpg: water_leak/problem/high 19032ms tries 2 | b water_leak/problem/high
+  crack-1.jpg: crack/problem/high 16274ms tries 2 | b crack/problem/medium
+  crack-2.jpg: crack/problem/medium 17447ms tries 2 | b crack/problem/medium
+  blocked-1.jpg: passage/problem/high 14907ms tries 2 | b fire_door/problem/high
+  blocked-2.jpg: exit_sign/problem/high 14769ms tries 2 | b exit_sign/problem/high
+  propped-1.jpg: passage/problem/high 12062ms tries 2 | b passage/problem/high
+  propped-2.jpg: fire_door/problem/high 11604ms tries 2 | b passage/problem/high
+  ext-blocked-1.jpg: extinguisher_access/problem/high 12247ms tries 2 | b extinguisher_access/ok/low
+  ext-blocked-2.jpg: extinguisher_access/ok/none 13212ms tries 2 | b extinguisher_access/problem/high
+{"mode": "diag", "rc": 0, "wall_s": 476, "saved": ["/Users/g1mn/work/firebase-2026/spike/l0/results/l0-modal-20261111-0109.json"], "verdicts": {"l0-modal-20261111-0109.json": "pass-with-retry"}}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/g1mn/main/ap-h9uyJXYs87eJunA97qYm42
+exit 0

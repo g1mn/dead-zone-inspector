@@ -1,0 +1,93 @@
+{
+ "schema": "dzi-bench/1",
+ "sample": false,
+ "run_id": "20261112-0302-test-smoke",
+ "started": "2026-11-11T18:05:03.392Z",
+ "condition": "device_only",
+ "dataset": "public-cc",
+ "machine": {
+  "cpu": "unknown x4",
+  "ram_gb": 25.8,
+  "os": "Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64",
+  "chrome": "Chrome/157.0.8103.50"
+ },
+ "models": {
+  "device": "gemini-nano (chrome)",
+  "cloud_light": "gemini-3.5-flash-lite",
+  "cloud_strong": "gemini-3.8-flash"
+ },
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 24149,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "crack-2",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 10469,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "crack-4",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 11147,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": "dzi-demo/1",
+ "title": "Auto demo: public CC calibration photos",
+ "note": "Calibration split only (the sealed test split is not used). Photos are copied by bench/run-bench.mjs --record into public/replay/photos.",
+ "photos": [
+  {
+   "id": "q2-crack-3",
+   "url": "/replay/photos/q2-crack-3.jpg",
+   "dwellMs": 6000,
+   "caption": "Photo: Cewjones01, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "id": "drain-5",
+   "url": "/replay/photos/drain-5.jpg",
+   "dwellMs": 6000,
+   "caption": "Photo: Bart Everson, CC BY 2.0, via Wikimedia Commons"
+  },
+  {
+   "id": "exit-sign-1",
+   "url": "/replay/photos/exit-sign-1.jpg",
+   "dwellMs": 6000,
+   "caption": "Photo: Georg Pik, CC0, via Wikimedia Commons"
+  },
+  {
+   "id": "q-passage-1",
+   "url": "/replay/photos/q-passage-1.jpg",
+   "dwellMs": 6000,
+   "caption": "Photo: ProjectManhattan ., CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "id": "q-garage-5",
+   "url": "/replay/photos/q-garage-5.jpg",
+   "dwellMs": 6000,
+   "caption": "Photo: Summahollicya, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ]
+}

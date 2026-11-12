@@ -1,0 +1,11 @@
+# FB10 영상 틀: 렌더 결과·중간물·음성·브라우저 프로필은 추적하지 않는다(다시 만든다). 결과 메모 render.json·tts/result.json·pwa-check/result.json·job.log 는 추적
+out/
+build/
+pwa-check/build/
+pwa-check/dist/
+tts/*.wav
+tts/alt/
+inputs/*
+!inputs/.keep
+__pycache__/
+selftest/work/

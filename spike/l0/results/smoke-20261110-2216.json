@@ -1,0 +1,148 @@
+{
+ "file": "spike/l0/results/smoke-20261110-2216.json",
+ "tool": "spike/l0/probe.mjs",
+ "started": "2026-11-10 22:16:49 KST",
+ "machine": {
+  "platform": "darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "cpus": 8,
+  "cpu_model": "Apple M3",
+  "ram_gb": 8.6,
+  "node": "v24.15.0",
+  "hw_model": "Mac15,12"
+ },
+ "args": [
+  "--smoke",
+  "--out",
+  "/Users/g1mn/work/firebase-2026/spike/l0/results"
+ ],
+ "smoke": true,
+ "bypass": false,
+ "profile": "/Users/g1mn/work/firebase-2026/.chrome-bench",
+ "cdp_port": 9341,
+ "chrome": {
+  "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "version": "Chrome/157.0.8103.39",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "cmdline": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --user-data-dir=/Users/g1mn/work/firebase-2026/.chrome-bench --remote-debugging-port=9341 --remote-debugging-address=127.0.0.1 --no-first-run --no-default-browser-check --disable-default-apps --window-size=1280,900 about:blank",
+  "pid": 91017
+ },
+ "options": {
+  "expectedInputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   },
+   {
+    "type": "image"
+   }
+  ],
+  "expectedOutputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   }
+  ]
+ },
+ "prompts": [
+  "a"
+ ],
+ "risk_map_source": "field/risk-map.json",
+ "labels_note": "라벨은 우리 라벨(공개 CC 사진, Claude가 고름). 일치 수는 시범 참고용이고 증거가 아니다",
+ "free_disk_before": {
+  "statfs_gb": 12.96,
+  "diskutil_gb": 12.96,
+  "gb": 12.96
+ },
+ "free_gb_before": 12.96,
+ "memory_before": {
+  "pct": 55,
+  "source": "memory_pressure"
+ },
+ "local_state_flags_written": [
+  "prompt-api@1",
+  "prompt-api-multimodal-input@1"
+ ],
+ "local_state_flags_after": null,
+ "flags_ui": {
+  "check": {
+   "prompt-api": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Enabled Multilingual",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "prompt-api-multimodal-input": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "optimization-guide-on-device-model": {
+    "found": false
+   }
+  }
+ },
+ "internals_before_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nLoading...\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nManifest Criteria\nAssets\nName\nVersion\nState\nProgress\nError\nUse Cases\nName\nRequested\nUnavailable Reason\nModels\nName\nFolder Size\nWeights Path\nBackend Type\nUninstall Models",
+ "internals_after_excerpt": null,
+ "internals_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nLoading...\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nManifest Criteria\nAssets\nName\nVersion\nState\nProgress\nError\nUse Cases\nName\nRequested\nUnavailable Reason\nModels\nName\nFolder Size\nWeights Path\nBackend Type\nUninstall Models",
+ "internals_facts": {
+  "performance_class": null,
+  "device_performance_class": "Loading...",
+  "enough_disk_install": null,
+  "enough_disk_retain": null,
+  "enabled_by_feature_flag": null,
+  "prompt_api_use_case": null
+ },
+ "api_present": true,
+ "availability": "downloadable",
+ "availability_after": null,
+ "download": {
+  "clicked": false,
+  "activation": null,
+  "events": [],
+  "create_ms": null,
+  "error": null,
+  "retried_with_user_gesture": false
+ },
+ "two_image": null,
+ "pilot": [],
+ "summary": null,
+ "verdict": "smoke",
+ "verdict_reason": "도구 점검만: api true, availability downloadable",
+ "free_disk_after": {
+  "statfs_gb": 12.95,
+  "diskutil_gb": 12.95,
+  "gb": 12.95
+ },
+ "free_gb_after": 12.95,
+ "chrome_stop": {
+  "stopped": true,
+  "how": "Browser.close then signals if needed",
+  "pid": 91017
+ },
+ "finished": "2026-11-10 22:17:10 KST",
+ "errors": [],
+ "memory_after": {
+  "pct": 54,
+  "source": "memory_pressure"
+ }
+}

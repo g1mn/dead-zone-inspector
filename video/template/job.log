@@ -1,0 +1,51 @@
+[tts] start 2026-11-11T15:10:00+00:00 aarch64
+[tts] L1.wav af_heart 3.627s audio, 9.75s synth
+[tts] L2.wav af_heart 5.227s audio, 12.21s synth
+[tts] L3.wav af_heart 5.163s audio, 12.11s synth
+[tts] alt/L1.wav am_michael 4.224s audio, 10.3s synth
+[tts] alt/L2.wav am_michael 6.08s audio, 13.89s synth
+[tts] alt/L3.wav am_michael 6.016s audio, 14.18s synth
+[tts] L1.wav 3.626667s
+[tts] L2.wav 5.226667s
+[tts] L3.wav 5.162667s
+[tts] 길이 0 초과 주 목소리 wav: 3
+[tts] end 2026-11-11T15:11:16+00:00
+[render.sh] start 2026-11-11T15:11:16+00:00 host devbase args: --placeholder
+[render.sh] df before: /dev/sda1       194G  125G   70G  65% /
+[render.sh] llama-server pid before: 1877 
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+[render] 모드 placeholder, 장면 11개, 합계 160.0s
+[render] s01_hook 10.0s 렌더 19.5s
+[render] s02_problem 12.0s 렌더 24.6s
+[render] s03_device 18.0s 렌더 33.9s
+[render] s04_router 20.0s 렌더 36.1s
+[render] s05_text_only 13.0s 렌더 24.0s
+[render] s06_offline 15.0s 렌더 28.5s
+[render] s07_bench 24.0s 렌더 44.6s
+[render] s08_walk 12.0s 렌더 12.1s
+[render] s09_report 12.0s 렌더 22.4s
+[render] s10_why_hybrid 15.0s 렌더 30.3s
+[render] s11_end 9.0s 렌더 9.3s
+[render] 완료 placeholder.mp4: 160.00s 1920x1080 30/1 4.29MB, 통합 음량 -16.1 LUFS, 걸린 시간 315.6s
+[render.sh] df after: /dev/sda1       194G  125G   70G  65% /
+[render.sh] llama-server pid after: 1877 
+[render.sh] end 2026-11-11T15:16:32+00:00 rc 0
+[pwa] start 2026-11-11T15:16:32+00:00 node v22.22.1
+[fixture] /home/ubuntu/jobs/fb-video-template/pwa-check/build/fixtures/good /home/ubuntu/jobs/fb-video-template/pwa-check/build/fixtures/bad
+[pwa] /home/ubuntu/.cache/ms-playwright/chromium-1208/chrome-linux/chrome CDP 안 뜸, 로그 끝:
+[2371572:2371572:1111/151632.796925:FATAL:content/browser/zygote_host/zygote_host_impl_linux.cc:128] No usable sandbox! If you are running on Ubuntu 23.10+ or another Linux distro that has disabled unprivileged user namespaces with AppArmor, see https://chromium.googlesource.com/chromium/src/+/main/docs/security/apparmor-userns-restrictions.md. Otherwise see https://chromium.googlesource.com/chromium/src/+/main/docs/linux/suid_sandbox_development.md for more information on developing with the (older) SUID sandbox. If you want to live dangerously and need an immediate workaround, you can try using --no-sandbox.
+[1111/151632.803781:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)
+[1111/151632.803867:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)
+[1111/151632.805217:ERROR:third_party/crashpad/crashpad/util/process/process_memory_linux.cc:50] pread64: Input/output error (5)
+[pwa] fixture-good: browser /snap/bin/chromium, http :37485, cdp :44733
+[pwa] fixture-good 브라우저 cgroup(작업 scope: /user.slice/user-1001.slice/user@1001.service/app.slice/run-p2352738-i27511105.scope):
+[pwa]   capped /user.slice/user-1001.slice/user@1001.service/app.slice/snap.chromium.chromium-a36f62ab-624f-41da-97a2-c420a3bbe242.scope CPUQuota=100% MemoryMax=2G CPUQuotaPerSecUSec=1s MemoryMax=2147483648 
+[cdp] fixture-good ok=true installabilityErrors=0 sw=true offline=true
+[pwa] fixture-bad: browser /snap/bin/chromium, http :49937, cdp :51485
+[pwa] fixture-bad 브라우저 cgroup(작업 scope: /user.slice/user-1001.slice/user@1001.service/app.slice/run-p2352738-i27511105.scope):
+[pwa]   capped /user.slice/user-1001.slice/user@1001.service/app.slice/snap.chromium.chromium-1e0e7434-1411-43e9-b45e-39b19a15aba8.scope CPUQuota=100% MemoryMax=2G CPUQuotaPerSecUSec=1s MemoryMax=2147483648 
+[cdp] fixture-bad ok=true installabilityErrors=1 sw=false offline=false
+[pwa] selftest pass=True {'good_ran': True, 'good_installable': True, 'good_sw_registered': True, 'good_offline_reload': True, 'bad_ran': True, 'bad_detected': True, 'pass': True}
+[pwa] app dist 없음: 자체 시험만 함
+[pwa] end 2026-11-11T15:17:26+00:00 rc 0
+exit 0

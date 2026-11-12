@@ -1,0 +1,176 @@
+{
+ "file": "spike/l0/results/smoke-20261110-2210.json",
+ "tool": "spike/l0/probe.mjs",
+ "started": "2026-11-10 22:10:24 KST",
+ "machine": {
+  "platform": "darwin",
+  "release": "27.2.0",
+  "arch": "arm64",
+  "cpus": 8,
+  "cpu_model": "Apple M3",
+  "ram_gb": 8.6,
+  "node": "v24.15.0",
+  "hw_model": "Mac15,12"
+ },
+ "args": [
+  "--smoke",
+  "--smoke-wait-s",
+  "180",
+  "--out",
+  "/Users/g1mn/work/firebase-2026/spike/l0/results"
+ ],
+ "smoke": true,
+ "bypass": false,
+ "profile": "/Users/g1mn/work/firebase-2026/.chrome-bench",
+ "cdp_port": 9341,
+ "chrome": {
+  "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "version": "Chrome/157.0.8103.39",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "cmdline": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome --user-data-dir=/Users/g1mn/work/firebase-2026/.chrome-bench --remote-debugging-port=9341 --remote-debugging-address=127.0.0.1 --no-first-run --no-default-browser-check --disable-default-apps --window-size=1280,900 about:blank",
+  "pid": 39197
+ },
+ "options": {
+  "expectedInputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   },
+   {
+    "type": "image"
+   }
+  ],
+  "expectedOutputs": [
+   {
+    "type": "text",
+    "languages": [
+     "en"
+    ]
+   }
+  ]
+ },
+ "prompts": [
+  "a"
+ ],
+ "risk_map_source": "field/risk-map.json",
+ "labels_note": "라벨은 우리 라벨(공개 CC 사진, Claude가 고름). 일치 수는 시범 참고용이고 증거가 아니다",
+ "free_disk_before": {
+  "statfs_gb": 15.47,
+  "diskutil_gb": 15.47,
+  "gb": 15.47
+ },
+ "free_gb_before": 15.47,
+ "memory_before": {
+  "pct": 31,
+  "source": "memory_pressure"
+ },
+ "local_state_flags_written": [
+  "prompt-api@1",
+  "prompt-api-multimodal-input@1"
+ ],
+ "local_state_flags_after": null,
+ "flags_ui": {
+  "check": {
+   "prompt-api": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Enabled Multilingual",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "prompt-api-multimodal-input": {
+    "found": true,
+    "options": [
+     "Default",
+     "Enabled",
+     "Disabled"
+    ],
+    "wanted": "Enabled",
+    "before": "Enabled",
+    "after": "Enabled",
+    "ok": true
+   },
+   "optimization-guide-on-device-model": {
+    "found": false
+   }
+  }
+ },
+ "internals_before_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nLoading...\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nManifest Criteria\nAssets\nName\nVersion\nState\nProgress\nError\nUse Cases\nName\nRequested\nUnavailable Reason\nModels\nName\nFolder Size\nWeights Path\nBackend Type\nUninstall Models",
+ "internals_after_excerpt": null,
+ "internals_excerpt": "On-Device Internals\nTools\nEvent Logs\nBroker State\nDevice performance class:\nLoading...\nModel directory\nLoad\nLoad Default\nUse ChromeOS Platform Model\nHighest Quality\nFastest Inference\nContext options (current size:\n0\nwords)\nContext\nAdd\nNew session\nTop K\nTemperature\nInput\nAdd image\nAdd audio\nExecute\nCancel\nEvent Logs\nDump\nTime\nSource Location\nLog Message\nBroker Properties\nBroker Type\nManifestBrokerState\nPerformance Class\nMedium\nPossible Capabilities\nImage\nManifest Path\n/Users/g1mn/work/firebase-2026/.chrome-bench/OptimizationGuideModelsManifest/1.20261018.2\nManifest Loaded\ntrue\nModel crash count (current/maximum):\n0\n/\n3\nReset\nView global crash reports (chrome://crashes)\nManifest Criteria\nEnabled by feature flag\ntrue\nEnabled by enterprise policy\ntrue\nEnabled by user setting\ntrue\nEnough VRAM\ntrue (5461 MiB actual, 3000 MiB required)\nDevice Capable\ntrue\nEnough disk space to install\nfalse (14720 MiB available, 20480 MiB required)\nEnough disk space to retain\ntrue (14720 MiB available, 5120 MiB required)\nAssets\nName\nVersion\nState\nProgress\nError\nlaya_en_s512_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nlaya_ml_s256_wfp16_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nnano_v3_gpu_component\n2025.8.8.1141\nNot Installed\n0%\nNone\nproofreader_small_expert_model_component\n2026.6.3.1603\nNot Installed\n0%\nNone\ngemma4_component\n2026.8.7.929\nNot Installed\n0%\nNone\nsummarizer_small_expert_model_component\n2026.6.3.1604\nNot Installed\n0%\nNone\nlaya_en_s256_wint8_component\n2026.10.1.1331\nNot Installed\n0%\nNone\nspeech_recognition_small_expert_model_component\n2026.7.23.1621\nNot Installed\n0%\nNone\nUse Cases\nName\nRequested\nUnavailable Reason\ncompose\nNot Supported\nhistory_query_intent\nNot Supported\nhistory_search\nNot Supported\nlaya_en_s256_wint8\nPending Usage\nlaya_en_s512_wfp16\nPending Usage\nlaya_ml_s256_wfp16\nPending Usage\npermissions_ai\nNot Supported\nprompt_api\nPending Usage\nprompt_api_gemma4\nPending Usage\nproofreader_api\nPending Usage\nscam_detection\nPending Usage\nspeech_recognition\nNot Supported\nspeech_recognition_small_expert_model\nPending Usage\nsummarizer_api\nPending Usage\nsummarizer_gemma4\nPending Usage\nsummarizer_small_expert_model\nPending Usage\ntest\nNot Supported\nwriting_assistance_api\nPending Usage\nwriting_assistance_api_gemma4\nPending Usage\nModels\nName\nFolder Size\nWeights Path\nBackend Type\ngemma4_gpu_low_tier_model\n0\nMiB\nGPU (fastest inference)\nlaya_en_s256_wint8\n0\nMiB\nCPU\nlaya_en_s512_wfp16\n0\nMiB\nCPU\nlaya_ml_s256_wfp16\n0\nMiB\nCPU\nnano_v3_gpu_low_tier_model\n0\nMiB\nGPU (fastest inference)\nproofreader_small_expert_model\n0\nMiB\nCPU\nspeech_recognition_small_expert_model\n0\nMiB\nGPU (fastest inference)\nsummarizer_small_expert_model\n0\nMiB\nCPU\nUninstall Models",
+ "internals_facts": {
+  "performance_class": "Medium",
+  "device_performance_class": "Loading...",
+  "enough_disk_install": "false (14720 MiB available, 20480 MiB required)",
+  "enough_disk_retain": "true (14720 MiB available, 5120 MiB required)",
+  "enabled_by_feature_flag": "true",
+  "prompt_api_use_case": "Pending Usage"
+ },
+ "api_present": true,
+ "availability": "error: CDP 시간 초과: Runtime.evaluate",
+ "availability_after": "downloadable",
+ "download": {
+  "clicked": false,
+  "activation": null,
+  "events": [],
+  "create_ms": null,
+  "error": null,
+  "retried_with_user_gesture": false
+ },
+ "two_image": null,
+ "pilot": [],
+ "summary": null,
+ "verdict": "smoke",
+ "verdict_reason": "도구 점검만: api true, availability error: CDP 시간 초과: Runtime.evaluate",
+ "free_disk_after": {
+  "statfs_gb": 14.32,
+  "diskutil_gb": 14.32,
+  "gb": 14.32
+ },
+ "free_gb_after": 14.32,
+ "chrome_stop": {
+  "stopped": true,
+  "how": "Browser.close then signals if needed",
+  "pid": 39197
+ },
+ "finished": "2026-11-10 22:13:21 KST",
+ "errors": [],
+ "internals_poll": [
+  {
+   "t_s": 24,
+   "performance_class": null,
+   "device_performance_class": "Loading...",
+   "memory_free_pct": 38
+  },
+  {
+   "t_s": 48,
+   "performance_class": "Not available yet",
+   "device_performance_class": "Loading...",
+   "memory_free_pct": 39
+  },
+  {
+   "t_s": 72,
+   "performance_class": "Not available yet",
+   "device_performance_class": "Loading...",
+   "memory_free_pct": 36
+  },
+  {
+   "t_s": 99,
+   "performance_class": "Medium",
+   "device_performance_class": "Loading...",
+   "memory_free_pct": 42
+  }
+ ],
+ "memory_after": {
+  "pct": 47,
+  "source": "memory_pressure"
+ }
+}

@@ -1,2 +1,23 @@
-# Google 문서 페이지 원문(내장 AIza 키 모양 문자열) — 공개 저장소 스캐너 대비
+# Google 문서 페이지 원문(내장 AIza 키 모양 문자열), 공개 저장소 스캐너 대비
 raw/*.html
+# FB05 무료 등급·App Check·점검 기준 공식 문서 원문(같은 이유, 글자 추출본 .txt·.md만 추적)
+raw/freetier-*/*.html
+raw/criteria-*/*.html
+raw/criteria-*/dl-*/
+# FB05 F0: firebase-tools 캐시·로그. App Check 디버그 토큰은 저장소 밖 ~/.config/firebase-2026/appcheck.env
+.firebase/
+firebase-debug*.log
+*.env
+__pycache__/
+# FB01 L0 측정 도구: 전용 Chrome 프로필과 공개 CC 사진 원본은 추적하지 않는다(manifest·rejected·results만)
+/.chrome-bench
+spike/l0/images/**/*.jpg
+spike/l0/images/**/*.part
+# FB07 현장·공개 사진 원본은 추적하지 않는다(manifest·labels·split만)
+field/photos/
+field/public-cc/images/
+field/public-cc/candidates/
+field/public-cc/candidates-q/
+# FB04 Kaggle 묶음: build/는 probe.mjs를 품은 생성물(build_kaggle.py로 다시 만든다), out-*는 커널 출력 원본
+spike/l0/cloud/kaggle/build/
+spike/l0/cloud/kaggle/out-*/

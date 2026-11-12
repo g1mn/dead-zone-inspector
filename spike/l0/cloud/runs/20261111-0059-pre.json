@@ -1,0 +1,72 @@
+{
+ "mode": "pre",
+ "rc": 0,
+ "stdout_tail": "{\"out\":\"/work/spike/l0/results/smoke-modal-20261111-0058.json\",\"verdict\":\"smoke\",\"reason\":\"도구 점검만: api true, availability downloadable\",\"summary\":null}\n",
+ "wall_s": 33,
+ "env_before": {
+  "at_utc": "2026-11-10T15:58:35Z",
+  "os_cpu_count": 20,
+  "sched_affinity": 20,
+  "cpuinfo_processors": 20,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       415729432 kB",
+   "MemFree:        415674048 kB",
+   "MemAvailable:   415674048 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks    Used    Available Use% Mounted on\nnone           549755813888 5808128 549750005760   1% /\nnone           549755813888 5808128 549750005760   1% /\nnone           549755813888 5808128 549750005760   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.292128] Recruiting cron-ies...\n[    0.590753] Reading process obituaries...\n[    0.734960] Politicking the oom killer...\n[    1.179281] Searching for needles in stacks...\n[    1.535942] Checking naughty and nice process list...\n[    1.903017] Checking naughty and nice process list...\n[    1.918477] Synthesizing system calls...\n[    2.120833] Reticulating splines...\n[    2.220722] Feeding the init monster...\n[    2.412376] Adversarially training Redcode AI...\n[    2.700942] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "us-east",
+  "modal_cloud": "CLOUD_PROVIDER_AZURE"
+ },
+ "env_after": {
+  "at_utc": "2026-11-10T15:59:09Z",
+  "os_cpu_count": 20,
+  "sched_affinity": 20,
+  "cpuinfo_processors": 20,
+  "cpu_models": [
+   "unknown"
+  ],
+  "cgroup_cpu_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/cpu.max')",
+  "cgroup_memory_max": "(읽기 실패: [Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max')",
+  "meminfo_head": [
+   "MemTotal:       415729432 kB",
+   "MemFree:        415487236 kB",
+   "MemAvailable:   415487236 kB",
+   "Buffers:               0 kB"
+  ],
+  "df": "Filesystem        1B-blocks     Used    Available Use% Mounted on\nnone           549755813888 57868288 549697945600   1% /\nnone           549755813888 57868288 549697945600   1% /\nnone           549755813888 57868288 549697945600   1% /",
+  "uname": "Linux modal 4.19.0-gvisor #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux",
+  "dmesg_head": "[    0.000000] Starting gVisor...\n[    0.292128] Recruiting cron-ies...\n[    0.590753] Reading process obituaries...\n[    0.734960] Politicking the oom killer...\n[    1.179281] Searching for needles in stacks...\n[    1.535942] Checking naughty and nice process list...\n[    1.903017] Checking naughty and nice process list...\n[    1.918477] Synthesizing system calls...\n[    2.120833] Reticulating splines...\n[    2.220722] Feeding the init monster...\n[    2.412376] Adversarially training Redcode AI...\n[    2.700942] Ready!",
+  "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "chrome": "Google Chrome 157.0.8103.50",
+  "node": "v24.15.0",
+  "modal_region": "us-east",
+  "modal_cloud": "CLOUD_PROVIDER_AZURE"
+ },
+ "chrome_left_after_probe": "",
+ "spec": {
+  "cpu_request": 4.0,
+  "memory_mib": 16384,
+  "timeout_s": 7200,
+  "chrome_args": [
+   "--no-sandbox",
+   "--disable-dev-shm-usage",
+   "--ozone-platform=x11"
+  ],
+  "chrome_deb": "https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb",
+  "node": "v24.15.0"
+ },
+ "saved": [
+  "/Users/g1mn/work/firebase-2026/spike/l0/results/smoke-modal-20261111-0058.json"
+ ]
+}

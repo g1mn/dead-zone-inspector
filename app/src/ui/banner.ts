@@ -1,0 +1,33 @@
+// 배너: 우선순위대로 하나만 크게, 나머지는 칩. 플래그 주소는 복사 버튼으로 준다(chrome:// 링크는 웹에서 못 연다).
+import type { BackendStatus } from '../inference/types';
+import { t } from '../i18n';
+import { h } from './dom';
+import { flagCopyButton } from './flag-copy';
+
+export interface BannerInput { status: BackendStatus | null; firebaseConfigured: boolean; appCheck: BackendStatus['appCheck']; cloudOn: boolean; online: boolean; downloadPct: number | null }
+
+export function bannerKeys(b: BannerInput): string[] {
+  const keys: string[] = [];
+  const d = b.status?.device ?? 'no_api';
+  if (d === 'no_api') keys.push('banner.noApi');
+  else if (d === 'unavailable') keys.push('banner.unavailable');
+  else if (d === 'downloadable') keys.push('banner.downloadable');
+  else if (d === 'downloading') keys.push('banner.downloading');
+  if (!b.online && d !== 'available') keys.unshift('banner.offlineNoDevice');
+  if (!b.firebaseConfigured) keys.push('banner.noFirebase');
+  else if (b.appCheck === 'off') keys.push('banner.noAppCheck');
+  else if (!b.cloudOn) keys.push('banner.cloudOff');
+  return keys;
+}
+
+export function renderBanners(b: BannerInput): HTMLElement {
+  const keys = bannerKeys(b);
+  const box = h('div', { class: 'banners', role: 'status' });
+  if (!keys.length) return box;
+  const [first, ...rest] = keys;
+  const big = h('div', { class: 'banner' }, h('p', null, t(first, { pct: b.downloadPct ?? 0 })));
+  if (first === 'banner.noApi' || first === 'banner.unavailable') big.append(flagCopyButton(document, t));
+  box.append(big);
+  if (rest.length) box.append(h('div', { class: 'chips' }, ...rest.map((k) => h('span', { class: 'chip', title: t(k, { pct: b.downloadPct ?? 0 }) }, t(`${k}.short`)))));
+  return box;
+}

@@ -1,0 +1,13 @@
+{
+ "runs": [
+  {
+   "cmd": "node /work/bench/run-bench.mjs --app-dist /work/app/dist --out /work/out --split test --smoke --limit 3 --conditions device --reps 1 --download-timeout-min 30",
+   "rc": 0,
+   "stdout_tail": "{\n \"written\": [\n  \"/work/out/device_only-test-r1-20261112-0302-smoke.json\"\n ],\n \"frames\": null,\n \"aggregate_check\": {\n  \"ran\": false,\n  \"why\": \"bench/aggregate.py 없음(FB08 bench 갈래 전). 내장 검사만 통과\"\n },\n \"log_tail\": [\n  \"2026-11-12 03:05:03 KST 기기 모델: available (130초)\",\n  \"2026-11-12 03:05:03 KST 사진 3장 준비\",\n  \"2026-11-12 03:05:27 KST device r1 blocked-1: fire_door/ok device 24149ms\",\n  \"2026-11-12 03:05:38 KST device r1 crack-2: crack/problem device 10469ms\",\n  \"2026-11-12 03:05:49 KST device r1 crack-4: crack/problem device 11147ms\"\n ]\n}\n",
+   "stderr_tail": "Chrome Chrome/157.0.8103.50, 서버 http://127.0.0.1:50034\n상태: device downloadable, cloudEnabled false, backend firebase_hybrid, router self_check, record null\n기기 모델 준비: #bench-init 클릭\n기기 모델: available (130초)\n사진 3장 준비\ndevice r1 blocked-1: fire_door/ok device 24149ms\ndevice r1 crack-2: crack/problem device 10469ms\ndevice r1 crack-4: crack/problem device 11147ms\n"
+  }
+ ],
+ "wall_s": 182,
+ "chrome": "Google Chrome 157.0.8103.50",
+ "region": "us-east"
+}

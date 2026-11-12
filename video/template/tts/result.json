@@ -1,0 +1,66 @@
+{
+ "schema": "dzi-tts-result/1",
+ "made_at": "2026-11-11T15:11:15+0000",
+ "host": "devbase",
+ "machine": "aarch64",
+ "engine": "kokoro-onnx unknown, model kokoro-v1.0.onnx",
+ "speed": 0.9,
+ "lang": "en-us",
+ "model_load_s": 2.77,
+ "rows": [
+  {
+   "id": "L1",
+   "voice": "af_heart",
+   "file": "L1.wav",
+   "sr": 24000,
+   "audio_s": 3.627,
+   "synth_s": 9.75,
+   "chars": 60
+  },
+  {
+   "id": "L2",
+   "voice": "af_heart",
+   "file": "L2.wav",
+   "sr": 24000,
+   "audio_s": 5.227,
+   "synth_s": 12.21,
+   "chars": 87
+  },
+  {
+   "id": "L3",
+   "voice": "af_heart",
+   "file": "L3.wav",
+   "sr": 24000,
+   "audio_s": 5.163,
+   "synth_s": 12.11,
+   "chars": 86
+  },
+  {
+   "id": "L1",
+   "voice": "am_michael",
+   "file": "alt/L1.wav",
+   "sr": 24000,
+   "audio_s": 4.224,
+   "synth_s": 10.3,
+   "chars": 60
+  },
+  {
+   "id": "L2",
+   "voice": "am_michael",
+   "file": "alt/L2.wav",
+   "sr": 24000,
+   "audio_s": 6.08,
+   "synth_s": 13.89,
+   "chars": 87
+  },
+  {
+   "id": "L3",
+   "voice": "am_michael",
+   "file": "alt/L3.wav",
+   "sr": 24000,
+   "audio_s": 6.016,
+   "synth_s": 14.18,
+   "chars": 86
+  }
+ ]
+}
