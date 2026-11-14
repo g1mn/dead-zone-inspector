@@ -1,5 +1,7 @@
 # Dead-Zone Inspector
 
+![Device first, cloud with a reason: Gemini Nano on the device answers and self-checks; the router escalates only for high risk, disagreement or a weak item to a light cloud model, then a stronger one. Device-only numbers: 83/108 right item, 1/45 real problems called OK, 108/108 offline, 0 image bytes out.](docs/img/hybrid-flow.png)
+
 A safety walk-through app for places with no signal: basement garages, plant rooms, tunnels. The inspector adds a photo, the on-device model in Chrome fills the checklist row offline, and a router sends a photo to the cloud only when it has a reason to.
 
 Built with Firebase AI Logic hybrid inference (web SDK): `InferenceMode.ONLY_ON_DEVICE` for the first answer and the self-check, `InferenceMode.ONLY_IN_CLOUD` for escalations. Code: `app/src/inference/firebase-hybrid.ts`, router: `app/src/router/self_check.ts`.
