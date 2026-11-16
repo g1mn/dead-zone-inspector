@@ -1,0 +1,91 @@
+{
+ "at": "2026-11-16 17:55:24 KST",
+ "app_dist": "/Users/g1mn/work/firebase-2026/app/dist",
+ "url_host": "localhost (port omitted)",
+ "headed": false,
+ "photo": "drain-5.jpg",
+ "chrome": "Chrome/157.0.8103.79",
+ "page": {
+  "chips": [
+   "The on-device model is not downloaded yet. Open Settings and press Prepare on-device model."
+  ],
+  "device": "On-device model: not downloaded",
+  "cloud": true
+ },
+ "wait_ms": 1007,
+ "done": true,
+ "session": {
+  "error": null,
+  "final": null,
+  "finalFrom": "none",
+  "pending": "needs_network",
+  "cloudCalls": 1,
+  "bytesOutImage": 200658,
+  "steps": [
+   {
+    "target": "cloud_light",
+    "reason": "no_device_model",
+    "ranOn": "cloud",
+    "model": "gemini-3.5-flash-lite",
+    "latencyMs": 1,
+    "error": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent: AppCheck: Requests throttled due to previous 403 error"
+   }
+  ]
+ },
+ "network": [
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.gstatic.com",
+   "path": "/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__ko.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/anchor",
+   "status": 200,
+   "type": "Document"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.gstatic.com",
+   "path": "/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__ko.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/anchor",
+   "status": 200,
+   "type": "Document"
+  },
+  {
+   "host": "content-firebaseappcheck.googleapis.com",
+   "path": "/v1/projects/<id>/apps/<id>:<app-id>:exchangeRecaptchaEnterpriseToken",
+   "status": 200,
+   "type": "Preflight"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/clr",
+   "status": 200,
+   "type": "Fetch"
+  },
+  {
+   "host": "content-firebaseappcheck.googleapis.com",
+   "path": "/v1/projects/<id>/apps/<id>:<app-id>:exchangeRecaptchaEnterpriseToken",
+   "status": 403,
+   "type": "Fetch"
+  }
+ ]
+}
