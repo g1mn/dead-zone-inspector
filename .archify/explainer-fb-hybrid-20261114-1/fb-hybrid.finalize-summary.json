@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/candidate.archify.md",
+    "sha256": "0c631f199525c8703b06981eec4b84d309ddf5e0b85b75725a4a04c9be6b665b",
+    "bytes": 2498
+  },
+  "artifact": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/fb-hybrid.html",
+    "sha256": "12a75c9b25c1c9a615c74d68af40d8d358c22a2f0436b75d850d5152726ba33c",
+    "bytes": 505938
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/fb-hybrid.finalize.json",
+    "summaryReceipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/fb-hybrid.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 545,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

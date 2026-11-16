@@ -1,0 +1,46 @@
+{
+ "schema": "dzi-replay/1",
+ "sample": true,
+ "title": "Format sample",
+ "recorded_at": null,
+ "machine": null,
+ "router": "simple",
+ "models": { "device": "gemini-nano (chrome)", "cloudLight": "gemini-3.5-flash-lite", "cloudStrong": "gemini-3.8-flash" },
+ "photos": [
+  { "id": "sample-1", "file": null, "license": null, "author": null, "source_url": null },
+  { "id": "sample-2", "file": null, "license": null, "author": null, "source_url": null },
+  { "id": "sample-3", "file": null, "license": null, "author": null, "source_url": null }
+ ],
+ "results": [
+  {
+   "photoId": "sample-1",
+   "final": { "item": "crack", "status": "problem", "risk": "medium", "note": "sample" },
+   "finalFrom": "device",
+   "pending": "none",
+   "steps": [
+    { "ts": "2026-01-01T00:00:00.000Z", "photoId": "sample-1", "target": "device", "prompt": "a", "reason": "device_first", "ranOn": "device", "model": "gemini-nano (chrome)", "latencyMs": null, "bytesOutImage": 0, "bytesOutText": 0, "verdict": { "item": "crack", "status": "problem", "risk": "medium", "note": "sample" }, "error": null }
+   ],
+   "cloudCalls": 0, "bytesOutImage": 0, "bytesOutText": 0, "offlineComplete": true
+  },
+  {
+   "photoId": "sample-2",
+   "final": { "item": "passage", "status": "problem", "risk": "high", "note": "sample" },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    { "ts": "2026-01-01T00:00:00.000Z", "photoId": "sample-2", "target": "cloud_light", "prompt": "a", "reason": "no_device_model", "ranOn": "cloud", "model": "gemini-3.5-flash-lite", "latencyMs": null, "bytesOutImage": 0, "bytesOutText": 0, "verdict": { "item": "passage", "status": "problem", "risk": "high", "note": "sample" }, "error": null }
+   ],
+   "cloudCalls": 1, "bytesOutImage": 0, "bytesOutText": 0, "offlineComplete": false
+  },
+  {
+   "photoId": "sample-3",
+   "final": null,
+   "finalFrom": "none",
+   "pending": "needs_network",
+   "steps": [
+    { "ts": "2026-01-01T00:00:00.000Z", "photoId": "sample-3", "target": "cloud_light", "prompt": "a", "reason": "offline_queued", "ranOn": "none", "model": "", "latencyMs": null, "bytesOutImage": 0, "bytesOutText": 0, "verdict": null, "error": null }
+   ],
+   "cloudCalls": 0, "bytesOutImage": 0, "bytesOutText": 0, "offlineComplete": false
+  }
+ ]
+}

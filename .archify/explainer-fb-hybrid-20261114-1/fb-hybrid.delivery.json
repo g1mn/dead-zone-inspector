@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "08abfad3-1681-41d4-8daf-649b577fba19",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/candidate.archify.md",
+  "output": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261114-1/fb-hybrid.html",
+  "specification": {
+    "sha256": "0c631f199525c8703b06981eec4b84d309ddf5e0b85b75725a4a04c9be6b665b",
+    "bytes": 2498
+  },
+  "artifact": {
+    "sha256": "12a75c9b25c1c9a615c74d68af40d8d358c22a2f0436b75d850d5152726ba33c",
+    "bytes": 505938
+  },
+  "explainer": {
+    "preparedSha256": "d34eb6ab4bcfd51f6d55af97a1eeb9bff33e3b5431c510045e9173071d006b9c",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "hybrid-flow",
+        "inline": true,
+        "sha256": "9fb1fa51d2ef24cc7142ccab290cdbfd817ec8dab9b9103bef3d44ea049aa809",
+        "bytes": 1418
+      }
+    ]
+  }
+}
