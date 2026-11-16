@@ -1,0 +1,278 @@
+{
+ "of": "cloud_only-calibration-r1-20261116-1534.json",
+ "chrome": "Chrome/150.0.7871.128",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": true,
+  "appCheck": "debug",
+  "online": true,
+  "device": "unavailable",
+  "cloudEnabled": true,
+  "models": {
+   "device": "gemini-nano (chrome)",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "firebase_hybrid",
+  "deviceRecord": null
+ },
+ "device_record": null,
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": false,
+ "judge_timeout_s": 300,
+ "hang_events": [],
+ "rows": [
+  {
+   "photo_id": "crack-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 2995,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "crack-1",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Concrete spalling with exposed rusted rebar is visible on the wall."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-16T06:34:25.875Z",
+      "photoId": "crack-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2986,
+      "bytesOutImage": 185658,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Concrete spalling with exposed rusted rebar is visible on the wall."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"Concrete spalling with exposed rusted rebar is visible on the wall.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 185658,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "drain-5",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 12930,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "drain-5",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "The drain is heavily clogged with debris and trash, causing standing water."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-16T06:34:38.813Z",
+      "photoId": "drain-5",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 8937,
+      "bytesOutImage": 200658,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "The drain is heavily clogged with debris and trash, causing standing water."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"The drain is heavily clogged with debris and trash, causing standing water.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 200658,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 10162,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign above the door is broken and cracked."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-16T06:34:48.986Z",
+      "photoId": "exit-sign-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 6173,
+      "bytesOutImage": 99357,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign above the door is broken and cracked."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The exit sign above the door is broken and cracked.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 99357,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-3",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 12955,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-3",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit sign is illuminated and clearly visible."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-16T06:35:01.952Z",
+      "photoId": "exit-sign-3",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 8965,
+      "bytesOutImage": 61208,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit sign is illuminated and clearly visible."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit sign is illuminated and clearly visible.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 61208,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "exit-sign-5",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6274,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "firebase_hybrid",
+   "router": "self_check",
+   "result": {
+    "photoId": "exit-sign-5",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit sign is illuminated and clearly visible."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-16T06:35:08.250Z",
+      "photoId": "exit-sign-5",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2297,
+      "bytesOutImage": 59124,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit sign is illuminated and clearly visible."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit sign is illuminated and clearly visible.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 59124,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  }
+ ]
+}

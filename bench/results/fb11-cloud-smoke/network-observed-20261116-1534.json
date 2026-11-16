@@ -1,0 +1,155 @@
+{
+ "chrome": "Chrome/150.0.7871.128",
+ "observed_from": "CDP Network (second client)",
+ "generate_calls": [
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "OPTIONS",
+   "wall": "2026-11-16T06:34:23.201Z",
+   "status": 200,
+   "protocol": "h2",
+   "ms": 114,
+   "note": "CORS preflight"
+  },
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:23.197Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 2676,
+   "modelVersion": "gemini-3.5-flash-lite",
+   "usage": {
+    "prompt": 1326,
+    "output": 48,
+    "thoughts": null,
+    "total": 1374
+   },
+   "finishReason": "STOP"
+  },
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:30.129Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 8684,
+   "modelVersion": "gemini-3.5-flash-lite",
+   "usage": {
+    "prompt": 1366,
+    "output": 48,
+    "thoughts": null,
+    "total": 1414
+   },
+   "finishReason": "STOP"
+  },
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:43.143Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 5841,
+   "modelVersion": "gemini-3.5-flash-lite",
+   "usage": {
+    "prompt": 1351,
+    "output": 46,
+    "thoughts": null,
+    "total": 1397
+   },
+   "finishReason": "STOP"
+  },
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:53.314Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 8635,
+   "modelVersion": "gemini-3.5-flash-lite",
+   "usage": {
+    "prompt": 1326,
+    "output": 44,
+    "thoughts": null,
+    "total": 1370
+   },
+   "finishReason": "STOP"
+  },
+  {
+   "url": "firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.5-flash-lite:generateContent",
+   "method": "POST",
+   "wall": "2026-11-16T06:35:06.360Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 1888,
+   "modelVersion": "gemini-3.5-flash-lite",
+   "usage": {
+    "prompt": 1326,
+    "output": 44,
+    "thoughts": null,
+    "total": 1370
+   },
+   "finishReason": "STOP"
+  }
+ ],
+ "appcheck_and_other": [
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "OPTIONS",
+   "wall": "2026-11-16T06:34:21.883Z",
+   "status": 200,
+   "protocol": "h2",
+   "ms": 104,
+   "note": "CORS preflight"
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:21.876Z",
+   "status": 200,
+   "protocol": "h2",
+   "ms": 650
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:22.890Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 303
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:29.877Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 249
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:42.814Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 327
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:34:52.987Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 325
+  },
+  {
+   "url": "content-firebaseappcheck.googleapis.com/v1/projects/dead-zone-inspector/apps/<web-app-id>:492982074994:web:dc4e39e383dbe8a7ac0ceb:exchangeDebugToken",
+   "method": "POST",
+   "wall": "2026-11-16T06:35:05.953Z",
+   "status": 200,
+   "protocol": "h3",
+   "ms": 405
+  }
+ ],
+ "note": "observe.mjs: generateContent 응답 본문의 modelVersion·usageMetadata·finishReason·오류만, App Check 교환은 상태 코드만. 요청 본문·헤더는 읽지 않음. 웹 앱 ID는 가림. ms 는 CDP Network 요청 시작~로딩 끝"
+}

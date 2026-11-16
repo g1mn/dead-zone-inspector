@@ -1,0 +1,29 @@
+{
+ "what": "클라우드 경로 첫 실호출 스모크(cloud_only, 보정 반 앞 5장, 1회). 시험 반은 열지 않았다. 집계(README 표) 입력이 아니다",
+ "at": "2026-11-16 15:34~15:35 KST",
+ "command": "node bench/run-bench.mjs --app-dist app/dist-bench --split calibration --conditions cloud --reps 1 --limit 5 --out bench/results/fb11-cloud-smoke --judge-timeout-s 300 (--chrome 원격 래퍼, --interval-ms 기본 4000)",
+ "build": "VITE_BENCH=1 측정 빌드(dist-bench, App Check 디버그 공급자). 배포 빌드 아님. 토큰은 결과 파일·로그에 0건(값 대조로 확인)",
+ "where_chrome_ran": "Chrome 은 서버 vipart-dev(Azure, AMD EPYC 7763 2 vCPU, RAM 3,906MB, Ubuntu 24.04.4 LTS x86_64, Google Chrome 150.0.7871.128 headless)에서 돌았다. 실행기 node(정적 서버·CDP)는 맥. 맥의 앱 빌드를 SSH 역방향 터널로 보여 줬고 서버 디스크에는 앱 빌드를 복사하지 않았다. 서버 Chrome 프로필은 실행 뒤 지웠다",
+ "machine_field_caveat": "결과 파일 machine.cpu·ram_gb·os 는 실행기(맥) 값이다(run-bench.mjs machineInfo 가 node 가 도는 곳을 읽는다). chrome 값만 실제 Chrome. 클라우드 지연은 서버 네트워크 기준",
+ "why_not_oci_devbase": "계획은 oci-devbase 였으나 다른 세션 영상 렌더가 서버 작업 잠금(~/jobs/.one-at-a-time)을 쥐고 남은 시간 45분을 표시해, remote-job.sh 규칙의 보조 서버 vipart-dev 로 돌렸다",
+ "plan_and_billing": "Firebase Spark 요금제, 결제 계정 연결 없음, Gemini Developer API 무료 등급. 입력은 공개 CC 사진 5장과 시험 문구뿐",
+ "results": {
+  "photos": 5,
+  "item_right": "5/5",
+  "status_right": "5/5",
+  "cloud_calls": 5,
+  "http_status": [200, 200, 200, 200, 200],
+  "quota_errors_429": 0,
+  "retries": 0,
+  "response_modelVersion": "gemini-3.5-flash-lite (5건 모두, 설정한 cloudLight 와 같음)",
+  "tokens_total_per_call": [1374, 1414, 1397, 1370, 1370],
+  "image_bytes_out_sum": 606005,
+  "call_ms_per_photo": [2986, 8937, 6173, 8965, 2297],
+  "call_ms_median": 6173,
+  "row_latency_ms_median": 10162,
+  "latency_note": "call_ms 는 앱 단계 지연(App Check 제한용 토큰 교환 + 요청). row latency 는 judge 벽시계로 호출 간격 4초 대기가 들어간다. 망 요청만(CDP Network)은 network-observed 파일 ms",
+  "appcheck_exchange_status": "exchangeDebugToken POST 6건 모두 200(useLimitedUseAppCheckTokens 라 호출마다 교환)"
+ },
+ "files": ["cloud_only-calibration-r1-20261116-1534.json", "cloud_only-calibration-r1-20261116-1534.detail.json", "network-observed-20261116-1534.json"],
+ "limits": "보정 반 5장(문턱값을 정한 반)이라 정확도 근거가 아니다. 분당 한도 값은 이번에 오류가 없어 확인하지 못했다(4초 간격 = 분당 15회 이하로만 보냄)"
+}
