@@ -3,6 +3,9 @@
 숫자는 이 스크립트가 적지 않는다: 문구는 submission/description-en.md 에서 [[k: ...]]·[[src: ...]] 주석과 HTML 주석만 빼서 옮기고,
 길이·해상도·음량은 video/final/render.json(ffprobe·ebur128 실측), sha256 은 파일에서 직접 잰다. 점검표 판정은 <점검 결과 json> 에서 받는다.
 배포 주소·저장소·YouTube 는 승인(A5·A6) 뒤 메인이 채울 자리로 둔다.
+11-17: 배포 주소는 FB-A5(11-16, aidd-log deployed-1116.json) 값을 넣는다. 영상은 v1(out/final.mp4, render.json)을 기본 칸에 두고,
+v2(out-v2/final-v2.mp4, out-v2/render.json)가 있으면 video_candidates 에 함께 적는다(고르기는 사용자, FB-A6a).
+기간 중 작업·기존 작업 칸은 description-en.md 'Built during the submission period' 절에서 옮긴다.
 """
 import hashlib
 import json
@@ -35,12 +38,38 @@ body = desc.split("\n", 1)[1].strip() + "\n"  # 첫 줄 '# Dead-Zone Inspector' 
 render = json.load(open(os.path.join(repo, "video/final/render.json"), encoding="utf-8"))
 pr = render["measured"]["ffprobe"]
 vs = next(s for s in pr["streams"] if s["codec_type"] == "video")
+V2 = "video/final/out-v2/final-v2.mp4"
+has_v2 = os.path.exists(os.path.join(repo, V2))
 files = []
-for rel, what in (("video/final/out/final.mp4", "demo video (YouTube upload, A6)"), ("video/final/out/preview.png", "thumbnail 3:2 (Devpost image gallery first)"),
+for rel, what in (("video/final/out/final.mp4", "demo video candidate v1 (YouTube upload, A6; v1/v2 user choice FB-A6a)"),
+                  *(((V2, "demo video candidate v2 (s06 judge-mode replay with the recorded cloud steps; YouTube upload, A6; v1/v2 user choice FB-A6a)"),) if has_v2 else ()),
+                  ("video/final/out/preview.png", "thumbnail 3:2 (Devpost image gallery first)"),
+                  ("README.md", "repository README (GitHub top page, A6)"),
                   ("submission/description-en.md", "About the project source (notes stripped below)"), ("submission/script-en.md", "video script, narration source"),
                   ("video/final/out/v0.mp4", "v0 comparison only, not for upload")):
     p = os.path.join(repo, rel)
     files.append({"path": rel, "abs": p, "bytes": os.path.getsize(p), "sha256": sha(p), "what": what})
+
+
+def measured(render_rel, video_rel):
+    r = json.load(open(os.path.join(repo, render_rel), encoding="utf-8"))
+    f = r["measured"]["ffprobe"]
+    v = next(s for s in f["streams"] if s["codec_type"] == "video")
+    p = os.path.join(repo, video_rel)
+    return {"file": video_rel, "bytes": os.path.getsize(p), "sha256": sha(p),
+            "duration_s": float(f["format"]["duration"]), "width": v["width"], "height": v["height"], "fps": v["r_frame_rate"],
+            "integrated_lufs": r["measured"]["ebur128_integrated_lufs"], "true_peak_dbfs": r["measured"]["ebur128_true_peak_dbfs"],
+            "source": f"{render_rel} (ffprobe, ebur128)"}
+
+
+video_candidates = {"v1": measured("video/final/render.json", "video/final/out/final.mp4")}
+if has_v2:
+    video_candidates["v2"] = measured("video/final/out-v2/render.json", V2)
+# 기간 중 작업 절: 첫 문단은 기존 작업 공개, 글머리 줄은 기간 중 만든 것(주석은 위 strip_notes 로 이미 빠짐)
+m = re.search(r"^## Built during the submission period\n(.*?)(?=^## |\Z)", desc, flags=re.S | re.M)
+period = m.group(1).strip() if m else ""
+period_intro = period.split("\n\n", 1)[0].strip() if period else ""
+period_list = "\n".join(l for l in period.splitlines() if l.startswith("- ")) if period else ""
 
 fields = {
     "project_name": "Dead-Zone Inspector",
@@ -48,19 +77,19 @@ fields = {
     "about_the_project_md": body,
     "built_with": ["firebase-ai-logic", "gemini-nano", "gemini", "chrome-prompt-api", "firebase-app-check", "firebase-hosting", "typescript", "vite", "pwa"],
     "platforms": ["Web (Chrome)"],
-    "try_it_out_url": "<A5 뒤 채움: https://<project-id>.web.app>",
+    "try_it_out_url": "https://dead-zone-inspector.web.app",
     "video_url": "<A6 뒤 채움: YouTube 공개 주소>",
     "repository_url": "<A6 뒤 채움: GitHub 공개 저장소 주소>",
     "testing_instructions": (
         "No login. Open the app URL in desktop Chrome.\n"
-        "Fastest check, no model needed: open Judge mode (/#/judge) and press Play. It replays a recorded on-device run; no photo leaves the browser.\n"
+        "Fastest check, no model needed: open Judge mode (/#/judge) and press Play. It replays a recorded router run on held-out photos, cloud steps included. No photo leaves the browser and no model is called.\n"
         "Live on-device check: desktop Chrome with chrome://flags/#prompt-api-for-gemini-nano-multimodal-input set to Enabled, then Settings > Prepare on-device model. "
         "Chrome downloads the model once (about 22 GB free disk needed). Then Inspect > Pick photos. Turn the network off in DevTools to see the offline queue.\n"
         "Cloud path: switch on 'Use cloud model' on the Inspect page. Calls go through Firebase AI Logic with App Check.\n"
         "Routing log shows where each photo ran, why it moved and how many bytes left the device. The interface language is in the header."
     ),
-    "submission_period_summary": "<A6 전 메인이 채움: 11/12 06:30 KST(Nov 11 1:30 PM PT) 뒤에 만든 것. 지금까지 확인된 것: bench/run-bench.mjs, 기기 측정 3회와 집계(bench/aggregate.py, README 표), 데모 영상 파이프라인 video/final/, LICENSE. app/ 코드 변경은 아직 없음>",
-    "preexisting_work_disclosure": "<A6 전 메인이 채움: RULES.md '코드 시작 시점 점검' 목록(app/ 02:36~03:09 KST 생성 등)을 영어로>",
+    "submission_period_summary": period_list or "<description-en.md 에 'Built during the submission period' 절이 없음>",
+    "preexisting_work_disclosure": period_intro or "<description-en.md 에 'Built during the submission period' 절이 없음>",
 }
 checks = json.load(open(checks_path, encoding="utf-8"))
 texts = json.dumps(fields, ensure_ascii=False)
@@ -68,7 +97,9 @@ pkg = {
     "file": "docs/hackathons/raw/prep-2026-11-10/firebase-buildhybridai-2026/submission-package.json",
     "contest": "firebase-buildhybridai-2026",
     "task": "FB14",
-    "status": "draft: 클라우드·라우터 실측(A3)·배포(A5) 전. 영상은 지금 있는 실측으로 만든 v1, A3 뒤 s06 클라우드 장면·숫자를 넣어 다시 렌더",
+    "status": ("draft(11-17): 영상 v1/v2 사용자 선택 대기, router 13장 실측 전. "
+               "router 남은 13장은 강한 모델 무료 한도가 풀리는 11-17 17:00 KST 뒤에 돌리고, 끝나면 README·설명문·대본·영상 s06 숫자가 바뀌어 이 묶음을 다시 만든다. "
+               "공개 주소는 FB-A5 판이라 설명문의 90초 제한·한 장 클라우드 버튼·예시 사진·Judge mode router 재생은 FB-A5b 재배포 뒤에야 공개 주소와 같다. 저장소·YouTube 는 A6 전"),
     "made_at": time.strftime("%Y-%m-%d %H:%M:%S KST", time.localtime()),
     "deadline": "Devpost 2026-11-30 2:00 PM PT = 2026-12-01 07:00 KST. 내부 승인함 11/29 12:00, 12/1 01:00 까지 글 수정만",
     "devpost_fields": fields,
@@ -78,7 +109,10 @@ pkg = {
         "integrated_lufs": render["measured"]["ebur128_integrated_lufs"], "true_peak_dbfs": render["measured"]["ebur128_true_peak_dbfs"],
         "source": "video/final/render.json (ffprobe, ebur128)",
     },
-    "deploy": {"url": None, "after": "A5(메인): npx firebase-tools deploy --only hosting, 배포 뒤 curl -sI 200·새 프로필로 열기"},
+    "video_candidates": video_candidates,
+    "deploy": {"url": fields["try_it_out_url"],
+               "deployed": "FB-A5 2026-11-16 21:47 KST, app/dist(파일 목록 해시 0dda13d9fd4a3c3b). 기록 aidd-log deployed-1116.json",
+               "next": "FB-A5b(승인 뒤): dist-raise1116(73a0bc1f97c7a8af) 또는 router 13장 뒤 새 빌드를 같은 명령(firebase deploy --only hosting --project dead-zone-inspector)으로, 뒤에 공개 주소 파일 대조·#/judge·PWA 검사"},
     "checklist": checks["checklist"],
     "text_checks": {
         "em_dash": texts.count(EM),
@@ -86,11 +120,12 @@ pkg = {
         "elevator_pitch_chars": len(fields["elevator_pitch"]),
     },
     "after_approval_main": [
-        "A3 뒤: bench/fb11-mac.sh -> aggregate -> description Results PENDING 채움 -> 영상 s06 을 실제 클라우드 장면으로 바꿔 재렌더(video/final, Modal render 한 번 약 10분)",
-        "A5 뒤: try_it_out_url 채움, 배포 빌드 PWA 설치 가능 재확인(video/final/out/pwa-result.json 과 같은 검사)",
-        "A6: YouTube 공개 업로드(final.mp4, 제목 'Dead-Zone Inspector: on-device safety checks with Firebase AI Logic'), 저장소 공개(LICENSE 확인), Devpost 칸 입력·제출·확인 화면 캡처",
+        "FB-A6a(사용자): 영상 v1/v2 고르기. v2 는 s06 이 심사용 재생(클라우드 단계 기록), v1 은 코드 카드와 측정 빌드 알림 줄. v2 를 고르면 FB-A5b 재배포가 먼저(규정 :126)",
+        "router 남은 13장(11-17 17:00 KST 뒤, aidd-log raise-1116.json L1 next_command) -> aggregate.py -> README·설명문·대본 숫자 -> 영상 v2 s06 재렌더(video/final/v2/job-v2.sh) -> 이 스크립트 다시",
+        "FB-A5b(승인 뒤): 재배포, 공개 주소 파일 대조·#/judge 재생·PWA 설치 가능(video/template/pwa-check/cdp-check.mjs) 다시 확인",
+        "A6: YouTube 공개 업로드(고른 영상, 제목 'Dead-Zone Inspector: on-device safety checks with Firebase AI Logic'), 저장소 공개(LICENSE, app/firebase-config.json·app/appcheck-config.json 제외 여부), video_url·repository_url 채움, Devpost 칸 입력·제출·확인 화면 캡처",
     ],
-    "user_minutes": "승인 한마디(약 2분). 촬영·기기 조작 없음",
+    "user_minutes": "영상 v1/v2 고르기(FB-A6a)와 승인 한마디(약 2분). 촬영·기기 조작 없음",
 }
 if EM in json.dumps(pkg, ensure_ascii=False):
     raise SystemExit("em dash")
@@ -103,7 +138,7 @@ with tempfile.TemporaryDirectory() as td:
     tp = os.path.join(td, "devpost-fields.txt")
     with open(tp, "w", encoding="utf-8") as f:
         f.write("\n\n".join(v if isinstance(v, str) else "\n".join(v) for v in fields.values()))
-    g = subprocess.run([sys.executable, "-I", guard, tp, os.path.join(repo, "submission/description-en.md"), os.path.join(repo, "submission/script-en.md")])
+    g = subprocess.run([sys.executable, "-I", guard, tp, os.path.join(repo, "README.md"), os.path.join(repo, "submission/description-en.md"), os.path.join(repo, "submission/script-en.md")])
     if g.returncode != 0:
         raise SystemExit("ai-tone-check failed")
 json.dump(pkg, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
