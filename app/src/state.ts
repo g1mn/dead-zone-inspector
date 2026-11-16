@@ -9,6 +9,8 @@ export interface Settings {
   cloudLight: string;
   cloudStrong: string;
   cloudMinIntervalMs: number;
+  /** 기기 호출 시간 제한(ms, 11-16). firebase-hybrid.ts DEFAULT_DEVICE_TIMEOUT_MS 와 같은 값 */
+  deviceTimeoutMs: number;
   siteName: string;
   hintLoop: boolean;
 }
@@ -21,6 +23,7 @@ export const DEFAULT_SETTINGS: Settings = {
   cloudLight: 'gemini-3.5-flash-lite',
   cloudStrong: 'gemini-3.8-flash',
   cloudMinIntervalMs: 4000,
+  deviceTimeoutMs: 90000,
   siteName: '',
   hintLoop: false,
 };

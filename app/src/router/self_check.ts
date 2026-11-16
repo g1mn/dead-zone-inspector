@@ -202,7 +202,8 @@ export function createSelfCheckRouter(cfg: SelfCheckConfig): SelfCheckRouter {
     const notes: Array<string | null | undefined> = [a.verdict?.note];
     let d: Verdict | null = usable(a) ? norm(a.verdict) : null;
     let dPrompt: PromptId = 'a';
-    if (!d) {
+    // 11-16: 기기 호출이 시간 제한(device_timeout)에 걸렸으면 b 로 다시 묻지 않는다(같은 모델이 또 멈출 수 있다). 바로 클라우드나 대기로
+    if (!d && a.error !== 'device_timeout') {
       const bf = await t.call('device', 'b', 'error_fallback', null, { photo });
       notes.push(bf.verdict?.note);
       if (usable(bf)) { d = norm(bf.verdict); dPrompt = 'b'; }

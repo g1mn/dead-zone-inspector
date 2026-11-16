@@ -5,20 +5,27 @@ import type { BackendStatus, DeviceAvailability, InferenceBackend, InferenceRequ
 import { promptDef } from './prompts';
 import { parseVerdict } from './verdict';
 import { EXPECTED_INPUTS, promptApi } from '../types/prompt-api';
-import { CloudQueue, bytesOf, deviceAvailability, toBase64 } from './common';
+import { CloudQueue, bytesOf, deviceAvailability, toBase64, withTimeout } from './common';
 
 export interface HybridSettings {
   cloudOn: boolean;
   cloudLight: string;
   cloudStrong: string;
   cloudMinIntervalMs: number;
+  /** 기기 호출 시간 제한(ms). 넘으면 Prompt API 호출을 abort 하고 error 'device_timeout'. 0 이면 끊지 않는다 */
+  deviceTimeoutMs?: number;
 }
+
+/** 11-16 기본 90초. 시험 반 기기 호출 중앙값 11.2초(Modal CPU 4코어, README 표)의 약 8배라 느린 CPU의 정상 호출은 끊지 않는다 */
+export const DEFAULT_DEVICE_TIMEOUT_MS = 90000;
 
 export const DEVICE_MODEL_NAME = 'gemini-nano (chrome)';
 
 export class FirebaseHybridBackend implements InferenceBackend {
   readonly id = 'firebase_hybrid' as const;
   private device = new Map<string, GenerativeModel>();
+  // SDK 는 onDeviceParams.promptOptions 를 그대로 session.prompt 에 넘긴다(참조 유지). 호출마다 signal 을 바꿔 끼워 멈춘 호출을 abort 한다
+  private devicePromptOptions = new Map<string, Record<string, unknown>>();
   private cloud = new Map<string, GenerativeModel>();
   private queue: CloudQueue;
   private downloading: number | null = null;
@@ -65,14 +72,16 @@ export class FirebaseHybridBackend implements InferenceBackend {
     let m = this.device.get(prompt);
     if (!m) {
       const def = promptDef(prompt);
+      const promptOptions: Record<string, unknown> = { responseConstraint: def.schema };
       m = getGenerativeModel(this.ai, {
         mode: InferenceMode.ONLY_ON_DEVICE,
         onDeviceParams: {
           createOptions: { expectedInputs: EXPECTED_INPUTS } as never,
-          promptOptions: { responseConstraint: def.schema },
+          promptOptions: promptOptions as never,
         },
       });
       this.device.set(prompt, m);
+      this.devicePromptOptions.set(prompt, promptOptions);
     }
     return m;
   }
@@ -134,7 +143,17 @@ export class FirebaseHybridBackend implements InferenceBackend {
         };
       }
     };
-    return isDevice ? go() : this.queue.run(go);
+    if (!isDevice) return this.queue.run(go);
+    const limit = s.deviceTimeoutMs ?? DEFAULT_DEVICE_TIMEOUT_MS;
+    if (!(limit > 0)) return go();
+    const ctrl = typeof AbortController === 'undefined' ? null : new AbortController();
+    this.deviceModel(req.prompt);
+    const po = this.devicePromptOptions.get(req.prompt);
+    if (po && ctrl) po.signal = ctrl.signal;
+    return withTimeout(go(), limit, () => {
+      try { ctrl?.abort(); } catch { /* 이미 끝남 */ }
+      return { verdict: null, raw: '', ranOn: 'device', sdkInferenceSource: null, model: modelName, latencyMs: limit, bytesOutImage: 0, bytesOutText: 0, error: 'device_timeout' };
+    });
   }
 }
 
