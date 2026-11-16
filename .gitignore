@@ -23,3 +23,5 @@ spike/l0/cloud/kaggle/build/
 spike/l0/cloud/kaggle/out-*/
 # 측정기 --record 가 원본 사진을 복사해 두는 곳(원본은 추적하지 않는 field/public-cc/images 사본). 앱에 넣는 줄인 사본은 app/public/replay/photos
 bench/results/*/replay/photos/
+# 바꾸기 전 판 사본(추적 안 함)
+.prev-*/
