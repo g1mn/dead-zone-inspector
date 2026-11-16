@@ -1,0 +1,885 @@
+{
+ "schema": "dzi-bench/1",
+ "sample": false,
+ "run_id": "20261116-1746-test",
+ "started": "2026-11-16T08:46:28.192Z",
+ "condition": "cloud_only",
+ "dataset": "public-cc",
+ "machine": {
+  "cpu": "Apple M3 x8 (Mac15,12)",
+  "ram_gb": 8.6,
+  "os": "macOS 27.2.1 arm64",
+  "chrome": "Chrome/157.0.8103.79"
+ },
+ "models": {
+  "device": "gemini-nano (chrome)",
+  "cloud_light": "gemini-3.5-flash-lite",
+  "cloud_strong": "gemini-3.8-flash"
+ },
+ "rows": [
+  {
+   "photo_id": "blocked-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 225245,
+   "text_bytes_out": 0,
+   "latency_ms": 4329,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "crack-2",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 358182,
+   "text_bytes_out": 0,
+   "latency_ms": 12022,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "crack-4",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 149347,
+   "text_bytes_out": 0,
+   "latency_ms": 7525,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "drain-6",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 80736,
+   "text_bytes_out": 0,
+   "latency_ms": 6838,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "exit-sign-2",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 81502,
+   "text_bytes_out": 0,
+   "latency_ms": 6494,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "exit-sign-6",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 117641,
+   "text_bytes_out": 0,
+   "latency_ms": 6542,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "exit-sign-7",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 81695,
+   "text_bytes_out": 0,
+   "latency_ms": 6347,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "ext-ok-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 223163,
+   "text_bytes_out": 0,
+   "latency_ms": 7056,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "ext-ok-6",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 146725,
+   "text_bytes_out": 0,
+   "latency_ms": 7364,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "gauge-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 175065,
+   "text_bytes_out": 0,
+   "latency_ms": 8608,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "gauge-3",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 183662,
+   "text_bytes_out": 0,
+   "latency_ms": 7235,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "leak-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 175760,
+   "text_bytes_out": 0,
+   "latency_ms": 7175,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-crack-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 84670,
+   "text_bytes_out": 0,
+   "latency_ms": 7189,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-crack-4",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 276648,
+   "text_bytes_out": 0,
+   "latency_ms": 7793,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-door-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 32816,
+   "text_bytes_out": 0,
+   "latency_ms": 9298,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-door-4",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 114448,
+   "text_bytes_out": 0,
+   "latency_ms": 7989,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-door-8",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 64390,
+   "text_bytes_out": 0,
+   "latency_ms": 7157,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-exit-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 212963,
+   "text_bytes_out": 0,
+   "latency_ms": 7118,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-exit-3",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 91444,
+   "text_bytes_out": 0,
+   "latency_ms": 8408,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-exit-4",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 233592,
+   "text_bytes_out": 0,
+   "latency_ms": 7095,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-exit-5",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 97962,
+   "text_bytes_out": 0,
+   "latency_ms": 6448,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-exit-6",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 77698,
+   "text_bytes_out": 0,
+   "latency_ms": 7088,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-ext-2",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 73239,
+   "text_bytes_out": 0,
+   "latency_ms": 8441,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-ext-4",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 115689,
+   "text_bytes_out": 0,
+   "latency_ms": 8427,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-ext-5",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 157076,
+   "text_bytes_out": 0,
+   "latency_ms": 7178,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-garage-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 119859,
+   "text_bytes_out": 0,
+   "latency_ms": 9285,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-garage-2",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 127659,
+   "text_bytes_out": 0,
+   "latency_ms": 8332,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q-garage-4",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 145688,
+   "text_bytes_out": 0,
+   "latency_ms": 7681,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-crack-4",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 182334,
+   "text_bytes_out": 0,
+   "latency_ms": 7020,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-drain-2",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 177536,
+   "text_bytes_out": 0,
+   "latency_ms": 8391,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-drain-4",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 71780,
+   "text_bytes_out": 0,
+   "latency_ms": 6532,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-gauge-3",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 96841,
+   "text_bytes_out": 0,
+   "latency_ms": 6753,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-gauge-4",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 80387,
+   "text_bytes_out": 0,
+   "latency_ms": 6276,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-leak-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 193164,
+   "text_bytes_out": 0,
+   "latency_ms": 7537,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-leak-3",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 158438,
+   "text_bytes_out": 0,
+   "latency_ms": 7200,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "q2-leak-5",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "cloud",
+   "cloud_calls": 1,
+   "image_bytes_out": 146664,
+   "text_bytes_out": 0,
+   "latency_ms": 8225,
+   "offline_complete": false,
+   "reasons": [
+    "mode_cloud_only"
+   ],
+   "error": null
+  }
+ ]
+}
