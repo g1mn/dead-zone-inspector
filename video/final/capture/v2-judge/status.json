@@ -1,6 +1,6 @@
 {
  "schema": "dzi-v2-judge-capture/1",
- "started": "2026-11-16T16:26:49.425Z",
+ "started": "2026-11-16T17:07:12.709Z",
  "site": "/Users/g1mn/work/firebase-2026/app/dist-raise1116",
  "rows": [
   "q-door-1",
@@ -10,23 +10,24 @@
  "rows_on_page": 23,
  "lang": "en en-US",
  "images": 23,
+ "zoom": 1.3,
  "dpr": "1.5 1280x720",
- "scroll_first": 2752,
+ "scroll_first": 3667,
  "top_first": 110,
  "top_before_open_q-door-1": 110,
- "scrolly_before_open_q-door-1": "2752 4365",
- "top_before_open_q-exit-6": 347,
- "scrolly_before_open_q-exit-6": "3743 4463",
+ "scrolly_before_open_q-door-1": "3667 6443",
+ "top_before_open_q-exit-6": 110,
+ "scrolly_before_open_q-exit-6": "5370 6683",
  "stop": {
   "stopped": true,
-  "pid": 40488
+  "pid": 3831
  },
- "frames": 92,
- "ended": "2026-11-16T16:27:12.582Z",
+ "frames": 85,
+ "ended": "2026-11-16T17:07:36.098Z",
  "log": [
-  "2026-11-16T16:26:58.782Z mark cast.start",
-  "2026-11-16T16:27:00.090Z mark row.q-door-1.open",
-  "2026-11-16T16:27:06.798Z mark row.q-exit-6.open",
-  "2026-11-16T16:27:11.999Z mark end"
+  "2026-11-16T17:07:22.269Z mark cast.start",
+  "2026-11-16T17:07:23.977Z mark row.q-door-1.open",
+  "2026-11-16T17:07:30.684Z mark row.q-exit-6.open",
+  "2026-11-16T17:07:35.485Z mark end"
  ]
 }

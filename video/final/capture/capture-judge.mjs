@@ -1,6 +1,6 @@
 // 영상 v2 s06 화면: 심사용 재생(#/judge)에서 시험 반 router 기록(11-16, 클라우드 단계 실호출)의 두 줄을 펼쳐 녹화한다.
 // 모델 호출 0(기록 재생). 구글 주소는 막는다(App Check·reCAPTCHA 도 안 부름).
-//   node capture-judge.mjs --site <배포형 빌드 폴더(dist-raise1116)> --out <출력 폴더> --lib <bench/lib-cdp.mjs> [--rows q-door-1,q-exit-6] [--top 110]
+//   node capture-judge.mjs --site <배포형 빌드 폴더(dist-raise1116)> --out <출력 폴더> --lib <bench/lib-cdp.mjs> [--rows q-door-1,q-exit-6] [--top 110] [--zoom 1.3]
 // 출력: frames/*.jpg, frames.json(ts 초), marks.json(cast.start, row.<id>.open, end), status.json
 // 줄 고르기(11-17): q-door-1 은 기기가 '문제'라 했고 가벼운 모델이 OK, 강한 모델이 OK 로 정한 줄(오경보가 클라우드 확인에서 걸러짐),
 //   q-exit-6 은 v1 첫 장면의 비상구 사진이 클라우드에서 '문제'로 확인된 줄. 결과가 좋은 줄만 고른 것이 아님은 README 한계 절(강한 모델 13건 중 9건 실패)에 있다.
@@ -8,9 +8,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const argv = process.argv.slice(2);
-const opt = { rows: 'q-door-1,q-exit-6', top: '110' };
+const opt = { rows: 'q-door-1,q-exit-6', top: '110', zoom: '1.3' };
 // --top: 첫 줄 윗변을 화면 위에서 몇 CSS px 에 둘지(영상 숫자 줄이 위 약 100px 를 덮는다)
 const TOP = Number(opt.top);
+// --zoom: 화면 CSS zoom(1.3 이면 글자가 1.3배). 영상에서 단계 줄이 작아 읽기 어려워(11-17 v2 첫 렌더) 키운다
+const ZOOM = Number(opt.zoom);
 for (let i = 0; i < argv.length; i += 2) opt[argv[i].replace(/^--/, '')] = argv[i + 1];
 for (const k of ['site', 'out', 'lib']) if (!opt[k]) { console.error(`--${k} 필요`); process.exit(2); }
 const { launchChrome, stopChrome, openTarget, navigate, evaluate, waitEval, startStatic, sleep } = await import(path.resolve(opt.lib));
@@ -45,7 +47,11 @@ try {
   // 썸네일이 늦게 뜨면 줄 위치가 밀린다. 다 뜬 뒤에 위치를 잰다
   status.images = await waitEval(cdp, t, '[...document.images].length > 0 && [...document.images].every((i) => i.complete) ? document.images.length : 0', 30000);
   await sleep(500);
-  status.dpr = await evaluate(cdp, t, 'window.devicePixelRatio + " " + innerWidth + "x" + innerHeight');
+  if (ZOOM !== 1) { await evaluate(cdp, t, `(() => { document.documentElement.style.zoom = '${ZOOM}'; return true; })()`); await sleep(600); }
+  status.zoom = ZOOM;
+  // 마지막 줄 근처(q-exit-6)도 첫 줄과 같은 높이로 올릴 수 있게 페이지 아래에 빈 자리를 둔다(11-17: 아래 고지와 단계 줄이 겹쳤다)
+  await evaluate(cdp, t, `(() => { document.body.style.paddingBottom = '${Math.round(720 / ZOOM)}px'; return true; })()`);
+  status.dpr =await evaluate(cdp, t, 'window.devicePixelRatio + " " + innerWidth + "x" + innerHeight');
   for (const id of ROWS) {
     const ok = await evaluate(cdp, t, `!!document.querySelector('[data-photo="${id}"] details')`);
     if (!ok) throw new Error(`줄 없음 또는 단계 없음: ${id}`);
@@ -81,9 +87,11 @@ try {
     status[`top_before_open_${id}`] = await topOf(id);
     status[`scrolly_before_open_${id}`] = await evaluate(cdp, t, 'Math.round(scrollY) + " " + document.documentElement.scrollHeight');
     await evaluate(cdp, t, `(() => { document.querySelector('[data-photo="${id}"] details').open = true; return true; })()`);
-    mark(`row.${id}.open`, { steps: await evaluate(cdp, t, `document.querySelectorAll('[data-photo="${id}"] .steps > li').length`), top: await topOf(id) });
+    await sleep(400);
+    const rects = await evaluate(cdp, t, `[...document.querySelectorAll('[data-photo="${id}"] .steps > li')].map((e) => { const b = e.getBoundingClientRect(); return [b.left / innerWidth, b.top / innerHeight, b.width / innerWidth, b.height / innerHeight].map((v) => Math.round(v * 1000) / 1000); })`);
+    mark(`row.${id}.open`, { steps: rects.length, top: await topOf(id), step_rects: rects });
     // 화면이 바뀌지 않으면 screencast 프레임이 안 온다. 펼친 뒤 잠깐 다시 그리게 한다
-    await sleep(i === ROWS.length - 1 ? 5200 : 5600);
+    await sleep(i === ROWS.length - 1 ? 4800 : 5200);
   }
   mark('end');
   await cdp.send('Page.stopScreencast', {}, sid).catch(() => {});

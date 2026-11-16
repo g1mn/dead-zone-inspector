@@ -1,0 +1,89 @@
+[render-v2] start 2026-11-16T17:33:39+00:00 host devbase
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+Chromium 157.0.8103.50 snap
+[render-v2] == cloud-clip 2026-11-16T17:33:40+00:00
+[cloud] cloud.mp4 내용 13.22s, 줄 펼침 {'row.q-door-1.open': 1.71, 'row.q-exit-6.open': 8.41}
+[render-v2] == cover-banner 2026-11-16T17:34:01+00:00
+[cover] hook: 프레임 435, 덮는 구간 [(0.0, 14.5)]
+[cover] hook-v2.mp4
+[cover] device: 프레임 788, 덮는 구간 [(0.0, 5.6)]
+[cover] device-v2.mp4
+[cover] log: 프레임 930, 덮는 구간 [(0.0, 3.8)]
+[cover] log-v2.mp4
+[cover] three: 프레임 604, 덮는 구간 [(0.333, 20.133)]
+[cover] three-v2.mp4
+[cover] report: 프레임 541, 덮는 구간 [(0.033, 18.033)]
+[cover] report-v2.mp4
+[render-v2] == scenes 2026-11-16T17:36:07+00:00
+[render-v2] == cards 2026-11-16T17:36:07+00:00
+[cards] bench-table.png
+[cards] why-hybrid.png
+[cards] code-hybrid.png
+[cards] code-privacy.png
+[cards] end.png
+[cards] preview.png
+[cards] done
+[render-v2] == prep 2026-11-16T17:36:13+00:00
+[prep] 숫자 29개, 결과 줄 32개, 내레이션 11줄
+[prep] L1: Basement garages have no signal. With the network off, the model inside Chrome still flags this exit sign. It is high risk, so it also waits in a queue for a cloud check.
+[prep] L2: Facility teams walk garages and plant rooms on a schedule. Their AI tools stop at the stairs, so the photos come back to the office and the report gets written twice.
+[prep] L3: Each photo goes to Gemini Nano through Firebase AI Logic, on-device only. It returns a checklist item, OK or problem, and a short note. What a photo cannot prove, like how wide a crack is, goes to a person.
+[prep] L4: We tested the device alone on photos it had never seen, 3 runs each. It called a real problem OK in 1 of 45 cases. But it flagged 38 of 63 fine photos. On its own, it is too jumpy for a report.
+[prep] L5: So the router asks the device twice. It sends a photo up when the answers differ, the item is high risk, or the device was weak on that item in calibration. Replaying the held-out photos, 5 of 36 stayed on the device, and 5 of 5 were right. No real high-risk problem stayed without a cloud check.
+[prep] L6: Back in signal, only the queued photos go up. A light Gemini model in the cloud reviews them, and a stronger one decides when they disagree.
+[prep] L7: If a person or a number plate may be in the frame, the photo stays on the device and only its text description goes up. We have not measured how well it spots them.
+[prep] L8: On-device checks need no network. All 108 in the test finished without a single network call. Escalations wait in the queue until there is signal.
+[prep] L9: One printable report for the building manager, in any of 10 interface languages.
+[prep] L10: Why hybrid? The device answers where there is no signal and keeps the photos local. The cloud checks only the photos the device should not settle alone.
+[prep] L11: Dead-Zone Inspector. Built with Firebase AI Logic.
+[render-v2] == tts 2026-11-16T17:36:13+00:00
+[tts] L1.wav af_heart 11.733s audio, 24.86s synth
+[tts] L2.wav af_heart 10.923s audio, 23.31s synth
+[tts] L3.wav af_heart 16.171s audio, 33.0s synth
+[tts] L4.wav af_heart 16.171s audio, 33.09s synth
+[tts] L5.wav af_heart 20.715s audio, 41.31s synth
+[tts] L6.wav af_heart 9.28s audio, 20.19s synth
+[tts] L7.wav af_heart 10.261s audio, 22.01s synth
+[tts] L8.wav af_heart 10.688s audio, 22.78s synth
+[tts] L9.wav af_heart 5.333s audio, 12.3s synth
+[tts] L10.wav af_heart 10.069s audio, 21.33s synth
+[tts] L11.wav af_heart 3.84s audio, 9.69s synth
+[tts] L1.wav 11.733333s
+[tts] L10.wav 10.069333s
+[tts] L11.wav 3.840000s
+[tts] L2.wav 10.922667s
+[tts] L3.wav 16.170667s
+[tts] L4.wav 16.170667s
+[tts] L5.wav 20.714667s
+[tts] L6.wav 9.280000s
+[tts] L7.wav 10.261333s
+[tts] L8.wav 10.688000s
+[tts] L9.wav 5.333333s
+[render-v2] == final 2026-11-16T17:40:39+00:00
+[render] s01_hook: 내레이션 때문에 10.0s -> 12.83s
+[render] s02_problem: 내레이션 때문에 12.0s -> 12.02s
+[render] s03_device: 내레이션 때문에 16.0s -> 17.37s
+[render] s04_device_numbers: 내레이션 때문에 17.0s -> 17.27s
+[render] 모드 final, 장면 11개, 합계 154.69s
+[render] s01_hook 12.88s 렌더 34.7s
+[render] s02_problem 12.07s 렌더 61.2s
+[render] s03_device 17.42s 렌더 41.5s
+[render] s04_device_numbers 17.32s 렌더 28.4s
+[render] s05_router 22.0s 렌더 33.9s
+[render] s06_cloud 14.0s 렌더 26.4s
+[render] s07_text_only 12.0s 렌더 30.9s
+[render] s08_offline 12.0s 렌더 16.7s
+[render] s09_report 12.0s 렌더 18.6s
+[render] s10_why_hybrid 14.0s 렌더 39.9s
+[render] s11_end 9.0s 렌더 13.6s
+[render] 완료 final.mp4: 154.69s 1920x1080 30/1 30.75MB, 통합 음량 -16.0 LUFS, 걸린 시간 381.6s
+[render-v2] == sha 2026-11-16T17:47:01+00:00
+a247dc8a29b9d9cbbe0831f234c2e410e5eb8911ea868e88986cf1e43640a64e  out/final.mp4
+total 30052
+drwxrwxr-x 3 ubuntu ubuntu     4096 Nov 16 17:47 .
+drwxr-xr-x 9 ubuntu ubuntu     4096 Nov 16 17:47 ..
+drwxrwxr-x 2 ubuntu ubuntu     4096 Nov 16 17:47 check
+-rw-rw-r-- 1 ubuntu ubuntu 30754258 Nov 16 17:46 final.mp4
+-rw-rw-r-- 1 ubuntu ubuntu       80 Nov 16 17:47 sha256.txt
+[render-v2] end 2026-11-16T17:47:01+00:00
+exit 0

@@ -18,8 +18,9 @@ FONT = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
 NOTE = "On-device bench build, network off"
 # 알림 줄 자리(조각 좌표). 원본 1920x1080 화면: x 24..1872, y 204..270(11-17 v1 프레임 화소로 잼, 테두리 색 239,180,42).
 # hook.mp4 는 앱 화면을 2/3 로 줄여 (592,190) 에 얹은 합성이라 같은 자리를 옮긴 값.
-BASE = (24, 204, 1848, 66)
-HOOK = (592 + round(24 * 2 / 3), 190 + round(204 * 2 / 3), round(1848 * 2 / 3), round(66 * 2 / 3))
+# 덮개는 둥근 모서리 테두리까지 덮도록 사방 4px 넓힌다(11-17 첫 렌더 0px·둘째 2px 에서 모서리 주황 줄이 남았다)
+BASE = (20, 200, 1856, 74)
+HOOK = (592 + round(BASE[0] * 2 / 3), 190 + round(BASE[1] * 2 / 3), round(BASE[2] * 2 / 3), round(BASE[3] * 2 / 3))
 CLIPS = {"hook": HOOK, "device": BASE, "log": BASE, "three": BASE, "report": BASE}
 
 
@@ -30,7 +31,7 @@ def amber(px):
 
 def windows(name, rect):
     x, y, w, h = rect
-    sx, sy, sh = x + 2, y + 6, h - 12  # 왼쪽 테두리 안쪽 세로 띠(폭 2)
+    sx, sy, sh = x + 6, y + 10, h - 20  # 왼쪽 주황 테두리(원본 x 24~31) 안쪽 세로 띠(폭 2)
     cmd = ["ffmpeg", "-hide_banner", "-v", "error", "-i", os.path.join(inp, f"{name}.mp4"),
            "-vf", f"format=rgb24,crop=2:{sh}:{sx}:{sy}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
