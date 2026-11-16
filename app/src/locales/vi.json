@@ -185,5 +185,17 @@
  "settings.hintLoop": "Vòng gợi ý (thử nghiệm)",
  "settings.hints": "Gợi ý thêm vào lời nhắc trên thiết bị",
  "settings.noHints": "Chưa có gợi ý.",
- "settings.clearHints": "Xóa gợi ý"
+ "settings.clearHints": "Xóa gợi ý",
+ "banner.noApiCloudOff": "Trình duyệt này không có API mô hình trên thiết bị và đám mây đang tắt, nên ảnh sẽ chờ ở đây. Hãy bật đám mây ở màn hình Kiểm tra, hoặc mở chế độ giám khảo để xem một lần chạy đã ghi. Mô hình trên thiết bị cần Chrome máy tính bản 139 trở lên và đặt chrome://flags/#prompt-api-for-gemini-nano-multimodal-input thành Enabled.",
+ "banner.noApiCloudOff.short": "Không có API thiết bị, đám mây tắt",
+ "banner.unavailableCloudOff": "Không dùng được mô hình trên thiết bị ở máy tính này và đám mây đang tắt, nên ảnh sẽ chờ ở đây. Hãy bật đám mây ở màn hình Kiểm tra, hoặc mở chế độ giám khảo để xem một lần chạy đã ghi.",
+ "banner.unavailableCloudOff.short": "Không có mô hình thiết bị, đám mây tắt",
+ "banner.downloadingCloudOff": "Đang tải mô hình trên thiết bị ({pct}%). Đám mây đang tắt nên ảnh sẽ chờ đến khi tải xong.",
+ "banner.downloadingCloudOff.short": "Đang tải mô hình {pct}%",
+ "home.sample": "Thử với một ảnh mẫu",
+ "home.sampleSub": "Một ảnh CC công khai đi qua bộ định tuyến ngay bây giờ: chạy trên thiết bị nếu máy này có mô hình, nếu không thì trên đám mây. Tối đa hai lần gọi đám mây.",
+ "inspect.sendOnce": "Kiểm tra ảnh này trên đám mây",
+ "inspect.cloudOffHint": "Máy tính này không có mô hình trên thiết bị và đám mây đang tắt. Chỉ kiểm tra ảnh này trên đám mây, hoặc bật đám mây ở trên.",
+ "error.cloudLimit": "Hạn mức đám mây miễn phí hôm nay đã dùng hết. Chế độ giám khảo cho xem một lần chạy đã ghi có các bước đám mây thật.",
+ "inspect.openJudge": "Mở chế độ giám khảo"
 }

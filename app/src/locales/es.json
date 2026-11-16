@@ -185,5 +185,17 @@
  "settings.hintLoop": "Bucle de pistas (prueba)",
  "settings.hints": "Pistas añadidas al prompt del dispositivo",
  "settings.noHints": "Aún no hay pistas.",
- "settings.clearHints": "Borrar pistas"
+ "settings.clearHints": "Borrar pistas",
+ "banner.noApiCloudOff": "Este navegador no tiene la API del modelo en el dispositivo y la nube está desactivada, así que las fotos esperan aquí. Activa la nube en Inspección o abre el modo jurado para ver una ejecución grabada. El modelo en el dispositivo requiere Chrome de escritorio 139 o posterior con chrome://flags/#prompt-api-for-gemini-nano-multimodal-input en Enabled.",
+ "banner.noApiCloudOff.short": "Sin API en el dispositivo, nube desactivada",
+ "banner.unavailableCloudOff": "El modelo del dispositivo no está disponible en este equipo y la nube está desactivada, así que las fotos esperan aquí. Activa la nube en Inspección o abre el modo jurado para ver una ejecución grabada.",
+ "banner.unavailableCloudOff.short": "Sin modelo del dispositivo, nube desactivada",
+ "banner.downloadingCloudOff": "Descargando el modelo del dispositivo ({pct}%). La nube está desactivada, así que las fotos esperan hasta que termine.",
+ "banner.downloadingCloudOff.short": "Descargando modelo {pct}%",
+ "home.sample": "Probar con una foto de ejemplo",
+ "home.sampleSub": "Una foto pública CC pasa ahora por el router: en el dispositivo si este equipo tiene el modelo, en la nube si no. Como mucho dos llamadas a la nube.",
+ "inspect.sendOnce": "Revisar esta foto en la nube",
+ "inspect.cloudOffHint": "Este equipo no tiene modelo en el dispositivo y la nube está desactivada. Revisa solo esta foto en la nube o activa la nube arriba.",
+ "error.cloudLimit": "Por ahora se agotó el límite diario gratuito de la nube. El modo jurado muestra una ejecución grabada con pasos reales en la nube.",
+ "inspect.openJudge": "Abrir modo jurado"
 }

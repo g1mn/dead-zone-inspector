@@ -185,5 +185,17 @@
  "settings.hintLoop": "Boucle d'indices (essai)",
  "settings.hints": "Indices ajoutés au prompt de l'appareil",
  "settings.noHints": "Pas encore d'indices.",
- "settings.clearHints": "Effacer les indices"
+ "settings.clearHints": "Effacer les indices",
+ "banner.noApiCloudOff": "Ce navigateur n'a pas l'API du modèle sur l'appareil et le cloud est désactivé, donc les photos attendent ici. Activez le cloud dans Inspection, ou ouvrez le mode jury pour voir une exécution enregistrée. Le modèle sur l'appareil demande Chrome pour ordinateur 139 ou plus récent avec chrome://flags/#prompt-api-for-gemini-nano-multimodal-input sur Enabled.",
+ "banner.noApiCloudOff.short": "Pas d'API sur l'appareil, cloud désactivé",
+ "banner.unavailableCloudOff": "Le modèle de l'appareil n'est pas disponible sur cet ordinateur et le cloud est désactivé, donc les photos attendent ici. Activez le cloud dans Inspection, ou ouvrez le mode jury pour voir une exécution enregistrée.",
+ "banner.unavailableCloudOff.short": "Pas de modèle sur l'appareil, cloud désactivé",
+ "banner.downloadingCloudOff": "Téléchargement du modèle de l'appareil ({pct}%). Le cloud est désactivé, donc les photos attendent la fin du téléchargement.",
+ "banner.downloadingCloudOff.short": "Téléchargement du modèle {pct}%",
+ "home.sample": "Essayer avec une photo exemple",
+ "home.sampleSub": "Une photo publique CC passe maintenant par le routeur : sur l'appareil si cet ordinateur a le modèle, dans le cloud sinon. Deux appels cloud au plus.",
+ "inspect.sendOnce": "Vérifier cette photo dans le cloud",
+ "inspect.cloudOffHint": "Cet ordinateur n'a pas de modèle sur l'appareil et le cloud est désactivé. Vérifiez seulement cette photo dans le cloud, ou activez le cloud plus haut.",
+ "error.cloudLimit": "La limite gratuite quotidienne du cloud est atteinte pour l'instant. Le mode jury montre une exécution enregistrée avec de vraies étapes cloud.",
+ "inspect.openJudge": "Ouvrir le mode jury"
 }

@@ -185,5 +185,17 @@
  "settings.hintLoop": "提示迴路(實驗)",
  "settings.hints": "附加到裝置端提示的提示",
  "settings.noHints": "還沒有提示。",
- "settings.clearHints": "清除提示"
+ "settings.clearHints": "清除提示",
+ "banner.noApiCloudOff": "此瀏覽器沒有裝置端模型 API，雲端也已關閉，所以照片會在這裡等待。請在檢查頁面開啟雲端，或在評審模式查看記錄的執行。裝置端模型需要桌面版 Chrome 139 或更新版本，並將 chrome://flags/#prompt-api-for-gemini-nano-multimodal-input 設為 Enabled。",
+ "banner.noApiCloudOff.short": "無裝置端 API，雲端關閉",
+ "banner.unavailableCloudOff": "這台電腦無法使用裝置端模型，雲端也已關閉，所以照片會在這裡等待。請在檢查頁面開啟雲端，或在評審模式查看記錄的執行。",
+ "banner.unavailableCloudOff.short": "無裝置端模型，雲端關閉",
+ "banner.downloadingCloudOff": "正在下載裝置端模型({pct}%)。雲端已關閉，照片會等到下載完成。",
+ "banner.downloadingCloudOff.short": "正在下載模型 {pct}%",
+ "home.sample": "用範例照片試試看",
+ "home.sampleSub": "現在把一張公開 CC 照片交給路由器。這台電腦有裝置端模型就在裝置上判斷，沒有就交給雲端。最多呼叫雲端兩次。",
+ "inspect.sendOnce": "只把這張照片交給雲端檢查",
+ "inspect.cloudOffHint": "這台電腦沒有裝置端模型，雲端也已關閉。可以只把這一張照片交給雲端檢查，或在上方開啟雲端。",
+ "error.cloudLimit": "今天的雲端免費額度已用完。評審模式可以查看包含真實雲端步驟的記錄。",
+ "inspect.openJudge": "開啟評審模式"
 }

@@ -185,5 +185,17 @@
  "settings.hintLoop": "힌트 루프(시험)",
  "settings.hints": "기기 지시문에 붙는 힌트",
  "settings.noHints": "아직 힌트가 없습니다.",
- "settings.clearHints": "힌트 지우기"
+ "settings.clearHints": "힌트 지우기",
+ "banner.noApiCloudOff": "이 브라우저에는 기기 모델 API가 없고 클라우드도 꺼져 있어서 사진이 여기서 기다립니다. 점검 화면에서 클라우드를 켜거나, 심사용 모드에서 기록된 실행을 보세요. 기기 모델은 데스크톱 Chrome 139 이상에서 chrome://flags/#prompt-api-for-gemini-nano-multimodal-input 을 Enabled로 바꾸면 쓸 수 있습니다.",
+ "banner.noApiCloudOff.short": "기기 API 없음, 클라우드 꺼짐",
+ "banner.unavailableCloudOff": "이 컴퓨터에서는 기기 모델을 쓸 수 없고 클라우드도 꺼져 있어서 사진이 여기서 기다립니다. 점검 화면에서 클라우드를 켜거나, 심사용 모드에서 기록된 실행을 보세요.",
+ "banner.unavailableCloudOff.short": "기기 모델 없음, 클라우드 꺼짐",
+ "banner.downloadingCloudOff": "기기 모델을 받는 중입니다({pct}%). 클라우드가 꺼져 있어서 다 받을 때까지 사진이 기다립니다.",
+ "banner.downloadingCloudOff.short": "모델 받는 중 {pct}%",
+ "home.sample": "예시 사진으로 바로 해 보기",
+ "home.sampleSub": "공개 CC 사진 한 장을 지금 라우터에 넣습니다. 이 컴퓨터에 기기 모델이 있으면 기기에서, 없으면 클라우드에서 판정합니다. 클라우드 호출은 많아야 두 번입니다.",
+ "inspect.sendOnce": "이 사진만 클라우드로 확인",
+ "inspect.cloudOffHint": "이 컴퓨터에는 기기 모델이 없고 클라우드는 꺼져 있습니다. 이 사진 한 장만 클라우드로 확인하거나, 위에서 클라우드를 켜세요.",
+ "error.cloudLimit": "오늘 클라우드 무료 한도를 다 썼습니다. 심사용 모드에서 실제 클라우드 단계가 담긴 기록을 볼 수 있습니다.",
+ "inspect.openJudge": "심사용 모드 열기"
 }

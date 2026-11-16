@@ -185,5 +185,17 @@
  "settings.hintLoop": "Hinweisschleife (Versuch)",
  "settings.hints": "Hinweise im Geräte-Prompt",
  "settings.noHints": "Noch keine Hinweise.",
- "settings.clearHints": "Hinweise löschen"
+ "settings.clearHints": "Hinweise löschen",
+ "banner.noApiCloudOff": "Dieser Browser hat keine API für das Gerätemodell und die Cloud ist aus, deshalb warten Fotos hier. Schalten Sie die Cloud unter Prüfen ein oder öffnen Sie den Jury-Modus für einen aufgezeichneten Lauf. Das Gerätemodell braucht Chrome für Desktop ab Version 139 mit chrome://flags/#prompt-api-for-gemini-nano-multimodal-input auf Enabled.",
+ "banner.noApiCloudOff.short": "Keine Geräte-API, Cloud aus",
+ "banner.unavailableCloudOff": "Das Gerätemodell ist auf diesem Computer nicht verfügbar und die Cloud ist aus, deshalb warten Fotos hier. Schalten Sie die Cloud unter Prüfen ein oder öffnen Sie den Jury-Modus für einen aufgezeichneten Lauf.",
+ "banner.unavailableCloudOff.short": "Kein Gerätemodell, Cloud aus",
+ "banner.downloadingCloudOff": "Gerätemodell wird geladen ({pct}%). Die Cloud ist aus, deshalb warten Fotos, bis der Download fertig ist.",
+ "banner.downloadingCloudOff.short": "Modell wird geladen {pct}%",
+ "home.sample": "Mit einem Beispielfoto testen",
+ "home.sampleSub": "Ein öffentliches CC-Foto geht jetzt durch den Router: auf dem Gerät, wenn dieser Computer das Modell hat, sonst in der Cloud. Höchstens zwei Cloud-Aufrufe.",
+ "inspect.sendOnce": "Dieses Foto in der Cloud prüfen",
+ "inspect.cloudOffHint": "Dieser Computer hat kein Gerätemodell und die Cloud ist aus. Prüfen Sie nur dieses Foto in der Cloud oder schalten Sie die Cloud oben ein.",
+ "error.cloudLimit": "Das kostenlose Tageslimit der Cloud ist vorerst aufgebraucht. Der Jury-Modus zeigt einen aufgezeichneten Lauf mit echten Cloud-Schritten.",
+ "inspect.openJudge": "Jury-Modus öffnen"
 }

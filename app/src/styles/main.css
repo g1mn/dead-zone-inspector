@@ -92,6 +92,7 @@ button:disabled { opacity: 0.6; cursor: default; }
 .big { display: flex; flex-direction: column; gap: 6px; padding: 18px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); color: var(--fg); text-decoration: none; }
 .big strong { font-size: 1.2rem; }
 .big.primary { border: 2px solid var(--accent); }
+button.big { text-align: start; font: inherit; cursor: pointer; align-items: flex-start; }
 
 .cloud-box, .notice { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
 .cloud-box .notice { border: 0; padding: 0; background: none; }

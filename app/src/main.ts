@@ -67,7 +67,7 @@ function view(route: string): HTMLElement {
     case '#/report': return reportPage();
     case '#/settings': return settingsPage(render, setLang, setTheme);
     case '#/judge': return judgePage();
-    default: return homePage();
+    default: return homePage(render);
   }
 }
 

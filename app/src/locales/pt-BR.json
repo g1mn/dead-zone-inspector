@@ -185,5 +185,17 @@
  "settings.hintLoop": "Ciclo de dicas (teste)",
  "settings.hints": "Dicas adicionadas ao prompt do dispositivo",
  "settings.noHints": "Ainda não há dicas.",
- "settings.clearHints": "Limpar dicas"
+ "settings.clearHints": "Limpar dicas",
+ "banner.noApiCloudOff": "Este navegador não tem a API do modelo no dispositivo e a nuvem está desligada, então as fotos esperam aqui. Ligue a nuvem em Inspeção ou abra o modo jurado para ver uma execução gravada. O modelo no dispositivo exige Chrome para desktop 139 ou mais recente com chrome://flags/#prompt-api-for-gemini-nano-multimodal-input em Enabled.",
+ "banner.noApiCloudOff.short": "Sem API no dispositivo, nuvem desligada",
+ "banner.unavailableCloudOff": "O modelo do dispositivo não está disponível neste computador e a nuvem está desligada, então as fotos esperam aqui. Ligue a nuvem em Inspeção ou abra o modo jurado para ver uma execução gravada.",
+ "banner.unavailableCloudOff.short": "Sem modelo no dispositivo, nuvem desligada",
+ "banner.downloadingCloudOff": "Baixando o modelo do dispositivo ({pct}%). A nuvem está desligada, então as fotos esperam até o download terminar.",
+ "banner.downloadingCloudOff.short": "Baixando modelo {pct}%",
+ "home.sample": "Testar com uma foto de exemplo",
+ "home.sampleSub": "Uma foto pública CC passa agora pelo roteador: no dispositivo se este computador tiver o modelo, na nuvem se não tiver. No máximo duas chamadas à nuvem.",
+ "inspect.sendOnce": "Verificar esta foto na nuvem",
+ "inspect.cloudOffHint": "Este computador não tem modelo no dispositivo e a nuvem está desligada. Verifique só esta foto na nuvem ou ligue a nuvem acima.",
+ "error.cloudLimit": "O limite diário gratuito da nuvem acabou por enquanto. O modo jurado mostra uma execução gravada com etapas reais na nuvem.",
+ "inspect.openJudge": "Abrir modo jurado"
 }

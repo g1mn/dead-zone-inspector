@@ -3,7 +3,7 @@ import type { RoutedResult, RouteStep } from '../inference/types';
 import { t } from '../i18n';
 import { fmtInt, fmtTime, h } from './dom';
 
-export interface RowOpts { thumb?: string | null; name: string; recorded?: boolean; actions?: Node[]; error?: string | null; working?: boolean }
+export interface RowOpts { thumb?: string | null; name: string; recorded?: boolean; actions?: Node[]; error?: string | null; working?: boolean; hint?: string | null }
 
 export function stepList(steps: RouteStep[]): HTMLElement {
   return h('ol', { class: 'steps' }, ...steps.map((s) => {
@@ -40,6 +40,7 @@ export function resultRow(r: RoutedResult | null, o: RowOpts): HTMLElement {
     f && f.note ? h('p', { class: 'note' }, h('span', { class: 'label' }, t('inspect.note')), ' ', h('span', { lang: 'en' }, f.note)) : null,
     f ? h('p', { class: 'human' }, h('span', { class: 'label' }, t('inspect.human')), ' ', t(`human.${f.item}`)) : null,
     o.error ? h('p', { class: 'err' }, o.error.startsWith('error.') ? t(o.error) : o.error) : null,
+    o.hint ? h('p', { class: 'notice row-hint' }, o.hint) : null,
     r && r.steps.length ? h('details', null, h('summary', null, `${t('inspect.steps')} (${r.steps.length})`), stepList(r.steps)) : null,
     o.actions && o.actions.length ? h('div', { class: 'row-actions' }, ...o.actions) : null);
   return h('li', { class: 'result-row', 'data-testid': 'result-row', 'data-photo': r?.photoId ?? o.name }, thumb, main);

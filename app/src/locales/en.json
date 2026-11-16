@@ -185,5 +185,17 @@
  "settings.hintLoop": "Hint loop (experiment)",
  "settings.hints": "Hints added to the on-device prompt",
  "settings.noHints": "No hints yet.",
- "settings.clearHints": "Clear hints"
+ "settings.clearHints": "Clear hints",
+ "banner.noApiCloudOff": "This browser has no on-device model API and the cloud is off, so photos wait here. Turn on the cloud in Inspect, or open Judge mode to see a recorded run. On-device needs desktop Chrome 139 or later with chrome://flags/#prompt-api-for-gemini-nano-multimodal-input set to Enabled.",
+ "banner.noApiCloudOff.short": "No on-device API, cloud off",
+ "banner.unavailableCloudOff": "The on-device model is not available on this computer and the cloud is off, so photos wait here. Turn on the cloud in Inspect, or open Judge mode to see a recorded run.",
+ "banner.unavailableCloudOff.short": "No on-device model, cloud off",
+ "banner.downloadingCloudOff": "Downloading the on-device model ({pct}%). The cloud is off, so photos wait until the download finishes.",
+ "banner.downloadingCloudOff.short": "Downloading model {pct}%",
+ "home.sample": "Try a sample photo",
+ "home.sampleSub": "One public CC photo goes through the router now: on the device if this computer has the model, in the cloud if not. At most two cloud calls.",
+ "inspect.sendOnce": "Check this photo in the cloud",
+ "inspect.cloudOffHint": "No on-device model on this computer and the cloud is off. Check this one photo in the cloud, or turn the cloud on above.",
+ "error.cloudLimit": "The free daily cloud limit is used up for now. Judge mode shows a recorded run with real cloud steps.",
+ "inspect.openJudge": "Open Judge mode"
 }

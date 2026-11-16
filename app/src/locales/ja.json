@@ -185,5 +185,17 @@
  "settings.hintLoop": "ヒントループ(試験)",
  "settings.hints": "端末プロンプトに付くヒント",
  "settings.noHints": "まだヒントはありません。",
- "settings.clearHints": "ヒントを消去"
+ "settings.clearHints": "ヒントを消去",
+ "banner.noApiCloudOff": "このブラウザには端末モデルのAPIがなく、クラウドもオフなので、写真はここで待機します。点検画面でクラウドをオンにするか、審査用モードで記録した実行を見てください。端末モデルはデスクトップ版Chrome 139以降で chrome://flags/#prompt-api-for-gemini-nano-multimodal-input をEnabledにすると使えます。",
+ "banner.noApiCloudOff.short": "端末APIなし、クラウドオフ",
+ "banner.unavailableCloudOff": "このコンピューターでは端末モデルを使えず、クラウドもオフなので、写真はここで待機します。点検画面でクラウドをオンにするか、審査用モードで記録した実行を見てください。",
+ "banner.unavailableCloudOff.short": "端末モデルなし、クラウドオフ",
+ "banner.downloadingCloudOff": "端末モデルをダウンロード中です({pct}%)。クラウドがオフなので、終わるまで写真は待機します。",
+ "banner.downloadingCloudOff.short": "モデルをダウンロード中 {pct}%",
+ "home.sample": "サンプル写真で試す",
+ "home.sampleSub": "公開CC写真を1枚、今ルーターに通します。端末モデルがあれば端末で、なければクラウドで判定します。クラウド呼び出しは最大2回です。",
+ "inspect.sendOnce": "この写真だけクラウドで確認",
+ "inspect.cloudOffHint": "このコンピューターには端末モデルがなく、クラウドはオフです。この写真1枚だけクラウドで確認するか、上でクラウドをオンにしてください。",
+ "error.cloudLimit": "今日のクラウド無料枠を使い切りました。審査用モードで、実際のクラウド手順を含む記録を見られます。",
+ "inspect.openJudge": "審査用モードを開く"
 }

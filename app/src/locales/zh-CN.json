@@ -185,5 +185,17 @@
  "settings.hintLoop": "提示回路(实验)",
  "settings.hints": "附加到设备端提示的提示",
  "settings.noHints": "还没有提示。",
- "settings.clearHints": "清除提示"
+ "settings.clearHints": "清除提示",
+ "banner.noApiCloudOff": "此浏览器没有设备端模型 API，云端也已关闭，所以照片会在这里等待。请在检查页面开启云端，或在评审模式中查看记录的运行。设备端模型需要桌面版 Chrome 139 或更高版本，并将 chrome://flags/#prompt-api-for-gemini-nano-multimodal-input 设为 Enabled。",
+ "banner.noApiCloudOff.short": "无设备端 API，云端关闭",
+ "banner.unavailableCloudOff": "这台电脑无法使用设备端模型，云端也已关闭，所以照片会在这里等待。请在检查页面开启云端，或在评审模式中查看记录的运行。",
+ "banner.unavailableCloudOff.short": "无设备端模型，云端关闭",
+ "banner.downloadingCloudOff": "正在下载设备端模型({pct}%)。云端已关闭，照片会等到下载完成。",
+ "banner.downloadingCloudOff.short": "正在下载模型 {pct}%",
+ "home.sample": "用示例照片试一试",
+ "home.sampleSub": "现在把一张公开 CC 照片交给路由器。这台电脑有设备端模型就在设备上判断，没有就交给云端。最多调用云端两次。",
+ "inspect.sendOnce": "只把这张照片交给云端检查",
+ "inspect.cloudOffHint": "这台电脑没有设备端模型，云端也已关闭。可以只把这一张照片交给云端检查，或在上方开启云端。",
+ "error.cloudLimit": "今天的云端免费额度已用完。评审模式可以查看包含真实云端步骤的记录。",
+ "inspect.openJudge": "打开评审模式"
 }

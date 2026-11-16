@@ -5,6 +5,7 @@ import { deviceAvailability } from './inference/common';
 import { firebaseHandles } from './firebase';
 import { activeRouter, hintRouter } from './router';
 import type { SelfCheckRouter } from './router/self_check';
+import { cloudConfigured } from './router/outcome';
 import { settings } from './state';
 
 class OffBackend implements InferenceBackend {
@@ -60,10 +61,12 @@ export function routerOptions(st: BackendStatus): RouterOptions {
   return { mode: settings.mode, online: navigator.onLine, cloudEnabled: st.cloudEnabled };
 }
 
-export async function judgePhoto(photo: PhotoInput, prev: RoutedResult | null = null): Promise<RoutedResult> {
+/** cloudOnce: 클라우드 스위치가 꺼져 있어도 이 사진 한 번만 클라우드를 허용한다(사용자가 그 사진의 버튼을 눌렀거나 번들 예시 사진일 때) */
+export async function judgePhoto(photo: PhotoInput, prev: RoutedResult | null = null, o: { cloudOnce?: boolean } = {}): Promise<RoutedResult> {
   const b = await getBackend();
   const st = await refreshStatus();
   const opts = routerOptions(st);
+  if (o.cloudOnce && cloudConfigured(st)) opts.cloudEnabled = true;
   const r: Pick<SelfCheckRouter, 'judge' | 'resume'> = settings.hintLoop ? hintRouter : (activeRouter as SelfCheckRouter);
   if (prev && prev.pending === 'needs_network') return r.resume(prev, photo, b, opts);
   return r.judge(photo, b, opts);
