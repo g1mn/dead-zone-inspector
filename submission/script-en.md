@@ -4,7 +4,7 @@ Target length: 149 s (our limit 170 s). English narration (TTS), on-screen text 
 
 Number rules: every number in on-screen text or narration comes from `bench/summary.json` and carries a `[[k: ...]]` note, or from a product file with a `[[src: ...]]` note. `len:` is the length of a list, `/1000:1:` divides by 1000 and rounds to one decimal. FB14 strips the notes before rendering. When `bench/summary.json` changes (cloud and router runs), run the number check again and update the lines; never type a number by hand. Check: `python3 -I check-text.py <repo>` (FB12 scratchpad copy, see task-FB12.json).
 
-Pending slots: scene s06 has a version with cloud and router numbers. Its keys (`conditions.router.*`, `conditions.cloud_only.*`) do not exist yet. If they are still missing at render time, use the fallback lines in s06; the renderer stops on a missing key.
+Scene s06 uses the cloud and router numbers measured on 11-16 (`conditions.router.same_photos.*`, 23 of 36 test photos so far). When the other 13 router photos are run, aggregate again and check the s06 numbers; the renderer stops on a missing key.
 
 ## Footage plan
 
@@ -62,8 +62,8 @@ No on-site recording (approvals U6 default: 0-minute alternative).
 
 - Footage: screen, back online. The queue drains; one row shows the light cloud model's answer, one row shows a split and the stronger model's final answer. Needs the cloud path (A3). Without it: animate the routing diagram from s10 instead and use the fallback caption.
 - Zoom: 4.0-5.2 s, 1.5x on the "Cloud" chip.
-- On screen (number bar, after cloud and router runs only): Router [router_item_k]/[router_item_n] vs cloud only [cloud_item_k]/[cloud_item_n] right item · router cloud calls [router_calls] (PENDING: keys conditions.router.test.item_acc.k, conditions.router.test.item_acc.n, conditions.cloud_only.test.item_acc.k, conditions.cloud_only.test.item_acc.n, conditions.router.test.cloud_calls.sum do not exist yet)
-- On screen (fallback caption, 0.5-13.6 s, if the keys are still missing): Back in signal, only the queued photos go to the cloud.
+- On screen (number bar, 0.5-13.6 s): Same 23 held-out photos: false alarms, device alone 24/42 (3 runs) · after the cloud check 0/14 · right item 19/23, same as cloud only [[k: conditions.router.same_photos.photos, conditions.router.same_photos.by_condition.device_only.false_alarm.k, conditions.router.same_photos.by_condition.device_only.false_alarm.n, conditions.router.same_photos.by_condition.device_only.runs, conditions.router.same_photos.by_condition.router.false_alarm.k, conditions.router.same_photos.by_condition.router.false_alarm.n, conditions.router.same_photos.by_condition.router.item_acc.k, conditions.router.same_photos.by_condition.router.item_acc.n]]
+- On screen (footnote, 0.5-13.6 s, small): Router run 23 of 36 photos so far; on-device steps replayed from the recorded run, cloud steps live [[k: conditions.router.test.photos, conditions.router.same_photos.photos]]
 - Narration (L6, at 0.5 s): "Back in signal, only the queued photos go up. A light Gemini model in the cloud reviews them, and a stronger one decides when they disagree."
 
 ### s07_text_only · 12 s · 1:31-1:43

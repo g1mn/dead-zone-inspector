@@ -2,9 +2,29 @@
  "what": "배포 빌드(app/dist, FB-A5 승인 해시 0dda13d9fd4a3c3b)의 reCAPTCHA Enterprise App Check 클라우드 경로를 처음 불러 봄(L4 ④, 11-16). app/dist 는 고치지 않고 bench/lib-cdp.mjs 정적 서버로 http://localhost:<빈 포트> 에 읽기만 해서 열었다. 뒤 파일 목록 해시 그대로 0dda13d9fd4a3c3b(31개 5,756,433바이트)",
  "how": "bench/appcheck-probe.mjs: 새 임시 프로필 Chrome(포트 9343, 조사용 9334 아님), localStorage 로 클라우드 스위치 켬, #/inspect 에 drain-5.jpg(보정 반 공개 CC 사진) 1장 넣음. 응답 상태·주소 경로만 기록(요청 본문·헤더·쿼리·토큰 기록 0, 웹 앱 ID 가림). 프로필은 끝나고 지움",
  "runs": [
-  {"file": "appcheck-probe-headless-20261116-1755.json", "chrome": "Chrome/157.0.8103.79 headless", "exchangeRecaptchaEnterpriseToken": "403(Fetch). 앞의 200 은 Preflight", "generateContent": "안 감(SDK: 'AppCheck: Requests throttled due to previous 403 error')", "row": "판정 없음, needs_network"},
-  {"file": "appcheck-probe-headed-20261116-1756.json", "chrome": "Chrome/157.0.8103.79 headed(창 1번 뜸)", "exchangeRecaptchaEnterpriseToken": "200", "generateContent": "200, gemini-3.5-flash-lite, 3,955ms", "row": "drain/problem, finalFrom cloud, reason no_device_model(맥 headless·headed 모두 기기 모델 'not downloaded')"}
+  {
+   "file": "appcheck-probe-headless-20261116-1755.json",
+   "chrome": "Chrome/157.0.8103.79 headless",
+   "exchangeRecaptchaEnterpriseToken": "403(Fetch). 앞의 200 은 Preflight",
+   "generateContent": "안 감(SDK: 'AppCheck: Requests throttled due to previous 403 error')",
+   "row": "판정 없음, needs_network"
+  },
+  {
+   "file": "appcheck-probe-headed-20261116-1756.json",
+   "chrome": "Chrome/157.0.8103.79 headed(창 1번 뜸)",
+   "exchangeRecaptchaEnterpriseToken": "200",
+   "generateContent": "200, gemini-3.5-flash-lite, 3,955ms",
+   "row": "drain/problem, finalFrom cloud, reason no_device_model(맥 headless·headed 모두 기기 모델 'not downloaded')"
+  },
+  {
+   "file": "public-probe-20261116-2148.json",
+   "chrome": "Chrome/157.0.8103.79 headed, 새 빈 프로필",
+   "url": "https://dead-zone-inspector.web.app (11-16 21:47 KST 배포 직후)",
+   "exchangeRecaptchaEnterpriseToken": "200",
+   "generateContent": "200, gemini-3.5-flash-lite, 5,508ms",
+   "row": "crack/problem, finalFrom cloud, reason no_device_model"
+  }
  ],
  "cloud_calls_spent": "Gemini 호출 1건(headed). headless 는 App Check 에서 막혀 Gemini 까지 안 감",
- "meaning": "배포 빌드의 클라우드 경로는 사람 브라우저(headed)에서 localhost 로 동작한다. 자동 headless 확인은 reCAPTCHA Enterprise 점수로 막히므로, 배포 뒤 공개 주소 확인도 headed 로 한다. 공개 주소 도메인에서의 확인은 배포(FB-A5) 뒤"
+ "meaning": "배포 빌드의 클라우드 경로는 사람 브라우저(headed)에서 localhost 로 동작한다. 자동 headless 확인은 reCAPTCHA Enterprise 점수로 막히므로, 배포 뒤 공개 주소 확인도 headed 로 한다. 공개 주소 도메인에서도 배포(FB-A5) 직후 headed 로 같은 결과(200·200)"
 }

@@ -1,6 +1,6 @@
 {
  "schema": "dzi-bench-summary/1",
- "made": "2026-11-11T23:55:51Z",
+ "made": "2026-11-16T12:12:29Z",
  "inputs": [
   {
    "path": "bench/results/fb11/device_only-test-r1-20261112-0806.json",
@@ -63,6 +63,50 @@
    },
    "models": {
     "device": "gemini-nano (chrome)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "sample": false
+  },
+  {
+   "path": "bench/results/fb11/cloud_only-test-r1-20261116-1746.json",
+   "sha256": "1736dfba55552a67dbcf739cadfa9ee420f13a3683730b1a5ef37668fde9a038",
+   "run_id": "20261116-1746-test",
+   "started": "2026-11-16T08:46:28.192Z",
+   "condition": "cloud_only",
+   "dataset": "public-cc",
+   "rep": 1,
+   "rows": 36,
+   "machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/157.0.8103.79"
+   },
+   "models": {
+    "device": "gemini-nano (chrome)",
+    "cloud_light": "gemini-3.5-flash-lite",
+    "cloud_strong": "gemini-3.8-flash"
+   },
+   "sample": false
+  },
+  {
+   "path": "bench/results/fb11/router-test-r1-20261116-1953-partial.json",
+   "sha256": "ddf7665ea5fb25f23396000f398ff5969b6c58a54e68424e73f23012db979c9e",
+   "run_id": "20261116-1953-test",
+   "started": "2026-11-16T10:53:32.797Z",
+   "condition": "router",
+   "dataset": "public-cc",
+   "rep": 1,
+   "rows": 23,
+   "machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/157.0.8103.79"
+   },
+   "models": {
+    "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
     "cloud_light": "gemini-3.5-flash-lite",
     "cloud_strong": "gemini-3.8-flash"
    },
@@ -342,12 +386,537 @@
     "count": 0,
     "by_rep": {}
    }
+  },
+  "cloud_only": {
+   "reps": [
+    1
+   ],
+   "test": {
+    "n": 36,
+    "photos": 36,
+    "item_acc": {
+     "k": 31,
+     "n": 36,
+     "rate": 0.861111,
+     "ci95": [
+      0.7134,
+      0.9392
+     ]
+    },
+    "status_acc": {
+     "k": 32,
+     "n": 36,
+     "rate": 0.888889,
+     "ci95": [
+      0.7469,
+      0.9559
+     ]
+    },
+    "risk_acc": {
+     "k": 32,
+     "n": 36,
+     "rate": 0.888889,
+     "ci95": [
+      0.7469,
+      0.9559
+     ]
+    },
+    "full_match": {
+     "k": 29,
+     "n": 36,
+     "rate": 0.805556,
+     "ci95": [
+      0.6497,
+      0.9025
+     ]
+    },
+    "high_risk_missed": {
+     "k": 3,
+     "n": 5,
+     "rate": 0.6
+    },
+    "problem_as_ok": {
+     "k": 3,
+     "n": 15,
+     "rate": 0.2
+    },
+    "false_alarm": {
+     "k": 1,
+     "n": 21,
+     "rate": 0.047619
+    },
+    "no_verdict": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "cloud_calls": {
+     "sum": 36,
+     "photos_with_call": 36
+    },
+    "image_bytes_out": {
+     "sum": 5131708,
+     "median_per_photo": 136673.5
+    },
+    "text_bytes_out": {
+     "sum": 0
+    },
+    "latency_ms": {
+     "count": 36,
+     "median": 7194.5,
+     "p90": 8608,
+     "max": 12022
+    },
+    "offline_complete": {
+     "k": 0,
+     "n": 36,
+     "rate": 0.0
+    },
+    "ran_on": {
+     "cloud": 36
+    },
+    "per_item": {
+     "water_leak": {
+      "n": 5,
+      "item_k": 4,
+      "status_k": 5
+     },
+     "crack": {
+      "n": 4,
+      "item_k": 4,
+      "status_k": 4
+     },
+     "passage": {
+      "n": 7,
+      "item_k": 4,
+      "status_k": 5
+     },
+     "fire_door": {
+      "n": 3,
+      "item_k": 3,
+      "status_k": 3
+     },
+     "extinguisher_access": {
+      "n": 8,
+      "item_k": 7,
+      "status_k": 7
+     },
+     "exit_sign": {
+      "n": 5,
+      "item_k": 5,
+      "status_k": 4
+     },
+     "drain": {
+      "n": 3,
+      "item_k": 3,
+      "status_k": 3
+     },
+     "extinguisher_gauge": {
+      "n": 1,
+      "item_k": 1,
+      "status_k": 1
+     }
+    },
+    "by_rep": {
+     "1": {
+      "n": 36,
+      "item_acc": {
+       "k": 31,
+       "n": 36,
+       "rate": 0.861111
+      },
+      "status_acc": {
+       "k": 32,
+       "n": 36,
+       "rate": 0.888889
+      },
+      "high_risk_missed": {
+       "k": 3,
+       "n": 5,
+       "rate": 0.6
+      },
+      "problem_as_ok": {
+       "k": 3,
+       "n": 15,
+       "rate": 0.2
+      },
+      "cloud_calls": {
+       "sum": 36,
+       "photos_with_call": 36
+      },
+      "image_bytes_out": {
+       "sum": 5131708,
+       "median_per_photo": 136673.5
+      },
+      "latency_ms": {
+       "count": 36,
+       "median": 7194.5,
+       "p90": 8608,
+       "max": 12022
+      },
+      "offline_complete": {
+       "k": 0,
+       "n": 36,
+       "rate": 0.0
+      }
+     }
+    }
+   },
+   "walk": null,
+   "missing_test_ids": {
+    "count": 0,
+    "by_rep": {}
+   }
+  },
+  "router": {
+   "reps": [
+    1
+   ],
+   "test": {
+    "n": 23,
+    "photos": 23,
+    "item_acc": {
+     "k": 19,
+     "n": 23,
+     "rate": 0.826087,
+     "ci95": [
+      0.6286,
+      0.9302
+     ]
+    },
+    "status_acc": {
+     "k": 21,
+     "n": 23,
+     "rate": 0.913043,
+     "ci95": [
+      0.732,
+      0.9758
+     ]
+    },
+    "risk_acc": {
+     "k": 21,
+     "n": 23,
+     "rate": 0.913043,
+     "ci95": [
+      0.732,
+      0.9758
+     ]
+    },
+    "full_match": {
+     "k": 18,
+     "n": 23,
+     "rate": 0.782609,
+     "ci95": [
+      0.581,
+      0.9034
+     ]
+    },
+    "high_risk_missed": {
+     "k": 2,
+     "n": 4,
+     "rate": 0.5
+    },
+    "problem_as_ok": {
+     "k": 2,
+     "n": 9,
+     "rate": 0.222222
+    },
+    "false_alarm": {
+     "k": 0,
+     "n": 14,
+     "rate": 0.0
+    },
+    "no_verdict": {
+     "k": 0,
+     "n": 23,
+     "rate": 0.0
+    },
+    "cloud_calls": {
+     "sum": 33,
+     "photos_with_call": 20
+    },
+    "image_bytes_out": {
+     "sum": 3829506,
+     "median_per_photo": 146725
+    },
+    "text_bytes_out": {
+     "sum": 154
+    },
+    "latency_ms": {
+     "count": 23,
+     "median": 75165,
+     "p90": 197657,
+     "max": 198586
+    },
+    "offline_complete": {
+     "k": 3,
+     "n": 23,
+     "rate": 0.130435
+    },
+    "ran_on": {
+     "mixed": 20,
+     "device": 3
+    },
+    "per_item": {
+     "water_leak": {
+      "n": 2,
+      "item_k": 1,
+      "status_k": 2
+     },
+     "crack": {
+      "n": 3,
+      "item_k": 3,
+      "status_k": 3
+     },
+     "passage": {
+      "n": 4,
+      "item_k": 2,
+      "status_k": 3
+     },
+     "fire_door": {
+      "n": 3,
+      "item_k": 3,
+      "status_k": 3
+     },
+     "extinguisher_access": {
+      "n": 4,
+      "item_k": 3,
+      "status_k": 4
+     },
+     "exit_sign": {
+      "n": 5,
+      "item_k": 5,
+      "status_k": 4
+     },
+     "drain": {
+      "n": 1,
+      "item_k": 1,
+      "status_k": 1
+     },
+     "extinguisher_gauge": {
+      "n": 1,
+      "item_k": 1,
+      "status_k": 1
+     }
+    },
+    "by_rep": {
+     "1": {
+      "n": 23,
+      "item_acc": {
+       "k": 19,
+       "n": 23,
+       "rate": 0.826087
+      },
+      "status_acc": {
+       "k": 21,
+       "n": 23,
+       "rate": 0.913043
+      },
+      "high_risk_missed": {
+       "k": 2,
+       "n": 4,
+       "rate": 0.5
+      },
+      "problem_as_ok": {
+       "k": 2,
+       "n": 9,
+       "rate": 0.222222
+      },
+      "cloud_calls": {
+       "sum": 33,
+       "photos_with_call": 20
+      },
+      "image_bytes_out": {
+       "sum": 3829506,
+       "median_per_photo": 146725
+      },
+      "latency_ms": {
+       "count": 23,
+       "median": 75165,
+       "p90": 197657,
+       "max": 198586
+      },
+      "offline_complete": {
+       "k": 3,
+       "n": 23,
+       "rate": 0.130435
+      }
+     }
+    }
+   },
+   "walk": null,
+   "missing_test_ids": {
+    "count": 13,
+    "by_rep": {
+     "1": [
+      "q-ext-4",
+      "q-ext-5",
+      "q-garage-1",
+      "q-garage-2",
+      "q-garage-4",
+      "q2-crack-4",
+      "q2-drain-2",
+      "q2-drain-4",
+      "q2-gauge-3",
+      "q2-gauge-4",
+      "q2-leak-1",
+      "q2-leak-3",
+      "q2-leak-5"
+     ]
+    }
+   },
+   "same_photos": {
+    "photos": 23,
+    "by_condition": {
+     "device_only": {
+      "n": 69,
+      "item_acc": {
+       "k": 55,
+       "n": 69,
+       "rate": 0.797101
+      },
+      "status_acc": {
+       "k": 45,
+       "n": 69,
+       "rate": 0.652174
+      },
+      "high_risk_missed": {
+       "k": 0,
+       "n": 12,
+       "rate": 0.0
+      },
+      "problem_as_ok": {
+       "k": 0,
+       "n": 27,
+       "rate": 0.0
+      },
+      "cloud_calls": {
+       "sum": 0,
+       "photos_with_call": 0
+      },
+      "image_bytes_out": {
+       "sum": 0,
+       "median_per_photo": 0
+      },
+      "latency_ms": {
+       "count": 69,
+       "median": 11234,
+       "p90": 12382,
+       "max": 13118
+      },
+      "offline_complete": {
+       "k": 69,
+       "n": 69,
+       "rate": 1.0
+      },
+      "false_alarm": {
+       "k": 24,
+       "n": 42,
+       "rate": 0.571429
+      },
+      "runs": 3
+     },
+     "cloud_only": {
+      "n": 23,
+      "item_acc": {
+       "k": 19,
+       "n": 23,
+       "rate": 0.826087
+      },
+      "status_acc": {
+       "k": 21,
+       "n": 23,
+       "rate": 0.913043
+      },
+      "high_risk_missed": {
+       "k": 2,
+       "n": 4,
+       "rate": 0.5
+      },
+      "problem_as_ok": {
+       "k": 2,
+       "n": 9,
+       "rate": 0.222222
+      },
+      "cloud_calls": {
+       "sum": 23,
+       "photos_with_call": 23
+      },
+      "image_bytes_out": {
+       "sum": 3358593,
+       "median_per_photo": 117641
+      },
+      "latency_ms": {
+       "count": 23,
+       "median": 7175,
+       "p90": 8608,
+       "max": 12022
+      },
+      "offline_complete": {
+       "k": 0,
+       "n": 23,
+       "rate": 0.0
+      },
+      "false_alarm": {
+       "k": 0,
+       "n": 14,
+       "rate": 0.0
+      },
+      "runs": 1
+     },
+     "router": {
+      "n": 23,
+      "item_acc": {
+       "k": 19,
+       "n": 23,
+       "rate": 0.826087
+      },
+      "status_acc": {
+       "k": 21,
+       "n": 23,
+       "rate": 0.913043
+      },
+      "high_risk_missed": {
+       "k": 2,
+       "n": 4,
+       "rate": 0.5
+      },
+      "problem_as_ok": {
+       "k": 2,
+       "n": 9,
+       "rate": 0.222222
+      },
+      "cloud_calls": {
+       "sum": 33,
+       "photos_with_call": 20
+      },
+      "image_bytes_out": {
+       "sum": 3829506,
+       "median_per_photo": 146725
+      },
+      "latency_ms": {
+       "count": 23,
+       "median": 75165,
+       "p90": 197657,
+       "max": 198586
+      },
+      "offline_complete": {
+       "k": 3,
+       "n": 23,
+       "rate": 0.130435
+      },
+      "false_alarm": {
+       "k": 0,
+       "n": 14,
+       "rate": 0.0
+      },
+      "runs": 1
+     }
+    }
+   }
   }
  },
- "not_measured": [
-  "cloud_only",
-  "router"
- ],
+ "not_measured": [],
  "previews": [
   {
    "path": "bench/results/fb11-preview/router-test-r1-20261112-0802.json",
@@ -392,6 +961,8 @@
    }
   }
  ],
- "warnings": [],
+ "warnings": [
+  "input files come from 2 different machines: {\"chrome\": \"Chrome/157.0.8103.50\", \"cpu\": \"unknown x4\", \"os\": \"Debian GNU/Linux 12 (bookworm), kernel 4.19.0-gvisor x64\", \"ram_gb\": 25.8} | {\"chrome\": \"Chrome/157.0.8103.79\", \"cpu\": \"Apple M3 x8 (Mac15,12)\", \"os\": \"macOS 27.2.1 arm64\", \"ram_gb\": 8.6}"
+ ],
  "ci_note": "Wilson 95% intervals treat every judgment as independent. Repeated runs reuse the same photos, so the real uncertainty is wider than the pooled interval."
 }

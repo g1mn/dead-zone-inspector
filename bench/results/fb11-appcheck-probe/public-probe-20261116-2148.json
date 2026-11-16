@@ -1,0 +1,118 @@
+{
+ "at": "2026-11-16 21:48:46 KST",
+ "url": "https://dead-zone-inspector.web.app",
+ "headed": true,
+ "photo": "crack-1.jpg",
+ "chrome": "Chrome/157.0.8103.79",
+ "page": {
+  "chips": [
+   "The on-device model is not downloaded yet. Open Settings and press Prepare on-device model."
+  ],
+  "device": "On-device model: not downloaded",
+  "cloud": true
+ },
+ "wait_ms": 6021,
+ "done": true,
+ "session": {
+  "error": null,
+  "final": {
+   "item": "crack",
+   "status": "problem"
+  },
+  "finalFrom": "cloud",
+  "pending": "none",
+  "cloudCalls": 1,
+  "bytesOutImage": 185658,
+  "steps": [
+   {
+    "target": "cloud_light",
+    "reason": "no_device_model",
+    "ranOn": "cloud",
+    "model": "gemini-3.5-flash-lite",
+    "latencyMs": 5508,
+    "error": null
+   }
+  ]
+ },
+ "network": [
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.gstatic.com",
+   "path": "/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__ko.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/anchor",
+   "status": 200,
+   "type": "Document"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.gstatic.com",
+   "path": "/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__ko.js",
+   "status": 200,
+   "type": "Script"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/anchor",
+   "status": 200,
+   "type": "Document"
+  },
+  {
+   "host": "content-firebaseappcheck.googleapis.com",
+   "path": "/v1/projects/<id>/apps/<id>",
+   "status": 200,
+   "type": "Preflight"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/clr",
+   "status": 200,
+   "type": "Fetch"
+  },
+  {
+   "host": "content-firebaseappcheck.googleapis.com",
+   "path": "/v1/projects/<id>/apps/<id>",
+   "status": 200,
+   "type": "Fetch"
+  },
+  {
+   "host": "www.google.com",
+   "path": "/recaptcha/enterprise/clr",
+   "status": 200,
+   "type": "Fetch"
+  },
+  {
+   "host": "content-firebaseappcheck.googleapis.com",
+   "path": "/v1/projects/<id>/apps/<id>",
+   "status": 200,
+   "type": "Fetch"
+  },
+  {
+   "host": "firebasevertexai.googleapis.com",
+   "path": "/v1beta/projects/<id>/models/gemini-3.5-flash-lite:generateContent",
+   "status": 200,
+   "type": "Preflight"
+  },
+  {
+   "host": "firebasevertexai.googleapis.com",
+   "path": "/v1beta/projects/<id>/models/gemini-3.5-flash-lite:generateContent",
+   "status": 200,
+   "type": "Fetch"
+  }
+ ],
+ "note": "Public address check after the FB-A5 deploy (app/dist list hash 0dda13d9fd4a3c3b), new empty Chrome profile, headed. Status codes and paths only; app IDs masked as <id>. Same shape as appcheck-probe-headed-20261116-1756.json."
+}
