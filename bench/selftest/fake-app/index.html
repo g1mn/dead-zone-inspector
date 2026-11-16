@@ -57,6 +57,7 @@ const TABLE = {
   's-door': { item: 'fire_door', status: 'ok', risk: 'none', keep: true },
   's-garage': { item: 'passage', status: 'problem', risk: 'high', keep: false },
   's-test-x': { item: 'drain', status: 'ok', risk: 'none', keep: true },
+  's-quota': { item: 'passage', status: 'problem', risk: 'high', keep: false, quota: true },
 };
 const size = {};
 const step = (id, target, prompt, reason, ranOn, bytes, v, reasons) => ({ ts: new Date().toISOString(), photoId: id, target, prompt, reason, ranOn, model: ranOn === 'cloud' ? 'fake-light' : 'fake-nano', latencyMs: ranOn === 'none' ? null : 5, bytesOutImage: bytes, bytesOutText: 0, verdict: v, error: null, ...(reasons ? { reasons } : {}) });
@@ -79,6 +80,7 @@ window.__bench = {
         : res(id, null, 'none', 'needs_network', [step(id, 'cloud_light', 'a', 'offline_queued', 'none', 0, null, ['mode_cloud_only'])], false);
     } else if (x.keep) out = res(id, v, 'device', 'none', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'device', 'b', 'device_first', 'device', 0, v)], true);
     else if (!cfg.online) out = res(id, v, 'device', 'needs_network', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'cloud_light', 'a', 'offline_queued', 'none', 0, null, ['high_risk'])], false);
+    else if (x.quota) out = res(id, v, 'cloud', 'none', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'cloud_light', 'a', 'high_risk', 'cloud', size[id], v, ['high_risk']), { ...step(id, 'cloud_strong', 'a', 'second_opinion_split', 'cloud', size[id], null, ['high_risk']), error: '429 RESOURCE_EXHAUSTED fake' }], false); // 강한 모델 429 를 가벼운 답이 덮는 경우
     else out = res(id, v, 'cloud', 'none', [step(id, 'device', 'a', 'device_first', 'device', 0, v), step(id, 'device', 'privacy', 'high_risk', 'device', 0, null, ['high_risk']), step(id, 'cloud_light', 'a', 'high_risk', 'cloud', size[id], v, ['high_risk'])], false);
     document.getElementById('main').textContent = cfg.condition + ' ' + id + ' ' + (out.final ? out.final.item : out.pending);
     await new Promise((r) => setTimeout(r, 30));

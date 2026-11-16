@@ -19,6 +19,10 @@
 //   --images DIR --labels FILE --split-file FILE --manifest FILE   묶음 경로를 직접(시험용)
 //   --headed  --chrome PATH  --profile DIR  --download-timeout-min 40  --retry-wait-s 60
 //   --judge-timeout-s 1200  --hang-retries 1   사진 한 장 판정이 이 시간 안에 안 끝나면 Chrome 을 다시 띄워 다시 묻는다(FB11 11-12 멈춤 대응)
+//   --quota-retries 3               단계 하나라도 할당량 오류(429)면 사진 전체를 --retry-wait-s 뒤 다시 묻는 횟수(무료 한도 측정은 0)
+//   --stop-on-quota                 할당량 오류가 난 사진에서 멈춘다. 그 사진은 행에 넣지 않고(강한 모델 429 는 escalate 가 가벼운 답으로
+//                                   덮어 행 error 가 null 이라 정확도에 섞인다), 끝낸 행만 '-partial' 파일로 쓰고 남은 id 를 요약에 적는다.
+//                                   남은 사진은 다음 한도 날(자정 PT = KST 17:00)에 --ids 로 돌린다
 //   --check FILE...                 파일 스키마만 검사(종료 0/2)
 //   --selftest                      가짜 앱(bench/selftest/fake-app)으로 전체 순서 시험(Chrome 을 띄우니 heavy.sh 안에서)
 import { execFileSync } from 'node:child_process';
@@ -129,7 +133,7 @@ function parseArgs(argv) {
   const a = { split: null, dataset: 'public-cc', limit: null, ids: null, conditions: ['device', 'cloud', 'router'], reps: 1, offline: false,
     intervalMs: 4000, cloud: true, deviceRecord: null, screencast: null, record: null, appDist: path.join(REPO, 'app', 'dist'),
     out: path.join(REPO, 'bench', 'results'), images: null, labels: null, splitFile: null, manifest: null, headed: false, chrome: null,
-    profile: path.join(REPO, '.chrome-bench'), downloadTimeoutMin: 40, retryWaitS: 60, judgeTimeoutS: 1200, hangRetries: 1, smoke: false, fb11: false, check: null, selftest: false };
+    profile: path.join(REPO, '.chrome-bench'), downloadTimeoutMin: 40, retryWaitS: 60, judgeTimeoutS: 1200, hangRetries: 1, quotaRetries: 3, stopOnQuota: false, smoke: false, fb11: false, check: null, selftest: false };
   const need = (i) => { if (i + 1 >= argv.length) usage(`${argv[i]} 값 없음`); return argv[i + 1]; };
   for (let i = 0; i < argv.length; i++) {
     const k = argv[i];
@@ -159,6 +163,8 @@ function parseArgs(argv) {
       case '--retry-wait-s': a.retryWaitS = Number(need(i)); i++; break;
       case '--judge-timeout-s': a.judgeTimeoutS = Number(need(i)); i++; break;
       case '--hang-retries': a.hangRetries = Number(need(i)); i++; break;
+      case '--quota-retries': a.quotaRetries = Number(need(i)); i++; break;
+      case '--stop-on-quota': a.stopOnQuota = true; break;
       case '--smoke': a.smoke = true; break;
       case '--fb11': a.fb11 = true; break;
       case '--check': a.check = argv.slice(i + 1); i = argv.length; break;
@@ -235,6 +241,9 @@ export async function runBench(a) {
   // --hang-retries 번까지 다시 묻는다. 그래도 멈추면 그 행은 판정 없음(error judge_timeout). 멈춤은 detail 의 hang_events 에 모두 남긴다.
   const needDevice = a.conditions.some((c) => c !== 'cloud');
   const hangEvents = [];
+  const isQuota = (e) => typeof e === 'string' && /429|RESOURCE_EXHAUSTED|quota/i.test(e);
+  let quotaStop = null;
+  const stepErrors = {};
   let t = null;
   let cfg = null;
   let st = null;
@@ -341,12 +350,21 @@ export async function runBench(a) {
               continue;
             }
             out = got;
-            const quota = out.result.steps.some((s) => s.error && /429|RESOURCE_EXHAUSTED|quota/i.test(s.error));
-            if (!quota || retries >= 3) break;
+            const quota = out.result.steps.some((s) => isQuota(s.error));
+            if (quota && a.stopOnQuota) {
+              const qs = out.result.steps.filter((s) => isQuota(s.error));
+              quotaStop = { condition: COND[c], rep, photo_id: id, at: kstStamp().text, steps: qs.map((s) => ({ target: s.target, model: s.model, error: String(s.error).slice(0, 160) })),
+                cloud_calls_spent_on_this_photo: out.result.steps.filter((s) => s.ranOn === 'cloud').length };
+              say(`${c} r${rep} ${id}: 할당량 오류(${qs.map((s) => s.target).join(',')}), --stop-on-quota 라 여기서 멈춤. 이 사진은 행에 넣지 않음`);
+              break;
+            }
+            if (!quota || retries >= a.quotaRetries) break;
             retries += 1;
-            say(`${c} ${id}: 할당량 오류, ${a.retryWaitS}초 뒤 다시(${retries}/3)`);
+            say(`${c} ${id}: 할당량 오류, ${a.retryWaitS}초 뒤 다시(${retries}/${a.quotaRetries})`);
             await sleep(a.retryWaitS * 1000);
           }
+          if (quotaStop) break;
+          for (const s of out.result.steps) if (s.error) { const k = `${COND[c]} ${s.target} ${isQuota(s.error) ? '429' : 'other'}`; stepErrors[k] = (stepErrors[k] || 0) + 1; }
           const row = rowOf(id, walkSet.has(id), truth[id], out);
           rows.push(row);
           detail.push({ photo_id: id, retries, hangs, wall_ms: out.wallMs, opts: out.opts, backend: out.backend, router: out.router, result: out.result });
@@ -357,19 +375,22 @@ export async function runBench(a) {
           schema: 'dzi-bench/1', sample: false, run_id: `${stamp.file}-${a.split}${a.smoke ? '-smoke' : ''}`, started, condition: COND[c],
           dataset: a.dataset, machine, models, rows,
         };
-        const errs = validateBench(doc);
+        const errs = rows.length ? validateBench(doc) : [];
         if (errs.length) throw new Error(`쓰기 전 검사 실패: ${errs.slice(0, 5).join('; ')}`);
-        const name = `${COND[c]}-${a.split}-r${rep}-${stamp.file}${a.smoke ? '-smoke' : ''}${a.offline ? '-offline' : ''}.json`;
+        if (!rows.length) { say(`${c} r${rep}: 행 0(할당량 멈춤), 파일 안 씀`); break; }
+        const name = `${COND[c]}-${a.split}-r${rep}-${stamp.file}${a.smoke ? '-smoke' : ''}${a.offline ? '-offline' : ''}${quotaStop ? '-partial' : ''}.json`;
         const file = path.join(a.out, name);
         fs.writeFileSync(file, JSON.stringify(doc, null, 1));
         fs.writeFileSync(file.replace(/\.json$/, '.detail.json'), JSON.stringify({
           of: name, chrome: ch.version, user_agent: ch.userAgent, page_status: st, device_record: cfg.deviceRecord,
           offline_emulated: a.offline, interval_ms: a.intervalMs, smoke: a.smoke, judge_timeout_s: a.judgeTimeoutS,
-          hang_events: hangEvents.filter((h) => h.condition === COND[c] && h.rep === rep), rows: detail,
+          hang_events: hangEvents.filter((h) => h.condition === COND[c] && h.rep === rep), quota_stop: quotaStop, rows: detail,
         }, null, 1));
         written.push(file);
+        if (quotaStop) break;
       }
       if (rep === 1) await stopCast();
+      if (quotaStop) break;
     }
     await stopCast();
     if (a.screencast) fs.writeFileSync(path.join(a.screencast, 'frames.json'), JSON.stringify({ count: frames.count, frames: frames.list }, null, 1));
@@ -378,7 +399,8 @@ export async function runBench(a) {
       const dir = path.dirname(a.record);
       const pdir = path.join(dir, 'photos');
       fs.mkdirSync(pdir, { recursive: true });
-      const photos = ids.map((id) => {
+      const judgedIds = new Set(recordResults.map((r) => r.photoId));
+      const photos = ids.filter((id) => judgedIds.has(id)).map((id) => {
         fs.copyFileSync(extra[`/bench-data/${id}.jpg`], path.join(pdir, `${id}.jpg`));
         const m = manById.get(id) || {};
         return { id, file: `photos/${id}.jpg`, license: m.license_raw || m.license || null, author: m.author || null, source_url: m.source_url || null };
@@ -401,7 +423,9 @@ export async function runBench(a) {
     try { execFileSync('python3', ['-I', agg, '--check', ...written], { stdio: 'pipe' }); aggregate = { ran: true, rc: 0 }; }
     catch (e) { aggregate = { ran: true, rc: e.status ?? 1, stderr: String(e.stderr || '').slice(-500) }; }
   }
-  const summary = { written, frames: a.screencast ? frames.count : null, hang_events: hangEvents, aggregate_check: aggregate, log_tail: log.slice(-5) };
+  const remaining = quotaStop ? ids.slice(ids.indexOf(quotaStop.photo_id)) : [];
+  const summary = { written, frames: a.screencast ? frames.count : null, hang_events: hangEvents, step_errors: stepErrors, quota_stop: quotaStop,
+    remaining_ids: remaining, aggregate_check: aggregate, log_tail: log.slice(-5) };
   console.log(JSON.stringify(summary, null, 1));
   return summary;
 }
@@ -412,7 +436,7 @@ async function selftest() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fb09-bench-'));
   const img = path.join(tmp, 'images');
   fs.mkdirSync(img);
-  const ids = ['s-crack', 's-door', 's-garage', 's-test-x', 's-hang'];
+  const ids = ['s-crack', 's-door', 's-garage', 's-test-x', 's-hang', 's-quota'];
   for (const [i, id] of ids.entries()) fs.writeFileSync(path.join(img, `${id}.jpg`), Buffer.alloc(1000 + i * 100, i));
   fs.writeFileSync(path.join(tmp, 'labels.json'), JSON.stringify({ rows: [
     { id: 's-crack', item: '균열', item_code: 'crack', status: '문제', risk: 'medium' },
@@ -420,8 +444,9 @@ async function selftest() {
     { id: 's-door', item: '열어 고정한 방화문', item_code: 'fire_door', status: '정상', risk: 'none' },
     { id: 's-garage', item: '통로 적치', item_code: 'passage', status: '문제', risk: 'high' },
     { id: 's-test-x', item: '배수구 막힘', item_code: 'drain', status: '정상', risk: 'none' },
+    { id: 's-quota', item: '통로 적치', item_code: 'passage', status: '문제', risk: 'high' },
   ] }));
-  fs.writeFileSync(path.join(tmp, 'split.json'), JSON.stringify({ calibration: ['s-crack', 's-door', 's-garage', 's-hang'], test: ['s-test-x'], walk: [] }));
+  fs.writeFileSync(path.join(tmp, 'split.json'), JSON.stringify({ calibration: ['s-crack', 's-door', 's-garage', 's-hang', 's-quota'], test: ['s-test-x'], walk: [] }));
   fs.writeFileSync(path.join(tmp, 'manifest.json'), JSON.stringify({ rows: [{ id: 's-crack', license_raw: 'CC0', author: 'x', source_url: 'https://example.org' }] }));
   const base = { split: 'calibration', dataset: 'public-cc', limit: null, ids: ['s-crack', 's-door', 's-garage'], conditions: ['device', 'cloud', 'router'], reps: 1, offline: false,
     intervalMs: 0, cloud: true, deviceRecord: null, screencast: path.join(tmp, 'frames'), record: path.join(tmp, 'replay', 'run.json'),
@@ -456,6 +481,11 @@ async function selftest() {
   const hc = hd.rows.find((r) => r.photo_id === 's-crack');
   if (!(s3.hang_events.length === 2 && hr.error === 'judge_timeout' && hr.pred.item === null && hr.latency_ms === null && hr.ran_on === 'none'
     && hc.ran_on === 'device' && hc.pred.item === 'crack')) fails.push(`멈춤 처리 ${JSON.stringify({ hangs: s3.hang_events.length, hr, hc })}`);
+  // 할당량 멈춤(11-16): 강한 모델 429 를 가벼운 답이 덮은 사진에서 멈추고, 그 사진은 행에 안 넣고, 끝낸 행만 -partial 파일로
+  const s4 = await runBench({ ...base, ids: ['s-crack', 's-quota', 's-door'], conditions: ['router'], screencast: null, record: null, quotaRetries: 0, stopOnQuota: true });
+  const qd = s4.written.length === 1 ? JSON.parse(fs.readFileSync(s4.written[0], 'utf8')) : null;
+  if (!(qd && /-partial\.json$/.test(s4.written[0]) && qd.rows.length === 1 && qd.rows[0].photo_id === 's-crack' && s4.quota_stop && s4.quota_stop.photo_id === 's-quota'
+    && s4.quota_stop.steps[0].target === 'cloud_strong' && s4.remaining_ids.join(',') === 's-quota,s-door')) fails.push(`할당량 멈춤 ${JSON.stringify({ w: s4.written, q: s4.quota_stop, r: s4.remaining_ids })}`);
   // 기록 재생 지연: 단계 지연 합(기록된 기기 + 실제 클라우드), 벽시계 아님
   const rl = rowOf('x', false, { item: 'crack', status: 'problem', risk: 'medium' }, { wallMs: 1600, backend: 'replay', result: { final: { item: 'crack', status: 'problem', risk: 'medium' }, pending: 'none', cloudCalls: 1, bytesOutImage: 9, bytesOutText: 0, offlineComplete: false,
     steps: [{ ranOn: 'device', reason: 'device_first', latencyMs: 9000, error: null }, { ranOn: 'cloud', reason: 'high_risk', latencyMs: 1500, error: null }] } });
@@ -469,7 +499,7 @@ async function selftest() {
   if (be.length < 3) fails.push(`검사기가 망가진 파일을 못 잡음: ${be.join('; ')}`);
   fs.rmSync(tmp, { recursive: true, force: true });
   if (fails.length) { console.error(`selftest 실패 ${fails.length}개:\n- ${fails.join('\n- ')}`); return 1; }
-  console.error('selftest 통과(3조건 파일·스키마, 라우터 행, 나간 바이트, 화면 프레임, 심사용 기록, 오프라인 대기, 멈춤 뒤 다시 띄우기, 기록 재생 지연, 시험 반 봉인, 검사기 음성)');
+  console.error('selftest 통과(3조건 파일·스키마, 라우터 행, 나간 바이트, 화면 프레임, 심사용 기록, 오프라인 대기, 멈춤 뒤 다시 띄우기, 할당량 멈춤, 기록 재생 지연, 시험 반 봉인, 검사기 음성)');
   return 0;
 }
 
