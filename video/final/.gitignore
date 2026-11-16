@@ -10,3 +10,7 @@ review/out/*/frames/
 review/out/*/judge/
 review/out/*/audio.wav
 __pycache__/
+# v2 후보(11-17): 영상·그림·녹화 프레임은 추적하지 않는다(v2/job-v2.sh 로 다시 만든다). 기록 json·log 는 추적
+out-v2/*.mp4
+out-v2/*.png
+capture/v2-judge/frames/

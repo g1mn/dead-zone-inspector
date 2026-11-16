@@ -145,8 +145,18 @@ ccss = """
 .c div{padding:0 8px;border-radius:6px}.mk{background:rgba(242,204,96,.22);color:#fff}
 .lab{position:absolute;top:160px;font-size:24px;color:var(--acc);font-weight:700}
 """
-dev = code_lines("app/src/inference/firebase-hybrid.ts", 64, 77)
-cld = code_lines("app/src/inference/firebase-hybrid.ts", 80, 97)
+# 11-17: 줄 번호 고정(64~77, 80~97)은 기기 시간 제한 커밋(c12fcef)으로 밀려서 함수 이름으로 찾는다(본문 첫 줄 ~ 닫는 '  }' 줄)
+hy = open(os.path.join(repo, "app/src/inference/firebase-hybrid.ts"), encoding="utf-8").read().split("\n")
+
+
+def method_span(sig):
+    a = next(i for i, x in enumerate(hy) if sig in x) + 1
+    b = next(i for i in range(a, len(hy)) if hy[i - 1] == "  }")
+    return a, b
+
+
+dev = code_lines("app/src/inference/firebase-hybrid.ts", *method_span("private deviceModel("))
+cld = code_lines("app/src/inference/firebase-hybrid.ts", *method_span("private cloudModel("))
 page("code-hybrid", f"""
 <div class='h'>One SDK, two places to run</div>
 <div class='p mono'>app/src/inference/firebase-hybrid.ts (Firebase AI Logic, firebase/ai)</div>

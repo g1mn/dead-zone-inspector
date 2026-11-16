@@ -1,0 +1,22 @@
+[
+ {
+  "name": "cast.start",
+  "ts": 1794846418.782
+ },
+ {
+  "name": "row.q-door-1.open",
+  "ts": 1794846420.09,
+  "steps": 4,
+  "top": 110
+ },
+ {
+  "name": "row.q-exit-6.open",
+  "ts": 1794846426.798,
+  "steps": 3,
+  "top": 347
+ },
+ {
+  "name": "end",
+  "ts": 1794846431.999
+ }
+]
