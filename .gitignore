@@ -21,3 +21,5 @@ field/public-cc/candidates-q/
 # FB04 Kaggle 묶음: build/는 probe.mjs를 품은 생성물(build_kaggle.py로 다시 만든다), out-*는 커널 출력 원본
 spike/l0/cloud/kaggle/build/
 spike/l0/cloud/kaggle/out-*/
+# 측정기 --record 가 원본 사진을 복사해 두는 곳(원본은 추적하지 않는 field/public-cc/images 사본). 앱에 넣는 줄인 사본은 app/public/replay/photos
+bench/results/*/replay/photos/

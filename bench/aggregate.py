@@ -328,6 +328,24 @@ def aggregate(paths, split_path=None, allow_sample=False, preview_paths=()):
         conds[cond] = c
     if viol:
         raise BadInput("\n".join(viol), 3)
+    # A condition that does not cover the whole test split (a run stopped by a quota, 11-16) is compared with the
+    # others on the same photos only: "same_photos" holds every condition's numbers on exactly those photo ids.
+    for cond, c in conds.items():
+        if not (c.get("missing_test_ids") or {}).get("count"):
+            continue
+        ids = set(r["photo_id"] for rep in groups[cond].values() for r in rep.values() if not r["walk"])
+        same = {}
+        for other in CONDITIONS:
+            if other not in groups:
+                continue
+            rows = [r for rep in sorted(groups[other]) for r in groups[other][rep].values()
+                    if not r["walk"] and r["photo_id"] in ids]
+            if rows:
+                b = rep_brief(rows)
+                b["false_alarm"] = metrics(rows)["false_alarm"]
+                b["runs"] = len(groups[other])
+                same[other] = b
+        c["same_photos"] = {"photos": len(ids), "by_condition": same}
     previews = []
     for p in preview_paths:
         doc = load(p)
@@ -411,6 +429,20 @@ def render_md(s):
         out.append("Machine (%s): %s, %s GB RAM, %s, %s. Models: on-device %s, cloud %s / %s." % (
             f["condition"], cpu_text(mc.get("cpu")), mc.get("ram_gb"), mc.get("os"), mc.get("chrome"),
             md.get("device"), md.get("cloud_light"), md.get("cloud_strong")))
+    for cond, c in s["conditions"].items():
+        sp = c.get("same_photos")
+        if not sp:
+            continue
+        miss = c["missing_test_ids"]
+        parts = []
+        for other, b in sp["by_condition"].items():
+            parts.append("%s%s item %s, status %s, high-risk missed %s, problem called OK %s, false alarm %s, "
+                         "cloud calls %d, image bytes out %d" % (
+                             other, " (%d runs)" % b["runs"] if b["runs"] > 1 else "", frac(b["item_acc"]),
+                             frac(b["status_acc"]), frac(b["high_risk_missed"]), frac(b["problem_as_ok"]),
+                             frac(b["false_alarm"]), b["cloud_calls"]["sum"], b["image_bytes_out"]["sum"]))
+        out.append("Partial: %s covers %d of %d test photos (%d not run yet). On the same %d photos: %s." % (
+            cond, sp["photos"], sp["photos"] + miss["count"], miss["count"], sp["photos"], "; ".join(parts)))
     out.append("All numbers are computed from the input files listed in summary.json.")
     return "\n".join(out) + "\n"
 
@@ -575,6 +607,14 @@ def selftest():
         eq("router walk text bytes", r["walk"]["text_bytes_out"]["sum"], 40)
         eq("router false alarm", (r["test"]["false_alarm"]["k"], r["test"]["false_alarm"]["n"]), (1, 2))
         eq("not measured", s["not_measured"], [])
+        # same photos (router misses d): device on a b c e -> item 3/4, false alarm c of c e -> 1/2; cloud has a b c
+        sp = r["same_photos"]
+        eq("same photos n", sp["photos"], 4)
+        eq("same dev item", (sp["by_condition"]["device_only"]["item_acc"]["k"], sp["by_condition"]["device_only"]["item_acc"]["n"]), (3, 4))
+        eq("same dev false alarm", (sp["by_condition"]["device_only"]["false_alarm"]["k"], sp["by_condition"]["device_only"]["false_alarm"]["n"]), (1, 2))
+        eq("same cloud item", (sp["by_condition"]["cloud_only"]["item_acc"]["k"], sp["by_condition"]["cloud_only"]["item_acc"]["n"]), (3, 3))
+        eq("same router item n", sp["by_condition"]["router"]["item_acc"]["n"], 4)
+        eq("same md line", "Partial: router covers 4 of 5 test photos (1 not run yet)" in render_md(s), True)
         # repeated runs pool and keep by_rep
         pd2 = put("device_only-test-r2-x.json", _doc("device_only", dev[:3]))
         s2 = aggregate([pd, pd2], ps)
