@@ -1,0 +1,73 @@
+{
+ "schema": "dzi-video-intro-timing/1",
+ "L0_wav_s": 11.243,
+ "L0_text": "Dead-Zone Inspector fills safety checklists where there is no signal: Gemini Nano in Chrome answers, then checks itself. If there is a reason, the router asks the cloud.",
+ "silences": [
+  {
+   "start": 3.846,
+   "end": 4.353
+  },
+  {
+   "start": 6.436,
+   "end": 6.655
+  },
+  {
+   "start": 7.683,
+   "end": 8.249
+  },
+  {
+   "start": 9.321,
+   "end": 9.571
+  }
+ ],
+ "chunk_starts_in_wav_s": [
+  0.0,
+  4.353,
+  6.655,
+  8.249,
+  9.571
+ ],
+ "char_estimate_s": [
+  4.701,
+  6.746,
+  8.04,
+  9.471
+ ],
+ "scene_dur_s": 12.39,
+ "say_at_s": 0.5,
+ "steps": [
+  {
+   "n": 1,
+   "title": "Inspector adds a photo",
+   "chunk": "Dead-Zone Inspector fills safety checklists where there is no signal:",
+   "on_scene_s": 0.4
+  },
+  {
+   "n": 2,
+   "title": "Gemini Nano answers",
+   "chunk": "Gemini Nano in Chrome answers,",
+   "on_scene_s": 4.753
+  },
+  {
+   "n": 3,
+   "title": "Self-check",
+   "chunk": "then checks itself.",
+   "on_scene_s": 7.055
+  },
+  {
+   "n": 4,
+   "title": "Reason to escalate?",
+   "chunk": "If there is a reason,",
+   "on_scene_s": 8.649
+  },
+  {
+   "n": 5,
+   "title": "Cloud check",
+   "chunk": "the router asks the cloud.",
+   "on_scene_s": 9.971
+  }
+ ],
+ "fade_out_from_s": 12.04,
+ "clip_s": 12.9,
+ "clip": "inputs/intro-v2c.mp4"
+}

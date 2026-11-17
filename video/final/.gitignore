@@ -17,3 +17,7 @@ out-v2/*.png
 out-v2b/*.mp4
 out-v2b/*.png
 capture/v2-judge/frames/
+# 11-18 v2c(맨 앞 s00_intro 서비스 소개, RULES 6): 같은 규칙. 렌더에 쓴 scenes.json·lines.filled.json·intro-timing.json 은 추적
+out-v2c/*.mp4
+out-v2c/*.png
+inputs/intro/

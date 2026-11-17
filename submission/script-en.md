@@ -20,6 +20,14 @@ No on-site recording (approvals U6 default: 0-minute alternative).
 
 ---
 
+### s00_intro · 12 s · v2c cut only
+
+Added on November 18 for the v2c cut, so the video says what the app is and how a photo moves before the live run. Words and steps are in `video/final/v2c/intro.json`; the facts follow the README flow figure and "How the hybrid works". No numbers of its own.
+
+- Footage: first frame of the s01 recording, dimmed, under a dark panel. The number bar, result row and "Live run" tag are the same as in s01 and carry straight into it. The panel lifts in the last 0.35 s.
+- On screen (panel): Dead-Zone Inspector · Device first, cloud with a reason. Lanes "On the device" and "In the cloud". Each step appears when its part of the narration starts: 1 Inspector adds a photo (in a basement, plant room or tunnel) · 2 Gemini Nano answers (item, OK or problem, short note; ONLY_ON_DEVICE) · 3 Self-check (same photo, second prompt) · 4 Reason to escalate? (high risk, disagreement or a weak item; no: row final, offline) · 5 Cloud check (light model; a stronger one decides when they disagree; ONLY_IN_CLOUD; no signal: waits in a queue).
+- Narration (L0, at 0.5 s): "Dead-Zone Inspector fills safety checklists where there is no signal: Gemini Nano in Chrome answers, then checks itself. If there is a reason, the router asks the cloud."
+
 ### s01_hook · 10 s · 0:00-0:10
 
 - Footage: underground car park still (B-roll), slow push 1.06x, app window over the right two thirds. Inspect view with the "Offline" chip. Photo `q-exit-6` (FIRE EXIT sign with missing letters) drops in at 0.6 s; the result row appears at 1.4 s ("sped up" tag 0.6-1.4 s).
@@ -117,6 +125,8 @@ No on-site recording (approvals U6 default: 0-minute alternative).
 | s10_why_hybrid | 14 |
 | s11_end | 9 |
 | Total | 149 |
+| s00_intro (v2c cut only) | 12 |
+| Total with s00_intro | 161 |
 
 ## Preview image (thumbnail) candidate
 

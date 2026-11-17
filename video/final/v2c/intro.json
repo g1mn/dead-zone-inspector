@@ -1,0 +1,40 @@
+{
+ "schema": "dzi-video-intro/1",
+ "note": "영상 v2c 맨 앞 s00_intro(RULES 6: 내레이션 두 문장 + 흐름도 5칸을 내레이션에 맞춰 한 칸씩). 사실은 README 첫 그림(docs/img/hybrid-flow.png)과 'How the hybrid works' 1~5, 낱말은 README·v2 화면 글·L6 에서 가져왔다. 숫자 없음. 배경은 s01 과 같은 실제 녹화(inputs/hook-v2.mp4)의 첫 프레임을 멈춰 어둡게 깔고, 숫자 줄·결과 줄·고지는 s01 과 같은 키라 s01 로 그대로 이어진다. 장면 끝 0.35초에 덮개가 걷히며 s01 첫 프레임으로 넘어간다.",
+ "scene_id": "s00_intro",
+ "scene_dur": 12.0,
+ "say_at": 0.5,
+ "lead_s": 0.1,
+ "fade_in_s": 0.3,
+ "fade_out_s": 0.35,
+ "dim": 0.5,
+ "narration": {
+  "id": "L0",
+  "chunks": [
+   "Dead-Zone Inspector fills safety checklists where there is no signal:",
+   "Gemini Nano in Chrome answers,",
+   "then checks itself.",
+   "If there is a reason,",
+   "the router asks the cloud."
+  ]
+ },
+ "header": {
+  "name": "Dead-Zone Inspector",
+  "tagline": "Device first, cloud with a reason"
+ },
+ "lanes": ["On the device", "In the cloud"],
+ "steps": [
+  {"n": 1, "title": "Inspector adds a photo", "sub": "in a basement, plant room or tunnel", "chips": []},
+  {"n": 2, "title": "Gemini Nano answers", "sub": "item, OK or problem, short note", "chips": [["mono", "ONLY_ON_DEVICE"]]},
+  {"n": 3, "title": "Self-check", "sub": "same photo, second prompt", "chips": []},
+  {"n": 4, "title": "Reason to escalate?", "sub": "high risk, disagreement or a weak item", "chips": [], "branch": "no: row final, offline"},
+  {"n": 5, "title": "Cloud check", "sub": "light model; a stronger one decides when they disagree", "chips": [["mono", "ONLY_IN_CLOUD"], ["med", "no signal: waits in a queue"]]}
+ ],
+ "arrow_labels": {"5": "yes"},
+ "sources": {
+  "flow": "README.md 첫 그림 docs/img/hybrid-flow.png: Inspector adds a photo -> Gemini Nano answers -> Self-check, second prompt -> Reason to escalate? -> (no) Checklist row final, offline / (high risk, mismatch, weak item) Light cloud model -> (disagrees) Stronger model decides. 칸 제목 'Device first, cloud with a reason', 'On the device', 'In the cloud'",
+  "how": "README.md 'How the hybrid works' 1(ONLY_ON_DEVICE, item·ok or problem·short note) 2(second prompt, mismatch·high_risk·low_item_accuracy) 3(light cloud model ONLY_IN_CLOUD, stronger model if it disagrees) 5(offline queue)",
+  "places": "README.md 첫 문단 'places with no signal: basement garages, plant rooms, tunnels'",
+  "stronger": "L6 'a stronger one decides when they disagree'(v2 내레이션)과 같은 말"
+ }
+}

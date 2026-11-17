@@ -1,0 +1,9 @@
+{
+ "from": "v2-judge",
+ "content_s": 13.22,
+ "padded_to": 14.0,
+ "rows_opened_at_s": {
+  "row.q-door-1.open": 1.71,
+  "row.q-exit-6.open": 8.41
+ }
+}

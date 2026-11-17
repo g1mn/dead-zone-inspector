@@ -9,6 +9,8 @@ v2(out-v2/final-v2.mp4, out-v2/render.json)가 있으면 video_candidates 에 �
 11-17 밤: router 36장 완료. v2 폴더는 FB_V2_DIR(기본 video/final/out-v2)로 바꿀 수 있다. 승인 해시에 묶인 out-v2/final-v2.mp4 를 덮지 않고
 새 폴더에 다시 렌더한 판을 묶음에 넣을 때 쓴다(job-v2.sh 세 번째 인자와 같은 폴더).
 11-18: s06 숫자 줄을 36장 판으로 다시 렌더한 video/final/out-v2b 를 기본값으로 바꿨다(옛 out-v2 a247dc8a 는 23장 숫자라 묶음에 넣지 않는다).
+11-18 새벽: v2b 앞에 서비스 소개 s00_intro(RULES 6)를 넣은 video/final/out-v2c 를 기본값으로(v2b 5759699a 는 첫 장면 설명이 없어 묶음에 넣지 않는다).
+v2 칸 설명·상태 문구는 v2 폴더가 out-v2c 일 때 소개 장면을 적는다.
 """
 import hashlib
 import json
@@ -41,12 +43,13 @@ body = desc.split("\n", 1)[1].strip() + "\n"  # 첫 줄 '# Dead-Zone Inspector' 
 render = json.load(open(os.path.join(repo, "video/final/render.json"), encoding="utf-8"))
 pr = render["measured"]["ffprobe"]
 vs = next(s for s in pr["streams"] if s["codec_type"] == "video")
-V2_DIR = os.environ.get("FB_V2_DIR", "video/final/out-v2b")
+V2_DIR = os.environ.get("FB_V2_DIR", "video/final/out-v2c")
+V2C = V2_DIR.rstrip("/").endswith("out-v2c")
 V2 = f"{V2_DIR}/final-v2.mp4"
 has_v2 = os.path.exists(os.path.join(repo, V2))
 files = []
 for rel, what in (("video/final/out/final.mp4", "demo video candidate v1 (YouTube upload, A6; v1/v2 user choice FB-A6a)"),
-                  *(((V2, "demo video candidate v2 (s06 judge-mode replay with the recorded cloud steps; YouTube upload, A6; v1/v2 user choice FB-A6a)"),) if has_v2 else ()),
+                  *(((V2, "demo video candidate v2 (" + ("v2c: opens with a 12 s service intro and flow; " if V2C else "") + "s06 judge-mode replay with the recorded cloud steps; YouTube upload, A6; v1/v2 user choice FB-A6a)"),) if has_v2 else ()),
                   ("video/final/out/preview.png", "thumbnail 3:2 (Devpost image gallery first)"),
                   ("README.md", "repository README (GitHub top page, A6)"),
                   ("submission/description-en.md", "About the project source (notes stripped below)"), ("submission/script-en.md", "video script, narration source"),
@@ -102,7 +105,7 @@ pkg = {
     "contest": "firebase-buildhybridai-2026",
     "task": "FB14",
     "status": ("draft(11-18): router 36장 실측 끝(11-16 23장 + 11-17 13장), README·설명문·대본·영상 v2 s06 숫자 반영. 영상 v1/v2 사용자 선택 대기. "
-               f"영상 v2 후보는 {V2_DIR}/final-v2.mp4(11-18 다시 렌더, s06 숫자 줄 36장 판). 옛 out-v2/final-v2.mp4(a247dc8a, 23장 숫자)는 쓰지 않는다. "
+               f"영상 v2 후보는 {V2_DIR}/final-v2.mp4(11-18 다시 렌더, s06 숫자 줄 36장 판" + (", 맨 앞 12초 서비스 소개 s00_intro(RULES 6). out-v2b 5759699a 는 소개가 없어 쓰지 않는다" if V2C else "") + "). 옛 out-v2/final-v2.mp4(a247dc8a, 23장 숫자)는 쓰지 않는다. "
                "공개 주소는 FB-A5 판이라 설명문의 90초 제한·한 장 클라우드 버튼·예시 사진·Judge mode 36장 router 재생은 FB-A5b 재배포(dist-raise1117) 뒤에야 공개 주소와 같다. 저장소·YouTube 는 A6 전"),
     "made_at": time.strftime("%Y-%m-%d %H:%M:%S KST", time.localtime()),
     "deadline": "Devpost 2026-11-30 2:00 PM PT = 2026-12-01 07:00 KST. 내부 승인함 11/29 12:00, 12/1 01:00 까지 글 수정만",
@@ -124,7 +127,7 @@ pkg = {
         "elevator_pitch_chars": len(fields["elevator_pitch"]),
     },
     "after_approval_main": [
-        "FB-A6a(사용자): 영상 v1/v2 고르기. v2 는 s06 이 심사용 재생(클라우드 단계 기록), v1 은 코드 카드와 측정 빌드 알림 줄. v2 를 고르면 FB-A5b 재배포가 먼저(규정 :126)",
+        "FB-A6a(사용자): 영상 v1/v2 고르기. v2 는 s06 이 심사용 재생(클라우드 단계 기록), v1 은 코드 카드와 측정 빌드 알림 줄. v2 를 고르면 FB-A5b 재배포가 먼저(규정 :126)" + (". v2(v2c)는 맨 앞 서비스 소개가 있고 v1 은 없다(RULES 6 미충족)" if V2C else ""),
         "FB-A5b(승인 뒤): 재배포, 공개 주소 파일 대조·#/judge 재생·PWA 설치 가능(video/template/pwa-check/cdp-check.mjs) 다시 확인",
         "A6: YouTube 공개 업로드(고른 영상, 제목 'Dead-Zone Inspector: on-device safety checks with Firebase AI Logic'), 저장소 공개(LICENSE, app/firebase-config.json·app/appcheck-config.json 제외 여부), video_url·repository_url 채움, Devpost 칸 입력·제출·확인 화면 캡처",
     ],
