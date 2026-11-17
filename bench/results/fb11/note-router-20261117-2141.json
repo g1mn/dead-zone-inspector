@@ -1,0 +1,23 @@
+{
+ "what": "router-test-r1-20261117-2141.json 의 machine 칸 보정 기록. 집계(README 표) 입력 파일 옆에 둔다(이 파일 이름은 집계 입력 glob '*-test-r?-*.json' 에 걸리지 않는다)",
+ "at": "2026-11-17 21:5x KST",
+ "why": "run-bench.mjs machineInfo() 는 node 가 도는 곳(맥)의 cpu·ram·os 를 적고 chrome 값만 실제 Chrome 에서 받는다. 이 실행은 --chrome 원격 래퍼로 Chrome 을 서버 vipart-dev 에서 띄웠으므로(progress-1116 스모크와 같은 방식) 맥 값과 서버 Chrome 버전이 섞인 칸이 됐다. README 표의 Machine(router) 줄이 틀리지 않도록 cpu·ram_gb·os 를 Chrome 이 실제로 돈 서버 값으로 바꿨다. rows·models·run_id 등 다른 칸은 그대로",
+ "original_machine": {
+  "cpu": "Apple M3 x8 (Mac15,12)",
+  "ram_gb": 8.6,
+  "os": "macOS 27.2.1 arm64",
+  "chrome": "Chrome/150.0.7871.128"
+ },
+ "original_sha256": "5b8d62a1fc09426057bb3fa351161661391c05435efce2dc98137b37044a8c1f",
+ "corrected_machine": {
+  "cpu": "AMD EPYC 7763 64-Core Processor x2",
+  "ram_gb": 4.1,
+  "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+  "chrome": "Chrome/150.0.7871.128"
+ },
+ "corrected_sha256": "fba7826c7000472ac9c3d39cd9a4cc1e4d05e0ce9a2c725057dfcb152bfb40a6",
+ "server_facts": "vipart-dev(Azure) 11-17 21:4x KST: lscpu 'AMD EPYC 7763 64-Core Processor' CPU(s) 2, /proc/meminfo MemTotal 4000360 kB(=4.1 GB, machineInfo 와 같은 1e9 나눗셈), /etc/os-release 'Ubuntu 24.04.4 LTS', uname -r 7.0.0-1017-azure x86_64, google-chrome --version 'Google Chrome 150.0.7871.128'",
+ "how_run": "node bench/run-bench.mjs --app-dist app/dist-bench --split test --fb11 --conditions router --reps 1 --device-record bench/records/device-test-public-cc-20261112-0736.json --quota-retries 0 --stop-on-quota --interval-ms 4000 --judge-timeout-s 300 --ids q-ext-4,q-ext-5,q-garage-1,q-garage-2,q-garage-4,q2-crack-4,q2-drain-2,q2-drain-4,q2-gauge-3,q2-gauge-4,q2-leak-1,q2-leak-3,q2-leak-5 --out bench/results/fb11 --record bench/results/fb11/replay/run-public-cc-test-rest.json --chrome <원격 래퍼>. 실행기 node(정적 서버·CDP)는 맥, Chrome 은 서버. CDP 9341 은 ssh -L, 맥 정적 서버는 ssh -R. 측정 빌드(App Check 디버그 토큰 포함)는 서버 디스크에 복사하지 않았고 터널로만 읽혔다. 서버 Chrome 프로필(229M, HTTP 캐시 포함)은 실행 직후 지웠다",
+ "same_conditions_as_1116": "같은 측정 빌드 app/dist-bench(11-16 15:23 빌드), 같은 기기 기록, 같은 간격 4000ms·judge 300초·quota-retries 0. 다른 점: 11-16 23장은 맥 Chrome/157.0.8103.79, 11-17 13장은 서버 Chrome/150.0.7871.128. 클라우드 호출은 각각 그 Chrome 이 돈 곳에서 나갔다",
+ "replay_record": "bench/results/fb11/replay/run-public-cc-test-rest.json(심사용 기록 13줄)의 machine 글도 같은 이유로 맥 값과 서버 Chrome 버전이 섞여 있다. 원본 출력이라 그대로 두고, 앱에 넣은 합친 기록 app/public/replay/run-public-cc-test-20261117.json(bench/merge-replay.py)에는 23장 맥·13장 서버로 나눠 적었다"
+}

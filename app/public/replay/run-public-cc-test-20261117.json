@@ -2,8 +2,8 @@
  "schema": "dzi-replay/1",
  "sample": false,
  "title": "Recorded run (public-cc test)",
- "recorded_at": "2026-11-16 19:53:27 KST",
- "machine": "Apple M3 x8 (Mac15,12), macOS 27.2.1 arm64, Chrome/157.0.8103.79; device steps from l0-modal-20261112-0736.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+ "recorded_at": "2026-11-16 19:53:27 KST (23 photos), 2026-11-17 21:41:54 KST (13 photos)",
+ "machine": "Apple M3 x8 (Mac15,12), macOS 27.2.1 arm64, Chrome/157.0.8103.79 (23 photos, Nov 16) and AMD EPYC 7763 x2, Ubuntu 24.04.4 LTS, Chrome/150.0.7871.128 (13 photos, Nov 17); device steps from l0-modal-20261112-0736.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
  "router": "self_check",
  "models": {
   "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
@@ -171,6 +171,97 @@
    "license": "CC0",
    "author": "ديفيد عادل وهبة خليل 2",
    "source_url": "https://commons.wikimedia.org/wiki/File:%D9%85%D9%86%D8%AA%D8%AC%D8%B9_%D8%A7%D9%84%D8%AC%D8%A7%D9%81%D9%8A_158.jpg"
+  },
+  {
+   "id": "q-ext-4",
+   "file": "photos/q-ext-4.jpg",
+   "license": "CC0",
+   "author": "MarkBuckawicki",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Red_Fire_Extinguisher.jpg"
+  },
+  {
+   "id": "q-ext-5",
+   "file": "photos/q-ext-5.jpg",
+   "license": "CC0",
+   "author": "Kellykaneshiro",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Japan_earthquake_store_shelves.jpg"
+  },
+  {
+   "id": "q-garage-1",
+   "file": "photos/q-garage-1.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Cyueomchem",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_ALC_%E9%B4%A8%E8%84%B7%E6%B4%B2_%E5%88%A9%E6%9D%B1%E9%82%A8_Lei_Tung_Estate_%E5%88%A9%E6%9D%B1%E5%81%9C%E8%BB%8A%E5%A0%B4_Carpark_no_2_interior_yellow_line_arrow.jpg"
+  },
+  {
+   "id": "q-garage-2",
+   "file": "photos/q-garage-2.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Gmontmagamet",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_Ocean_Terminal_%E6%B5%B7%E9%81%8B%E5%A4%A7%E5%BB%88_indoor_carpark_interior_Hourly_parking_sign_evening_Sept-2013.JPG"
+  },
+  {
+   "id": "q-garage-4",
+   "file": "photos/q-garage-4.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Cucadremi",
+   "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_night_Harbour_City_indoor_Carpark_interior_reserved_May-2013.JPG"
+  },
+  {
+   "id": "q2-crack-4",
+   "file": "photos/q2-crack-4.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Draceane",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ostr%C3%A9,_kalv%C3%A1rie,_2020_(05).jpg"
+  },
+  {
+   "id": "q2-drain-2",
+   "file": "photos/q2-drain-2.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Sgconlaw",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blocked_floor_drain.jpg"
+  },
+  {
+   "id": "q2-drain-4",
+   "file": "photos/q2-drain-4.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Aquadeko",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Odp%C5%82yw_liniowy_w_kabinie_otwartej.jpg"
+  },
+  {
+   "id": "q2-gauge-3",
+   "file": "photos/q2-gauge-3.jpg",
+   "license": "CC BY 2.0",
+   "author": "Joelk75",
+   "source_url": "https://www.flickr.com/photos/75001512@N00/6663059223"
+  },
+  {
+   "id": "q2-gauge-4",
+   "file": "photos/q2-gauge-4.jpg",
+   "license": "CC BY 2.0",
+   "author": "Javier Aroche",
+   "source_url": "https://www.flickr.com/photos/31479545@N00/2056573230"
+  },
+  {
+   "id": "q2-leak-1",
+   "file": "photos/q2-leak-1.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Frank Vincentz",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wuppertal_-_Am_Eskesberg_-_Kalktrichterofen_10_ies.jpg"
+  },
+  {
+   "id": "q2-leak-3",
+   "file": "photos/q2-leak-3.jpg",
+   "license": "CC BY-SA 3.0",
+   "author": "Lionel Allorge",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Voie_exp%C3%A9rimentale_de_l%27A%C3%A9rotrain_le_1er_mai_2012_%C3%A0_Limours_18.jpg"
+  },
+  {
+   "id": "q2-leak-5",
+   "file": "photos/q2-leak-5.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Patrick Oberdörfer",
+   "source_url": "https://commons.wikimedia.org/wiki/File:U-Bahn-Moosach_Wasserschaden.jpg"
   }
  ],
  "results": [
@@ -2199,6 +2290,1083 @@
    "cloudCalls": 2,
    "bytesOutImage": 146478,
    "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q-ext-4",
+   "final": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none",
+    "note": "The fire extinguisher cabinet is fully accessible and clear of any obstructions."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:42:00.910Z",
+     "photoId": "q-ext-4",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9710,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "problem",
+      "risk": "high",
+      "note": "The fire extinguisher gauge is not within the green range."
+     },
+     "error": null,
+     "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire extinguisher gauge is not within the green range.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:42:00.910Z",
+     "photoId": "q-ext-4",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "high_risk",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5358,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:42:08.988Z",
+     "photoId": "q-ext-4",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "high_risk",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 8072,
+     "bytesOutImage": 115689,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "ok",
+      "risk": "none",
+      "note": "The fire extinguisher cabinet is fully accessible and clear of any obstructions."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher cabinet is fully accessible and clear of any obstructions.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:45:11.716Z",
+     "photoId": "q-ext-4",
+     "target": "cloud_strong",
+     "prompt": "a",
+     "reason": "second_opinion_split",
+     "ranOn": "cloud",
+     "model": "gemini-3.8-flash",
+     "latencyMs": 178728,
+     "bytesOutImage": 115689,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.8-flash:generateContent: [503 ] Deadline expired before operation could complete. (AI/fetch-error)",
+     "raw": "",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    }
+   ],
+   "cloudCalls": 2,
+   "bytesOutImage": 231378,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q-ext-5",
+   "final": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "note": "Empty shelves indicate a possible blockage or obstruction in the aisle."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:11.927Z",
+     "photoId": "q-ext-5",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9148,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high",
+      "note": "Empty shelves indicate a possible blockage or obstruction in the aisle."
+     },
+     "error": null,
+     "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Empty shelves indicate a possible blockage or obstruction in the aisle.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:11.927Z",
+     "photoId": "q-ext-5",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "high_risk",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5354,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": true, \"plate\": false}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:45:17.964Z",
+     "photoId": "q-ext-5",
+     "target": "cloud_light",
+     "prompt": "text_only",
+     "reason": "privacy_text_only",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 2247,
+     "bytesOutImage": 0,
+     "bytesOutText": 71,
+     "verdict": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high",
+      "note": "Empty shelves indicate a possible blockage or obstruction in the aisle."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"Empty shelves indicate a possible blockage or obstruction in the aisle.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy",
+      "privacy_text_only"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 0,
+   "bytesOutText": 71,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q-garage-1",
+   "final": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high",
+    "note": "Motorcycles are parked along the corridor, potentially blocking access to exits."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:18.200Z",
+     "photoId": "q-garage-1",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 10222,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high",
+      "note": "Motorcycles are parked along the corridor, potentially blocking access to exits."
+     },
+     "error": null,
+     "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Motorcycles are parked along the corridor, potentially blocking access to exits.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:23.915Z",
+     "photoId": "q-garage-1",
+     "target": "cloud_light",
+     "prompt": "text_only",
+     "reason": "privacy_text_only",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 1951,
+     "bytesOutImage": 0,
+     "bytesOutText": 80,
+     "verdict": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high",
+      "note": "Motorcycles are parked along the corridor, potentially blocking access to exits."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"Motorcycles are parked along the corridor, potentially blocking access to exits.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy",
+      "privacy_text_only"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 0,
+   "bytesOutText": 80,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q-garage-2",
+   "final": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high",
+    "note": "The exit sign is covered and possibly illegible, obstructing evacuation."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:24.066Z",
+     "photoId": "q-garage-2",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9601,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "exit_sign",
+      "status": "problem",
+      "risk": "high",
+      "note": "The exit sign is covered and possibly illegible, obstructing evacuation."
+     },
+     "error": null,
+     "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered and possibly illegible, obstructing evacuation.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:24.066Z",
+     "photoId": "q-garage-2",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "high_risk",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5373,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": true, \"plate\": true}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:45:30.030Z",
+     "photoId": "q-garage-2",
+     "target": "cloud_light",
+     "prompt": "text_only",
+     "reason": "privacy_text_only",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 2115,
+     "bytesOutImage": 0,
+     "bytesOutText": 72,
+     "verdict": {
+      "item": "exit_sign",
+      "status": "problem",
+      "risk": "high",
+      "note": "The exit sign is covered and possibly illegible, obstructing evacuation."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The exit sign is covered and possibly illegible, obstructing evacuation.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy",
+      "privacy_text_only"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 0,
+   "bytesOutText": 72,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q-garage-4",
+   "final": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none",
+    "note": "Cars are parked in assigned spaces in an underground parking garage."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:30.084Z",
+     "photoId": "q-garage-4",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9647,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "passage",
+      "status": "ok",
+      "risk": "none",
+      "note": "Cars are parked in assigned spaces in an underground parking garage."
+     },
+     "error": null,
+     "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"Cars are parked in assigned spaces in an underground parking garage.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:36.977Z",
+     "photoId": "q-garage-4",
+     "target": "cloud_light",
+     "prompt": "text_only",
+     "reason": "privacy_text_only",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 2947,
+     "bytesOutImage": 0,
+     "bytesOutText": 68,
+     "verdict": {
+      "item": "passage",
+      "status": "ok",
+      "risk": "none",
+      "note": "Cars are parked in assigned spaces in an underground parking garage."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"Cars are parked in assigned spaces in an underground parking garage.\"\n}",
+     "reasons": [
+      "low_item_accuracy",
+      "privacy_text_only"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 0,
+   "bytesOutText": 68,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-crack-4",
+   "final": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "note": "A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety."
+   },
+   "finalFrom": "device",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:37.212Z",
+     "photoId": "q2-crack-4",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9925,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "crack",
+      "status": "problem",
+      "risk": "medium",
+      "note": "A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety."
+     },
+     "error": null,
+     "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack disrupts the wall's integrity, potentially compromising structural integrity and safety.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:37.212Z",
+     "photoId": "q2-crack-4",
+     "target": "device",
+     "prompt": "b",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9532,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "crack",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Crack in stone wall with a gap created by the crack."
+     },
+     "error": null,
+     "raw": "{\"note\":\"Crack in stone wall with a gap created by the crack.\", \"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\"}"
+    }
+   ],
+   "cloudCalls": 0,
+   "bytesOutImage": 0,
+   "bytesOutText": 0,
+   "offlineComplete": true
+  },
+  {
+   "photoId": "q2-drain-2",
+   "final": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium",
+    "note": "The floor drain is clogged and filled with standing water and debris."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:37.446Z",
+     "photoId": "q2-drain-2",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9211,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "drain",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Drain is clogged with debris, indicating potential drainage issues."
+     },
+     "error": null,
+     "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Drain is clogged with debris, indicating potential drainage issues.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:37.446Z",
+     "photoId": "q2-drain-2",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "low_item_accuracy",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5357,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:45:45.087Z",
+     "photoId": "q2-drain-2",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "low_item_accuracy",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 4110,
+     "bytesOutImage": 177536,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "drain",
+      "status": "problem",
+      "risk": "medium",
+      "note": "The floor drain is clogged and filled with standing water and debris."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"The floor drain is clogged and filled with standing water and debris.\"\n}",
+     "reasons": [
+      "low_item_accuracy"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 177536,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-drain-4",
+   "final": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none",
+    "note": "The floor drain is clean and unobstructed."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:45.367Z",
+     "photoId": "q2-drain-4",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9362,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "drain",
+      "status": "ok",
+      "risk": "none",
+      "note": "Floor drain is clear and unobstructed, indicating proper drainage."
+     },
+     "error": null,
+     "raw": "{\"item\": \"drain\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Floor drain is clear and unobstructed, indicating proper drainage.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:45.367Z",
+     "photoId": "q2-drain-4",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "low_item_accuracy",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5447,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:45:52.780Z",
+     "photoId": "q2-drain-4",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "low_item_accuracy",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 3693,
+     "bytesOutImage": 71780,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "drain",
+      "status": "ok",
+      "risk": "none",
+      "note": "The floor drain is clean and unobstructed."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The floor drain is clean and unobstructed.\"\n}",
+     "reasons": [
+      "low_item_accuracy"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 71780,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-gauge-3",
+   "final": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none",
+    "note": "Fire extinguisher cabinet is clearly visible and unobstructed on the wall."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:45:52.997Z",
+     "photoId": "q2-gauge-3",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9913,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "problem",
+      "risk": "high",
+      "note": "Fire extinguisher is mounted on the wall but the gauge needle is out of the green range."
+     },
+     "error": null,
+     "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Fire extinguisher is mounted on the wall but the gauge needle is out of the green range.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:45:52.997Z",
+     "photoId": "q2-gauge-3",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "high_risk",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5435,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:46:02.689Z",
+     "photoId": "q2-gauge-3",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "high_risk",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 5910,
+     "bytesOutImage": 96841,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "ok",
+      "risk": "none",
+      "note": "The fire extinguisher cabinet is unobstructed and fully accessible."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher cabinet is unobstructed and fully accessible.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:48:22.877Z",
+     "photoId": "q2-gauge-3",
+     "target": "cloud_strong",
+     "prompt": "a",
+     "reason": "second_opinion_split",
+     "ranOn": "cloud",
+     "model": "gemini-3.8-flash",
+     "latencyMs": 136187,
+     "bytesOutImage": 96841,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "ok",
+      "risk": "none",
+      "note": "Fire extinguisher cabinet is clearly visible and unobstructed on the wall."
+     },
+     "error": null,
+     "raw": "{\"item\":\"extinguisher_access\",\"status\":\"ok\",\"risk\":\"none\",\"note\":\"Fire extinguisher cabinet is clearly visible and unobstructed on the wall.\"}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    }
+   ],
+   "cloudCalls": 2,
+   "bytesOutImage": 193682,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-gauge-4",
+   "final": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none",
+    "note": "The fire extinguisher cabinet is unobstructed and accessible."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:48:23.010Z",
+     "photoId": "q2-gauge-4",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9845,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "fire_door",
+      "status": "problem",
+      "risk": "high",
+      "note": "The fire door is propped open, possibly a blockage exists."
+     },
+     "error": null,
+     "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, possibly a blockage exists.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:48:23.010Z",
+     "photoId": "q2-gauge-4",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "high_risk",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5313,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:48:30.218Z",
+     "photoId": "q2-gauge-4",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "high_risk",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 3340,
+     "bytesOutImage": 80387,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "extinguisher_access",
+      "status": "ok",
+      "risk": "none",
+      "note": "The fire extinguisher cabinet is unobstructed and accessible."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher cabinet is unobstructed and accessible.\"\n}",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:48:44.559Z",
+     "photoId": "q2-gauge-4",
+     "target": "cloud_strong",
+     "prompt": "a",
+     "reason": "second_opinion_split",
+     "ranOn": "cloud",
+     "model": "gemini-3.8-flash",
+     "latencyMs": 10341,
+     "bytesOutImage": 80387,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.8-flash:generateContent: [500 ] This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. (AI/fetch-error)",
+     "raw": "",
+     "reasons": [
+      "high_risk",
+      "low_item_accuracy"
+     ]
+    }
+   ],
+   "cloudCalls": 2,
+   "bytesOutImage": 160774,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-leak-1",
+   "final": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low",
+    "note": "Extensive water leakage, moisture seepage, and efflorescence mineral deposits cover the concrete wall."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:48:44.667Z",
+     "photoId": "q2-leak-1",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 8818,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "crack",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Significant cracks and spalling are visible on the concrete wall."
+     },
+     "error": null,
+     "raw": "{\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\",\"note\":\"Significant cracks and spalling are visible on the concrete wall.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:48:44.667Z",
+     "photoId": "q2-leak-1",
+     "target": "device",
+     "prompt": "b",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9100,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Water dripping down a textured wall."
+     },
+     "error": null,
+     "raw": "{\"note\": \"Water dripping down a textured wall.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\"}"
+    },
+    {
+     "ts": "2026-11-17T12:48:44.667Z",
+     "photoId": "q2-leak-1",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "mismatch",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5431,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": false}",
+     "reasons": [
+      "mismatch"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:48:52.274Z",
+     "photoId": "q2-leak-1",
+     "target": "cloud_light",
+     "prompt": "a",
+     "reason": "mismatch",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 3715,
+     "bytesOutImage": 193164,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "low",
+      "note": "There is a significant water stain with mineral deposits running down the concrete wall."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"water_leak\",\n  \"status\": \"problem\",\n  \"risk\": \"low\",\n  \"note\": \"There is a significant water stain with mineral deposits running down the concrete wall.\"\n}",
+     "reasons": [
+      "mismatch"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:49:51.433Z",
+     "photoId": "q2-leak-1",
+     "target": "cloud_strong",
+     "prompt": "a",
+     "reason": "second_opinion_split",
+     "ranOn": "cloud",
+     "model": "gemini-3.8-flash",
+     "latencyMs": 55159,
+     "bytesOutImage": 193164,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "low",
+      "note": "Extensive water leakage, moisture seepage, and efflorescence mineral deposits cover the concrete wall."
+     },
+     "error": null,
+     "raw": "{\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"low\",\"note\":\"Extensive water leakage, moisture seepage, and efflorescence mineral deposits cover the concrete wall.\"}",
+     "reasons": [
+      "mismatch"
+     ]
+    }
+   ],
+   "cloudCalls": 2,
+   "bytesOutImage": 386328,
+   "bytesOutText": 0,
+   "offlineComplete": false
+  },
+  {
+   "photoId": "q2-leak-3",
+   "final": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low",
+    "note": "Water drips down the underside of a concrete parking garage overhang, forming a damp patch."
+   },
+   "finalFrom": "device",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:49:51.634Z",
+     "photoId": "q2-leak-3",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9745,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Water drips down the underside of a concrete parking garage overhang, forming a damp patch."
+     },
+     "error": null,
+     "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Water drips down the underside of a concrete parking garage overhang, forming a damp patch.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:49:51.634Z",
+     "photoId": "q2-leak-3",
+     "target": "device",
+     "prompt": "b",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 8142,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "high",
+      "note": "Water dripping from a concrete ceiling"
+     },
+     "error": null,
+     "raw": "{\"note\":\"Water dripping from a concrete ceiling\",\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"high\"}"
+    }
+   ],
+   "cloudCalls": 0,
+   "bytesOutImage": 0,
+   "bytesOutText": 0,
+   "offlineComplete": true
+  },
+  {
+   "photoId": "q2-leak-5",
+   "final": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium",
+    "note": "A significant crack is visible on the concrete wall near the bottom."
+   },
+   "finalFrom": "cloud",
+   "pending": "none",
+   "steps": [
+    {
+     "ts": "2026-11-17T12:49:51.786Z",
+     "photoId": "q2-leak-5",
+     "target": "device",
+     "prompt": "a",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 9316,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "crack",
+      "status": "problem",
+      "risk": "medium",
+      "note": "A significant crack is visible on the concrete wall near the bottom."
+     },
+     "error": null,
+     "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A significant crack is visible on the concrete wall near the bottom.\"}"
+    },
+    {
+     "ts": "2026-11-17T12:49:51.786Z",
+     "photoId": "q2-leak-5",
+     "target": "device",
+     "prompt": "b",
+     "reason": "device_first",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 8965,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": {
+      "item": "water_leak",
+      "status": "problem",
+      "risk": "medium",
+      "note": "Water stain on the concrete wall near the exit."
+     },
+     "error": null,
+     "raw": "{\"note\": \"Water stain on the concrete wall near the exit.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\"}"
+    },
+    {
+     "ts": "2026-11-17T12:49:51.786Z",
+     "photoId": "q2-leak-5",
+     "target": "device",
+     "prompt": "privacy",
+     "reason": "mismatch",
+     "ranOn": "device",
+     "model": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-central)",
+     "latencyMs": 5311,
+     "bytesOutImage": 0,
+     "bytesOutText": 0,
+     "verdict": null,
+     "error": null,
+     "raw": "{\"person\": false, \"plate\": true}",
+     "reasons": [
+      "mismatch"
+     ]
+    },
+    {
+     "ts": "2026-11-17T12:49:57.261Z",
+     "photoId": "q2-leak-5",
+     "target": "cloud_light",
+     "prompt": "text_only",
+     "reason": "privacy_text_only",
+     "ranOn": "cloud",
+     "model": "gemini-3.5-flash-lite",
+     "latencyMs": 1827,
+     "bytesOutImage": 0,
+     "bytesOutText": 116,
+     "verdict": {
+      "item": "crack",
+      "status": "problem",
+      "risk": "medium",
+      "note": "A significant crack is visible on the concrete wall near the bottom."
+     },
+     "error": null,
+     "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"A significant crack is visible on the concrete wall near the bottom.\"\n}",
+     "reasons": [
+      "mismatch",
+      "privacy_text_only"
+     ]
+    }
+   ],
+   "cloudCalls": 1,
+   "bytesOutImage": 0,
+   "bytesOutText": 116,
    "offlineComplete": false
   }
  ]

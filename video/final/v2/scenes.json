@@ -1,7 +1,7 @@
 {
  "schema": "dzi-video-scenes/1",
  "title": "Dead-Zone Inspector demo (v2 candidate, 11-17)",
- "note": "v2 후보(11-17). v1(FB14, out/final.mp4)과 다른 점: (1) s06 은 코드 카드 대신 심사용 재생(#/judge)에서 시험 반 router 기록 두 줄을 펼친 녹화(capture/v2-judge, capture-judge.mjs, 모델 호출 0). 기기 단계는 11-12 Modal 기록 재생, 클라우드 단계는 11-16 실호출. 숫자 줄은 summary.json conditions.router.same_photos 키. (2) v1 화면 조각의 기기 측정 빌드 알림 줄(The cloud path is off because App Check is not set up in this build)을 같은 자리 고지 줄 'On-device bench build, network off' 로 덮은 *-v2.mp4 (v2/cover_banner.py, 보이는 프레임만). 나머지 장면·내레이션·숫자 키는 v1 그대로. 렌더는 v2/render-v2.sh(oci-devbase).",
+ "note": "v2 후보(11-17). v1(FB14, out/final.mp4)과 다른 점: (1) s06 은 코드 카드 대신 심사용 재생(#/judge)에서 시험 반 router 기록 두 줄을 펼친 녹화(capture/v2-judge, capture-judge.mjs, 모델 호출 0). 기기 단계는 11-12 Modal 기록 재생, 클라우드 단계는 11-16 실호출. 숫자 줄은 summary.json conditions.router.test·device_only.test·cloud_only.test 키(11-17 router 36장 완료 뒤 same_photos 에서 바꿈). (2) v1 화면 조각의 기기 측정 빌드 알림 줄(The cloud path is off because App Check is not set up in this build)을 같은 자리 고지 줄 'On-device bench build, network off' 로 덮은 *-v2.mp4 (v2/cover_banner.py, 보이는 프레임만). 나머지 장면·내레이션·숫자 키는 v1 그대로. 렌더는 v2/render-v2.sh(oci-devbase).",
  "lang": "en",
  "size": [
   1920,
@@ -43,16 +43,16 @@
   "stay_right_k": "previews.0.stay_on_device_item_right.k",
   "stay_right_n": "previews.0.stay_on_device_item_right.n",
   "stay_true_high": "previews.0.stay_on_device_true_high_risk_problem",
-  "rt_n": "conditions.router.same_photos.photos",
-  "rt_dev_fa_k": "conditions.router.same_photos.by_condition.device_only.false_alarm.k",
-  "rt_dev_fa_n": "conditions.router.same_photos.by_condition.device_only.false_alarm.n",
-  "rt_dev_runs": "conditions.router.same_photos.by_condition.device_only.runs",
-  "rt_fa_k": "conditions.router.same_photos.by_condition.router.false_alarm.k",
-  "rt_fa_n": "conditions.router.same_photos.by_condition.router.false_alarm.n",
-  "rt_item_k": "conditions.router.same_photos.by_condition.router.item_acc.k",
-  "rt_item_n": "conditions.router.same_photos.by_condition.router.item_acc.n",
-  "co_item_k": "conditions.router.same_photos.by_condition.cloud_only.item_acc.k",
-  "co_item_n": "conditions.router.same_photos.by_condition.cloud_only.item_acc.n",
+  "rt_n": "conditions.router.test.photos",
+  "rt_dev_fa_k": "conditions.device_only.test.false_alarm.k",
+  "rt_dev_fa_n": "conditions.device_only.test.false_alarm.n",
+  "rt_dev_runs": "len:conditions.device_only.reps",
+  "rt_fa_k": "conditions.router.test.false_alarm.k",
+  "rt_fa_n": "conditions.router.test.false_alarm.n",
+  "rt_item_k": "conditions.router.test.item_acc.k",
+  "rt_item_n": "conditions.router.test.item_acc.n",
+  "co_item_k": "conditions.cloud_only.test.item_acc.k",
+  "co_item_n": "conditions.cloud_only.test.item_acc.n",
   "rt_test_n": "conditions.router.test.photos"
  },
  "results_from": "inputs/results.json",
@@ -392,7 +392,7 @@
    "number": {
     "t0": 0.5,
     "t1": 13.6,
-    "text": "Same {rt_n} held-out photos. False alarms: device alone {rt_dev_fa_k}/{rt_dev_fa_n} ({rt_dev_runs} runs), with the cloud check {rt_fa_k}/{rt_fa_n} · right item: router {rt_item_k}/{rt_item_n}, cloud only {co_item_k}/{co_item_n}"
+    "text": "{rt_n} held-out photos. False alarms: device alone {rt_dev_fa_k}/{rt_dev_fa_n} ({rt_dev_runs} runs), with the cloud check {rt_fa_k}/{rt_fa_n} · right item: router {rt_item_k}/{rt_item_n}, cloud only {co_item_k}/{co_item_n}"
    },
    "tags": [
     {
