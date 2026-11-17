@@ -13,4 +13,7 @@ __pycache__/
 # v2 후보(11-17): 영상·그림·녹화 프레임은 추적하지 않는다(v2/job-v2.sh 로 다시 만든다). 기록 json·log 는 추적
 out-v2/*.mp4
 out-v2/*.png
+# 11-18 v2b(s06 숫자 줄 36장 판 다시 렌더): 같은 규칙
+out-v2b/*.mp4
+out-v2b/*.png
 capture/v2-judge/frames/

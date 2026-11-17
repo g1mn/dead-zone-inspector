@@ -8,6 +8,7 @@ v2(out-v2/final-v2.mp4, out-v2/render.json)가 있으면 video_candidates 에 �
 기간 중 작업·기존 작업 칸은 description-en.md 'Built during the submission period' 절에서 옮긴다.
 11-17 밤: router 36장 완료. v2 폴더는 FB_V2_DIR(기본 video/final/out-v2)로 바꿀 수 있다. 승인 해시에 묶인 out-v2/final-v2.mp4 를 덮지 않고
 새 폴더에 다시 렌더한 판을 묶음에 넣을 때 쓴다(job-v2.sh 세 번째 인자와 같은 폴더).
+11-18: s06 숫자 줄을 36장 판으로 다시 렌더한 video/final/out-v2b 를 기본값으로 바꿨다(옛 out-v2 a247dc8a 는 23장 숫자라 묶음에 넣지 않는다).
 """
 import hashlib
 import json
@@ -40,7 +41,7 @@ body = desc.split("\n", 1)[1].strip() + "\n"  # 첫 줄 '# Dead-Zone Inspector' 
 render = json.load(open(os.path.join(repo, "video/final/render.json"), encoding="utf-8"))
 pr = render["measured"]["ffprobe"]
 vs = next(s for s in pr["streams"] if s["codec_type"] == "video")
-V2_DIR = os.environ.get("FB_V2_DIR", "video/final/out-v2")
+V2_DIR = os.environ.get("FB_V2_DIR", "video/final/out-v2b")
 V2 = f"{V2_DIR}/final-v2.mp4"
 has_v2 = os.path.exists(os.path.join(repo, V2))
 files = []
@@ -100,8 +101,8 @@ pkg = {
     "file": "docs/hackathons/raw/prep-2026-11-10/firebase-buildhybridai-2026/submission-package.json",
     "contest": "firebase-buildhybridai-2026",
     "task": "FB14",
-    "status": ("draft(11-17 밤): router 36장 실측 끝(11-16 23장 + 11-17 13장), README·설명문·대본 숫자 반영. 영상 v1/v2 사용자 선택 대기. "
-               "영상 v2 후보 파일(out-v2/final-v2.mp4)은 s06 숫자 줄이 23장 판이라 다시 렌더해야 한다(scenes.json 키는 36장 판으로 바꿔 둠, 새 폴더로). "
+    "status": ("draft(11-18): router 36장 실측 끝(11-16 23장 + 11-17 13장), README·설명문·대본·영상 v2 s06 숫자 반영. 영상 v1/v2 사용자 선택 대기. "
+               f"영상 v2 후보는 {V2_DIR}/final-v2.mp4(11-18 다시 렌더, s06 숫자 줄 36장 판). 옛 out-v2/final-v2.mp4(a247dc8a, 23장 숫자)는 쓰지 않는다. "
                "공개 주소는 FB-A5 판이라 설명문의 90초 제한·한 장 클라우드 버튼·예시 사진·Judge mode 36장 router 재생은 FB-A5b 재배포(dist-raise1117) 뒤에야 공개 주소와 같다. 저장소·YouTube 는 A6 전"),
     "made_at": time.strftime("%Y-%m-%d %H:%M:%S KST", time.localtime()),
     "deadline": "Devpost 2026-11-30 2:00 PM PT = 2026-12-01 07:00 KST. 내부 승인함 11/29 12:00, 12/1 01:00 까지 글 수정만",
@@ -124,7 +125,6 @@ pkg = {
     },
     "after_approval_main": [
         "FB-A6a(사용자): 영상 v1/v2 고르기. v2 는 s06 이 심사용 재생(클라우드 단계 기록), v1 은 코드 카드와 측정 빌드 알림 줄. v2 를 고르면 FB-A5b 재배포가 먼저(규정 :126)",
-        "영상 v2 s06 숫자 줄 다시 렌더(oci-devbase 가 비어 있을 때, 톡핀 공개 창 밖): bash video/final/v2/job-v2.sh <빈 작업 폴더> <aidd-log> video/final/out-v2b -> FB_V2_DIR=video/final/out-v2b 로 이 스크립트 다시",
         "FB-A5b(승인 뒤): 재배포, 공개 주소 파일 대조·#/judge 재생·PWA 설치 가능(video/template/pwa-check/cdp-check.mjs) 다시 확인",
         "A6: YouTube 공개 업로드(고른 영상, 제목 'Dead-Zone Inspector: on-device safety checks with Firebase AI Logic'), 저장소 공개(LICENSE, app/firebase-config.json·app/appcheck-config.json 제외 여부), video_url·repository_url 채움, Devpost 칸 입력·제출·확인 화면 캡처",
     ],
