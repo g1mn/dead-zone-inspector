@@ -11,6 +11,8 @@ v2(out-v2/final-v2.mp4, out-v2/render.json)가 있으면 video_candidates 에 �
 11-18: s06 숫자 줄을 36장 판으로 다시 렌더한 video/final/out-v2b 를 기본값으로 바꿨다(옛 out-v2 a247dc8a 는 23장 숫자라 묶음에 넣지 않는다).
 11-18 새벽: v2b 앞에 서비스 소개 s00_intro(RULES 6)를 넣은 video/final/out-v2c 를 기본값으로(v2b 5759699a 는 첫 장면 설명이 없어 묶음에 넣지 않는다).
 v2 칸 설명·상태 문구는 v2 폴더가 out-v2c 일 때 소개 장면을 적는다.
+11-18: README 첫 그림 docs/img/hybrid-flow.png 를 36장 3조건 판으로 다시 뽑았다(원본 .archify/explainer-fb-hybrid-20261118-1, 내보내기 docs/img/export-png.mjs).
+그림 파일도 묶음 files 에 넣고, README·그림 원본 HTML 에 '측정 전' 낡은 문구(STALE)가 있으면 묶음을 쓰지 않는다.
 """
 import hashlib
 import json
@@ -52,6 +54,7 @@ for rel, what in (("video/final/out/final.mp4", "demo video candidate v1 (YouTub
                   *(((V2, "demo video candidate v2 (" + ("v2c: opens with a 12 s service intro and flow; " if V2C else "") + "s06 judge-mode replay with the recorded cloud steps; YouTube upload, A6; v1/v2 user choice FB-A6a)"),) if has_v2 else ()),
                   ("video/final/out/preview.png", "thumbnail 3:2 (Devpost image gallery first)"),
                   ("README.md", "repository README (GitHub top page, A6)"),
+                  ("docs/img/hybrid-flow.png", "README first image (archify explainer docs/img/hybrid-flow.html, exported by docs/img/export-png.mjs)"),
                   ("submission/description-en.md", "About the project source (notes stripped below)"), ("submission/script-en.md", "video script, narration source"),
                   ("video/final/out/v0.mp4", "v0 comparison only, not for upload")):
     p = os.path.join(repo, rel)
@@ -99,6 +102,11 @@ fields = {
     "preexisting_work_disclosure": period_intro or "<description-en.md 에 'Built during the submission period' 절이 없음>",
 }
 checks = json.load(open(checks_path, encoding="utf-8"))
+# README 와 첫 그림 원본(HTML)에 남은 측정 전 문구. 11-14 그림의 'not measured yet'·'no numbers yet' 이 11-18 까지 남았던 일 재발 방지
+STALE = re.compile(r"not measured yet|no numbers yet|not yet measured|have no numbers|wait for the Firebase cloud setup", re.I)
+stale = {rel: len(STALE.findall(open(os.path.join(repo, rel), encoding="utf-8").read())) for rel in ("README.md", "docs/img/hybrid-flow.html")}
+if any(stale.values()):
+    raise SystemExit(f"stale measurement phrases: {stale}")
 texts = json.dumps(fields, ensure_ascii=False)
 pkg = {
     "file": "docs/hackathons/raw/prep-2026-11-10/firebase-buildhybridai-2026/submission-package.json",
@@ -125,6 +133,7 @@ pkg = {
         "em_dash": texts.count(EM),
         "banned_words": {w: len(re.findall(w, texts, re.I)) for w in BANNED},
         "elevator_pitch_chars": len(fields["elevator_pitch"]),
+        "stale_measure_phrases": stale,
     },
     "after_approval_main": [
         "FB-A6a(사용자): 영상 v1/v2 고르기. v2 는 s06 이 심사용 재생(클라우드 단계 기록), v1 은 코드 카드와 측정 빌드 알림 줄. v2 를 고르면 FB-A5b 재배포가 먼저(규정 :126)" + (". v2(v2c)는 맨 앞 서비스 소개가 있고 v1 은 없다(RULES 6 미충족)" if V2C else ""),

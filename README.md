@@ -1,6 +1,6 @@
 # Dead-Zone Inspector
 
-![Device first, cloud with a reason: Gemini Nano on the device answers and self-checks; the router escalates only for high risk, disagreement or a weak item to a light cloud model, then a stronger one. Device-only numbers: 83/108 right item, 1/45 real problems called OK, 108/108 offline, 0 image bytes out.](docs/img/hybrid-flow.png)
+![Device first, cloud with a reason: Gemini Nano on the device answers and self-checks; the router escalates only for high risk, disagreement or a weak item to a light cloud model, then a stronger one. On 36 test photos, right item: 83/108 on the device alone (3 runs), 31/36 cloud only, 29/36 router. False alarms: 38/63, 1/21, 3/21. Cloud calls: 0, 36, 48.](docs/img/hybrid-flow.png)
 
 A safety walk-through app for places with no signal: basement garages, plant rooms, tunnels. The inspector adds a photo, the on-device model in Chrome fills the checklist row offline, and a router sends a photo to the cloud only when it has a reason to.
 
