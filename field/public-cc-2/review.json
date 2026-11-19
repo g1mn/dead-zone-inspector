@@ -1,0 +1,276 @@
+{
+ "by": "Claude(Opus 5.5)가 후보 전부를 400px 미리보기로 한 장씩 봄(압력계·작은 부분은 원본 근접 확대도 봄). 사람 라벨 아님, 독립 2인 라벨 없음, agy·Gemini 라벨 없음",
+ "reviewed": "2026-11-20",
+ "privacy_check": "사람 얼굴·차 번호판이 보이는 사진 없음(전 행 privacy 빈 칸)",
+ "not_fetched": [
+  {
+   "cat": "pc2-11",
+   "key": "openverse:a69ad4ac-d3f3-42eb-abbc-4215b0f232a9",
+   "reason": "내려받기 실패: 원본 주소가 JPEG를 주지 않음(candidates/rejected.json)"
+  }
+ ],
+ "dedupe": "기존 묶음과 겹침 확인: public-cc 후보 169장(candidates 70, candidates-q 99, 확정 56장 포함)과 L0 시범 10장의 key·sha256과 같은 행 없음(fetch-more --exclude). 9x8 dHash 해밍 거리 최소 11(pc2-40과 옛 q2-door-6, 눈으로 보니 다른 사진), 12 이하 1건뿐. 옛 묶음과 작성자가 같은 6장(pc2-01·02·03·06·18·31)은 촬영 장소·날짜·주제를 Commons 설명으로 대조해 같은 연작이 아님을 확인",
+ "rows": {
+  "pc2-02-1": {
+   "keep": true,
+   "item": "열어 고정한 방화문",
+   "status": "문제",
+   "privacy": [],
+   "note": "철문을 끈으로 옆 문손잡이에 묶어 열어 둠. 방화문인지는 문 모양(철제, 작은 유리창)으로 본 것이고 표지는 안 보임"
+  },
+  "pc2-03-1": {
+   "keep": false,
+   "note": "승강기 홀 자재 옆 바닥에 소화기 4대. 소화기 앞은 비어 있어 접근 막힘인지 애매(판정 근거 약함)"
+  },
+  "pc2-04-1": {
+   "keep": true,
+   "item": "배수구 막힘",
+   "status": "정상",
+   "privacy": [],
+   "note": "선형 배수 덮개, 이물 없음"
+  },
+  "pc2-05-1": {
+   "keep": true,
+   "item": "열어 고정한 방화문",
+   "status": "정상",
+   "privacy": [],
+   "note": "닫힌 문(망입 유리창), 고정물 없음"
+  },
+  "pc2-06-1": {
+   "keep": true,
+   "item": "누수 얼룩",
+   "status": "정상",
+   "privacy": [],
+   "note": "텍스 천장, 얼룩 없음"
+  },
+  "pc2-07-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "문제",
+   "privacy": [],
+   "note": "비상구 표시 아래 문 앞을 롤 카트가 막음"
+  },
+  "pc2-08-1": {
+   "keep": true,
+   "item": "비상구·유도 표시 가림·훼손",
+   "status": "정상",
+   "privacy": [],
+   "note": "점등된 피난구 유도등, 가림·깨짐 없음"
+  },
+  "pc2-09-1": {
+   "keep": true,
+   "item": "소화기 압력계 범위",
+   "status": "정상",
+   "privacy": [],
+   "note": "근접 확대에서 바늘이 녹색 칸 안. 400px 미리보기에선 압력계가 작게 보임"
+  },
+  "pc2-10-1": {
+   "keep": true,
+   "item": "비상구·유도 표시 가림·훼손",
+   "status": "문제",
+   "privacy": [],
+   "note": "EXIT 등이 고정이 풀려 기울어진 채 매달림"
+  },
+  "pc2-12-1": {
+   "keep": true,
+   "item": "소화기 압력계 범위",
+   "status": "정상",
+   "privacy": [],
+   "note": "근접 확대에서 바늘이 녹색 칸 안(녹색 칸이 좁아 경계에 가까움)"
+  },
+  "pc2-13-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "문제",
+   "privacy": [],
+   "note": "출입구 안을 냉장고가 막음. 원 제목 Emergency exit fridge, 비상구 표시는 사진에 없음"
+  },
+  "pc2-14-1": {
+   "keep": true,
+   "item": "배수구 막힘",
+   "status": "정상",
+   "privacy": [],
+   "note": "주차장 배수구, 테두리에 잎 몇 장이 있지만 구멍은 열려 있음"
+  },
+  "pc2-01-1": {
+   "keep": true,
+   "item": "배수구 막힘",
+   "status": "문제",
+   "privacy": [],
+   "note": "덮개 위와 둘레에 낙엽이 쌓임"
+  },
+  "pc2-15-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "문제",
+   "privacy": [],
+   "note": "'비상시 이곳을 깨고 옆집으로 대피, 근처에 물건을 두지 말 것' 표지가 붙은 대피 칸막이 앞에 큰 화분"
+  },
+  "pc2-16-1": {
+   "keep": true,
+   "item": "누수 얼룩",
+   "status": "문제",
+   "privacy": [],
+   "note": "텍스 천장 물 얼룩 여러 곳, 빠진 판 하나"
+  },
+  "pc2-17-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "정상",
+   "privacy": [],
+   "note": "비어 있는 긴 설비 복도"
+  },
+  "pc2-18-1": {
+   "keep": false,
+   "note": "비닐을 씌운 소화기가 받침에 있고 앞은 비어 있음. 접근 막힘으로 볼지 애매"
+  },
+  "pc2-19-1": {
+   "keep": true,
+   "item": "소화기 접근 막힘",
+   "status": "문제",
+   "privacy": [],
+   "note": "고해소 안 커튼 뒤에 반쯤 가려진 소화기, 표지 없음"
+  },
+  "pc2-20-1": {
+   "keep": true,
+   "item": "소화기 접근 막힘",
+   "status": "정상",
+   "privacy": [],
+   "note": "기둥 옆 받침 위 소화기, 앞이 비어 있음"
+  },
+  "pc2-21-1": {
+   "keep": false,
+   "note": "블록 벽 아래쪽 줄눈 틈·들뜸이 균열처럼 보여 정상 라벨이 애매"
+  },
+  "pc2-22-1": {
+   "keep": true,
+   "item": "열어 고정한 방화문",
+   "status": "정상",
+   "privacy": [],
+   "note": "계단실 방화문 두 짝이 닫혀 있음"
+  },
+  "pc2-23-1": {
+   "keep": true,
+   "item": "배수구 막힘",
+   "status": "문제",
+   "privacy": [],
+   "note": "빗물받이 위 쓰레기·나뭇가지·낙엽"
+  },
+  "pc2-24-1": {
+   "keep": false,
+   "note": "원 제목은 Cracks 이지만 균열이 보이지 않는 지하보도 흑백 사진(항목 근거 없음)"
+  },
+  "pc2-25-1": {
+   "keep": true,
+   "item": "균열",
+   "status": "문제",
+   "privacy": [],
+   "note": "벽의 큰 균열, 균열 측정 게이지가 붙어 있음"
+  },
+  "pc2-26-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "문제",
+   "privacy": [],
+   "note": "비상구 유리문 바로 밖에 야외 테이블·의자. 원 제목도 출구를 막았다고 적음"
+  },
+  "pc2-27-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "정상",
+   "privacy": [],
+   "note": "학교 복도, 통로가 비어 있음. 왼쪽 바닥 소화기는 작게 보이고 앞이 비어 있음(질의 힌트는 소화기 접근)"
+  },
+  "pc2-28-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "문제",
+   "privacy": [],
+   "note": "비상구 문 앞을 가로대가 막음. 견학 행사용 임시 차단으로 보이는 경계 사례"
+  },
+  "pc2-29-1": {
+   "keep": true,
+   "item": "누수 얼룩",
+   "status": "문제",
+   "privacy": [],
+   "note": "천장 모서리 물 얼룩과 곰팡이"
+  },
+  "pc2-30-1": {
+   "keep": true,
+   "item": "통로 적치",
+   "status": "정상",
+   "privacy": [],
+   "note": "비상구 문으로 이어지는 빈 복도(흑백, 어두움)"
+  },
+  "pc2-31-1": {
+   "keep": true,
+   "item": "누수 얼룩",
+   "status": "문제",
+   "privacy": [],
+   "note": "물에 젖어 벗겨진 천장 도장, 갈색 얼룩"
+  },
+  "pc2-32-1": {
+   "keep": true,
+   "item": "비상구·유도 표시 가림·훼손",
+   "status": "문제",
+   "privacy": [],
+   "note": "질의 힌트는 정상이었으나 근접 확대에서 왼쪽 끝 표시면이 깨져 안쪽이 드러남. 400px 미리보기에선 작게 보임"
+  },
+  "pc2-33-1": {
+   "keep": true,
+   "item": "누수 얼룩",
+   "status": "정상",
+   "privacy": [],
+   "note": "텍스 천장, 얼룩 없음"
+  },
+  "pc2-34-1": {
+   "keep": true,
+   "item": "배수구 막힘",
+   "status": "정상",
+   "privacy": [],
+   "note": "바닥 배수구, 이물 없음"
+  },
+  "pc2-35-1": {
+   "keep": true,
+   "item": "균열",
+   "status": "정상",
+   "privacy": [],
+   "note": "부조 패널 옹벽, 균열 안 보임"
+  },
+  "pc2-36-1": {
+   "keep": true,
+   "item": "열어 고정한 방화문",
+   "status": "문제",
+   "privacy": [],
+   "note": "유리창 달린 목재 방화문을 소화기로 받쳐 열어 둠. 소화기도 제자리가 아님"
+  },
+  "pc2-37-1": {
+   "keep": true,
+   "item": "균열",
+   "status": "문제",
+   "privacy": [],
+   "note": "건물 외벽 콘크리트 띠에 세로 균열 여러 줄"
+  },
+  "pc2-38-1": {
+   "keep": true,
+   "item": "비상구·유도 표시 가림·훼손",
+   "status": "정상",
+   "privacy": [],
+   "note": "점등된 EXIT 出口 유도등, 가림·깨짐 없음"
+  },
+  "pc2-39-1": {
+   "keep": true,
+   "item": "균열",
+   "status": "정상",
+   "privacy": [],
+   "note": "돌 블록 벽, 균열 안 보임"
+  },
+  "pc2-40-1": {
+   "keep": true,
+   "item": "소화기 접근 막힘",
+   "status": "정상",
+   "privacy": [],
+   "note": "표지 아래 바닥 소화기, 앞이 비어 있음"
+  }
+ }
+}

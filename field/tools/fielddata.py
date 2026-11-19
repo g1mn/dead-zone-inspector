@@ -16,6 +16,16 @@ Public CC set (fallback, user 0 min). Truth = our label (Claude looked at every 
   python3 -I field/tools/fielddata.py split --dir field/public-cc
   python3 -I field/tools/fielddata.py check --dir field/public-cc --repo . --criteria field/criteria.md
 
+Second public set public-cc-2 (11-20): sealed test-only set, no calibration half.
+  python3 -I field/tools/fielddata.py fetch-more --queries field/tools/public-queries-2.json \
+      --out field/public-cc-2/candidates --curl --ua "FieldPhotoSetBuilder/0.2 (public CC test photo set)" \
+      --exclude field/public-cc/candidates/manifest.json field/public-cc/candidates-q/manifest.json spike/l0/images/public-cc/manifest.json
+      (--curl: upload.wikimedia.org answers 429 to HTTP/1.1, so image files come through curl over HTTP/2)
+  Claude looks at every candidate and writes field/public-cc-2/review.json (same format as above)
+  python3 -I field/tools/fielddata.py finalize-public --dir field/public-cc-2 --risk field/risk-map.json --candidates candidates
+  python3 -I field/tools/fielddata.py split --dir field/public-cc-2 --all-test   (writes sealed.test_sha256 to manifest.json)
+  python3 -I field/tools/fielddata.py check --dir field/public-cc-2 --repo . --criteria field/criteria.md
+
 Real photos (truth = card row, i.e. the photographer's intent). Dataset dir = field/.
   python3 -I field/tools/fielddata.py ingest --raw field/photos/raw --out field/photos/clean --manifest field/manifest.json
   Claude looks at field/photos/clean and writes field/markers.json (format below)
@@ -320,10 +330,41 @@ def load_fetcher(path):
     return mod
 
 
+def curl_download(fc):
+    """fetch-cc.py download() with curl (HTTP/2) instead of urllib. 11-20: upload.wikimedia.org answered
+    429 to every HTTP/1.1 request from this address (urllib, curl --http1.1) and 200 to curl over HTTP/2.
+    Same contract: size cap, JPEG magic check, returns (bytes, sha256)."""
+    def download(url, dest, pace, max_bytes):
+        pace.wait("download")
+        tmp = dest + ".part"
+        try:
+            subprocess.run(["curl", "-sS", "-f", "-L", "--http2", "--retry", "3", "--retry-delay", "10",
+                            "--max-time", "180", "--max-filesize", str(max_bytes), "-A", fc.UA, "-o", tmp, url],
+                           check=True, capture_output=True, text=True)
+            with open(tmp, "rb") as f:
+                data = f.read()
+            if len(data) > max_bytes:
+                raise ValueError("too big >%d" % max_bytes)
+            if data[:3] != b"\xff\xd8\xff":
+                raise ValueError("not a JPEG")
+            os.replace(tmp, dest)
+        except subprocess.CalledProcessError as ex:
+            raise RuntimeError("curl exit %d: %s" % (ex.returncode, (ex.stderr or "").strip()[:200]))
+        finally:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+        return len(data), hashlib.sha256(data).hexdigest()
+    return download
+
+
 def cmd_fetch_more(a):
     """Targeted queries (field/tools/public-queries.json) through fetch-cc.py's search and download.
     Writes fetch-cc style rows to OUT/manifest.json; --reject drops keys and refills on the next run."""
     fc = load_fetcher(a.fetcher)
+    if getattr(a, "ua", ""):
+        fc.UA = a.ua
+    if getattr(a, "curl", False):
+        fc.download = curl_download(fc)
     qs = read_json(a.queries)
     out = os.path.abspath(a.out)
     os.makedirs(out, exist_ok=True)
@@ -351,7 +392,12 @@ def cmd_fetch_more(a):
             if need <= 0:
                 break
             try:
-                cands = fc.commons_search(q, a.width, pace) if prov == "commons" else fc.openverse_search(q, pace)
+                if prov == "pick":  # q = one key (commons:PAGEID or openverse:UUID) picked by eye
+                    cands = fc.resolve_picks([(q, "")], a.width, pace)
+                elif prov == "commons":
+                    cands = fc.commons_search(q, a.width, pace)
+                else:
+                    cands = fc.openverse_search(q, pace)
             except Exception as ex:  # noqa: BLE001
                 print("  %s %s '%s' search failed: %s" % (g["cat"], prov, q, ex), file=sys.stderr)
                 continue
@@ -469,20 +515,21 @@ def cmd_finalize_public(a):
         if f.endswith(".jpg") and f not in keep_files:
             os.remove(os.path.join(img_dir, f))
     gen = now_kst()
+    ds = getattr(a, "dataset", "") or os.path.basename(d)
     write_json(os.path.join(d, "manifest.json"), {
-        "dataset": "public-cc", "generated": gen,
+        "dataset": ds, "generated": gen,
         "note": "공개 CC 예비 묶음. 이미지 파일은 git에 넣지 않는다(images/, candidates/ 무시). "
                 "라이선스 cc0·pdm·by·by-sa만, NC·ND 제외. 최대 %dpx JPEG로 다시 인코딩했고 EXIF·XMP를 지웠다. "
                 "by·by-sa는 다시 쓸 때 작성자·라이선스·출처 표기가 필요하다(행마다 원문)" % a.max_px,
         "fetcher": "spike/l0/fetch-cc.py (Wikimedia Commons API, Openverse API, 키 없음)",
         "rows": manifest})
     write_json(os.path.join(d, "labels.json"), {
-        "dataset": "public-cc", "generated": gen,
+        "dataset": ds, "generated": gen,
         "truth": "우리 라벨. Claude가 이미지를 한 장씩 보고 붙였다. 실촬영 묶음의 정답(카드 줄 = 촬영자 의도)과 다르고 독립 2인 라벨이 없다",
         "risk_basis": os.path.relpath(os.path.abspath(a.risk), os.path.dirname(d)),
         "items": list(ITEMS) + [NORMAL], "rows": labels})
     write_json(os.path.join(d, "label-edits.json"), {
-        "dataset": "public-cc", "generated": gen,
+        "dataset": ds, "generated": gen,
         "note": "질의 범주(fetch-cc.py가 붙인 기본 라벨)와 Claude 육안 라벨이 다른 행. labels.json은 Claude 라벨",
         "dropped": dropped, "rows": edits})
     print("kept %d of %d candidates, label edits %d, dropped %d" % (
@@ -685,6 +732,8 @@ def cmd_split(a):
     for r in rows:
         groups.setdefault(r["item"], []).append(r)
     cal, test, per = [], [], {}
+    if getattr(a, "all_test", False):
+        return split_all_test(a, d, lab, rows, walk, groups)
     for item in sorted(groups):
         g = sorted(groups[item], key=lambda r: r["id"])
         rng.shuffle(g)
@@ -720,6 +769,35 @@ def cmd_split(a):
         "per_item": per, "calibration": cal, "test": test, "walk": walk})
     print("calibration %d, test %d, walk %d%s" % (len(cal), len(test), len(walk),
                                                   "" if len(test) >= 30 else "  표본 부족"))
+
+
+def split_all_test(a, d, lab, rows, walk, groups):
+    """Every labelled photo goes to the test half (a held-out set measured only after rules are fixed).
+    The sorted id list hash goes to split.json and to manifest.json (sealed block)."""
+    test = sorted(r["id"] for r in rows)
+    digest = hashlib.sha256("\n".join(test).encode()).hexdigest()
+    per = {}
+    for item in sorted(groups):
+        g = groups[item]
+        prob = sum(1 for r in g if r["status"] == "문제")
+        per[item] = {"n": len(g), "calibration": 0, "test": len(g), "problem": prob,
+                     "calibration_problem": 0, "test_problem": prob}
+    gen = now_kst()
+    rule = "보정 반 없음(--all-test). 라벨이 붙은 사진 전부가 시험 반이다"
+    sealed = ("시험 반 전용 묶음. 라우터 규칙·임계는 이 묶음을 보지 않고 정한 뒤에만 이 묶음으로 잰다. "
+              "test_sha256(id를 정렬해 줄바꿈으로 이은 문자열의 sha256)로 목록이 바뀌지 않았는지 확인한다")
+    write_json(os.path.join(d, "split.json"), {
+        "dataset": lab.get("dataset"), "generated": gen, "seed": None, "rule": rule, "sealed": sealed,
+        "test_sha256": digest,
+        "counts": {"calibration": 0, "test": len(test), "walk": len(walk), "test_min": 30,
+                   "sample_note": "" if len(test) >= 30 else "표본 부족(시험 반 %d장, 목표 30)" % len(test)},
+        "per_item": per, "calibration": [], "test": test, "walk": walk})
+    man_path = os.path.join(d, "manifest.json")
+    man = read_json(man_path)
+    man["sealed"] = {"at": gen, "split": "split.json", "rule": rule, "test": len(test), "test_sha256": digest,
+                     "how": "sha256 of sorted ids joined by \\n"}
+    write_json(man_path, man)
+    print("calibration 0, test %d, walk %d, test_sha256 %s" % (len(test), len(walk), digest))
 
 
 # ---------------------------------------------------------------- check
@@ -799,9 +877,14 @@ def run_check(d, images="images", repo=None, criteria=None):
         res["fail"].append("label-edits.json 없음")
     else:
         res["label_edits_rows"] = len(read_json(os.path.join(d, "label-edits.json"))["rows"])
+    sealed = man.get("sealed")
+    if sealed and sealed.get("test_sha256") != spl.get("test_sha256"):
+        res["fail"].append("manifest sealed.test_sha256 이 split.json 과 다름")
     if repo:
+        rel = os.path.relpath(d, os.path.abspath(repo))
         out = subprocess.run(["git", "-C", repo, "ls-files", "field/photos", "field/public-cc/images",
-                              "field/public-cc/candidates"], capture_output=True, text=True).stdout.strip()
+                              "field/public-cc/candidates", rel + "/" + images, rel + "/candidates",
+                              rel + "/candidates-q"], capture_output=True, text=True).stdout.strip()
         res["git_tracked_photos"] = out.splitlines()
         if out:
             res["fail"].append("git이 사진을 추적함")
@@ -980,11 +1063,14 @@ def main():
     p.add_argument("--reason", default="Claude 육안: 항목과 무관하거나 판정 근거가 안 보임")
     p.add_argument("--width", type=int, default=1600)
     p.add_argument("--max-mb", type=float, default=8.0)
+    p.add_argument("--ua", default="", help="User-Agent for API calls and downloads (default: the fetcher's)")
+    p.add_argument("--curl", action="store_true", help="download image files with curl over HTTP/2 (upload.wikimedia.org 429s HTTP/1.1)")
     p = sp.add_parser("finalize-public")
     p.add_argument("--dir", required=True)
     p.add_argument("--risk", required=True)
     p.add_argument("--candidates", default="candidates,candidates-q", help="comma list of candidate dirs")
     p.add_argument("--max-px", type=int, default=1024)
+    p.add_argument("--dataset", default="", help="dataset name (default: the dir name)")
     p = sp.add_parser("ingest")
     p.add_argument("--raw", required=True)
     p.add_argument("--out", required=True)
@@ -996,6 +1082,7 @@ def main():
     p = sp.add_parser("split")
     p.add_argument("--dir", required=True)
     p.add_argument("--seed", type=int, default=20261110)
+    p.add_argument("--all-test", action="store_true", help="no calibration half: every photo is test (sealed held-out set)")
     p = sp.add_parser("check")
     p.add_argument("--dir", required=True)
     p.add_argument("--images", default="images")

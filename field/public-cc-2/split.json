@@ -1,0 +1,120 @@
+{
+ "dataset": "public-cc-2",
+ "generated": "2026-11-20 05:48:18 KST",
+ "seed": null,
+ "rule": "보정 반 없음(--all-test). 라벨이 붙은 사진 전부가 시험 반이다",
+ "sealed": "시험 반 전용 묶음. 라우터 규칙·임계는 이 묶음을 보지 않고 정한 뒤에만 이 묶음으로 잰다. test_sha256(id를 정렬해 줄바꿈으로 이은 문자열의 sha256)로 목록이 바뀌지 않았는지 확인한다",
+ "test_sha256": "6a27d028c698bc55826961384c786c936bffb4b0272976b2577adde30e014547",
+ "counts": {
+  "calibration": 0,
+  "test": 35,
+  "walk": 0,
+  "test_min": 30,
+  "sample_note": ""
+ },
+ "per_item": {
+  "균열": {
+   "n": 4,
+   "calibration": 0,
+   "test": 4,
+   "problem": 2,
+   "calibration_problem": 0,
+   "test_problem": 2
+  },
+  "누수 얼룩": {
+   "n": 5,
+   "calibration": 0,
+   "test": 5,
+   "problem": 3,
+   "calibration_problem": 0,
+   "test_problem": 3
+  },
+  "배수구 막힘": {
+   "n": 5,
+   "calibration": 0,
+   "test": 5,
+   "problem": 2,
+   "calibration_problem": 0,
+   "test_problem": 2
+  },
+  "비상구·유도 표시 가림·훼손": {
+   "n": 4,
+   "calibration": 0,
+   "test": 4,
+   "problem": 2,
+   "calibration_problem": 0,
+   "test_problem": 2
+  },
+  "소화기 압력계 범위": {
+   "n": 2,
+   "calibration": 0,
+   "test": 2,
+   "problem": 0,
+   "calibration_problem": 0,
+   "test_problem": 0
+  },
+  "소화기 접근 막힘": {
+   "n": 3,
+   "calibration": 0,
+   "test": 3,
+   "problem": 1,
+   "calibration_problem": 0,
+   "test_problem": 1
+  },
+  "열어 고정한 방화문": {
+   "n": 4,
+   "calibration": 0,
+   "test": 4,
+   "problem": 2,
+   "calibration_problem": 0,
+   "test_problem": 2
+  },
+  "통로 적치": {
+   "n": 8,
+   "calibration": 0,
+   "test": 8,
+   "problem": 5,
+   "calibration_problem": 0,
+   "test_problem": 5
+  }
+ },
+ "calibration": [],
+ "test": [
+  "pc2-01-1",
+  "pc2-02-1",
+  "pc2-04-1",
+  "pc2-05-1",
+  "pc2-06-1",
+  "pc2-07-1",
+  "pc2-08-1",
+  "pc2-09-1",
+  "pc2-10-1",
+  "pc2-12-1",
+  "pc2-13-1",
+  "pc2-14-1",
+  "pc2-15-1",
+  "pc2-16-1",
+  "pc2-17-1",
+  "pc2-19-1",
+  "pc2-20-1",
+  "pc2-22-1",
+  "pc2-23-1",
+  "pc2-25-1",
+  "pc2-26-1",
+  "pc2-27-1",
+  "pc2-28-1",
+  "pc2-29-1",
+  "pc2-30-1",
+  "pc2-31-1",
+  "pc2-32-1",
+  "pc2-33-1",
+  "pc2-34-1",
+  "pc2-35-1",
+  "pc2-36-1",
+  "pc2-37-1",
+  "pc2-38-1",
+  "pc2-39-1",
+  "pc2-40-1"
+ ],
+ "walk": []
+}

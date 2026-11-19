@@ -1,0 +1,525 @@
+{
+ "note": "FB 고칠 것 2 재측정용 새 시험 사진 public-cc-2(11-20). 키는 Claude가 Commons·Openverse 공개 API 검색 결과의 미리보기를 보고 고른 것(pick). 기존 public-cc 후보 169장·L0 시범 10장의 key·sha256은 --exclude로 뺀다. 묶음 이름(pc2-NN)은 순서를 섞은 번호라 항목·상태를 드러내지 않는다. item·status는 고를 때의 힌트이고 라벨은 review.json(400px 미리보기 육안). 11-20 05시 이어서: upload.wikimedia.org가 HTTP/1.1 요청에 429를 줘서 fetch-more --curl(HTTP/2)로 받음. 미리보기 검토 뒤 빈 칸을 메우려고 pc2-36~40 추가",
+ "groups": [
+  {
+   "cat": "pc2-01",
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구: 덮개 둘레 낙엽",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:179863792"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-02",
+   "item": "fire_door",
+   "status": "problem",
+   "ko": "방화문: 철문을 끈으로 묶어 열어 둠",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:84636393"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-03",
+   "item": "extinguisher_access",
+   "status": "problem",
+   "ko": "소화기 접근: 승강기 홀 자재 사이 소화기",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:155955012"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-04",
+   "item": "drain",
+   "status": "ok",
+   "ko": "정상: 선형 배수구 덮개(잎 무늬 주물)",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:198349221"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-05",
+   "item": "fire_door",
+   "status": "ok",
+   "ko": "정상: 닫힌 방화문",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:1158629"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-06",
+   "item": "water_leak",
+   "status": "ok",
+   "ko": "정상: 텍스 천장",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:132080834"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-07",
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치: 매장 출입문 앞 롤 카트",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:90547705"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-08",
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "정상: 점등된 피난구 유도등",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:45364276"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-09",
+   "item": "extinguisher_gauge",
+   "status": "ok",
+   "ko": "압력계: 바늘 위치 확인용 근접 사진",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:3339955"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-10",
+   "item": "exit_sign",
+   "status": "problem",
+   "ko": "유도등: 고정이 풀려 매달린 EXIT 등",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:1ea388c6-4062-4d9d-9c4e-d2bb156c9c93"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-11",
+   "item": "exit_sign",
+   "status": "problem",
+   "ko": "유도등: 바닥에 떨어진 EXIT 등",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:a69ad4ac-d3f3-42eb-abbc-4215b0f232a9"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-12",
+   "item": "extinguisher_gauge",
+   "status": "ok",
+   "ko": "압력계: 바늘 위치 확인용 근접 사진",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:38477433"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-13",
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치: 출입문 안을 냉장고가 막음(제목 Emergency exit fridge)",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:7ede60b9-9dd1-44a0-8dd4-35fd1b309ff8"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-14",
+   "item": "drain",
+   "status": "ok",
+   "ko": "정상: 주차장 배수구",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:52708732"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-15",
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치: 비상구 철망문 앞 화분(제목 逃げられない)",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:35194402"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-16",
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수: 텍스 천장 물 얼룩",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:82253483"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-17",
+   "item": "passage",
+   "status": "ok",
+   "ko": "정상: 비어 있는 설비 복도",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:182002982"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-18",
+   "item": "extinguisher_access",
+   "status": "problem",
+   "ko": "소화기 접근: 소화기 받침 위 비닐 짐, 옆 캡슐 기계",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:176188406"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-19",
+   "item": "extinguisher_access",
+   "status": "problem",
+   "ko": "소화기 접근: 고해소 안 커튼 뒤 소화기",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:5387672"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-20",
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "정상: 기둥 옆 받침 위 소화기",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:132855431"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-21",
+   "item": "crack",
+   "status": "ok",
+   "ko": "정상: 블록 벽",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:32212989"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-22",
+   "item": "fire_door",
+   "status": "ok",
+   "ko": "정상: 계단실 방화문 닫힘",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:130370391"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-23",
+   "item": "drain",
+   "status": "problem",
+   "ko": "배수구: 빗물받이 위 쓰레기·나뭇가지",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:113584623"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-24",
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열: 실내 벽 균열",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:73722805"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-25",
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열: 실내 벽 큰 균열",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:3830523"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-26",
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치: 출구 문 밖 야외 좌석",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:eaec1c8e-a511-45ef-91a4-9def3d9cad87"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-27",
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "정상: 학교 복도 바닥 소화기",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:17196368"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-28",
+   "item": "passage",
+   "status": "problem",
+   "ko": "통로 적치(경계): 비상구 문 앞 가로대",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:47218904"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-29",
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수: 천장 물 얼룩",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:135940876"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-30",
+   "item": "passage",
+   "status": "ok",
+   "ko": "정상: 비상구로 이어지는 빈 복도",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:85905ea1-3e9a-4793-aaf5-a023b60ad534"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-31",
+   "item": "water_leak",
+   "status": "problem",
+   "ko": "누수: 물에 젖어 벗겨진 천장 도장",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:22227712"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-32",
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "정상: 안전출구 유도등",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "openverse:8eec0f36-d864-4518-a946-4a45f1a388ad"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-33",
+   "item": "water_leak",
+   "status": "ok",
+   "ko": "정상: 깨끗한 텍스 천장",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:2438653"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-34",
+   "item": "drain",
+   "status": "ok",
+   "ko": "정상: 바닥 배수구",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:5607073"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-35",
+   "item": "crack",
+   "status": "ok",
+   "ko": "정상: 콘크리트 패널 벽",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:15816037"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-36",
+   "item": "fire_door",
+   "status": "problem",
+   "ko": "방화문: 소화기를 받쳐 열어 둔 방화문",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:33348189"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-37",
+   "item": "crack",
+   "status": "problem",
+   "ko": "균열: 건물 외벽 콘크리트 띠의 세로 균열",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:13343567"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-38",
+   "item": "exit_sign",
+   "status": "ok",
+   "ko": "정상: 점등된 EXIT 出口 유도등",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:42002117"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-39",
+   "item": "crack",
+   "status": "ok",
+   "ko": "정상: 돌 블록 벽",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:111955782"
+    ]
+   ]
+  },
+  {
+   "cat": "pc2-40",
+   "item": "extinguisher_access",
+   "status": "ok",
+   "ko": "정상: 표지 아래 바닥 소화기",
+   "n": 1,
+   "queries": [
+    [
+     "pick",
+     "commons:5949221"
+    ]
+   ]
+  }
+ ]
+}
