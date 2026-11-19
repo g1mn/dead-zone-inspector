@@ -63,6 +63,7 @@ reasons 비었으면 final = D, finalFrom device, offlineComplete true, step rea
    C 오류(429 포함) -> final = D(잠정), pending needs_network, 다음 online 이벤트나 '다시' 버튼 때 승급만 다시
    C 와 D 가 항목·nr 같음 -> final = C, finalFrom cloud
    다름 -> S = cloud_strong(같은 입력 꼴), reason second_opinion_split. S 성공이면 final = S, 실패면 final = C
+      (11-20) S 실패이고 D 가 high '문제', C 가 '정상'이면 final = D, humanCheck 'strong_failed_kept_device'. spec/fb-router-fix-1120.md
 ```
 
 - 지시문 b 는 '기기에 남기려는 사진'에만 묻는다. 고위험이거나 믿기 어려운 항목이면 어차피 올라가니 b 를 건너뛰어 기기 시간을 아낀다. 발표 문장: "The second on-device opinion is asked only when the first one wants to keep the photo local."

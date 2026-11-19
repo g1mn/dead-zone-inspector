@@ -4,7 +4,8 @@
 //   2 high_risk: 위험도가 high 다(항목에서 정한 위험도)
 //   3 low_item_accuracy: 보정 반에서 그 항목의 기기 정확도가 기준 미달(thresholds.json, 보정 반 사진 id 근거)
 // 사람·번호판이 의심되면 사진 대신 기기가 쓴 글 설명만 올린다(privacy_text_only). 감지 정확도는 재지 않았다.
-// 클라우드 가벼운 모델과 기기가 다르면 강한 모델에 한 번 더 묻는다(second_opinion_split).
+// 클라우드 가벼운 모델과 기기가 다르면 강한 모델에 한 번 더 묻는다(second_opinion_split). 강한 모델이 답하지 않으면 가벼운 모델 판정,
+// 단 기기가 고위험 '문제'이고 가벼운 모델이 '정상'이면 기기 판정을 남기고 humanCheck 표시(11-20, keepDeviceOnStrongFail).
 // 위험도는 모델 원문을 쓰지 않고 항목에서 정한다(problem 이면 risk_map[item], ok 면 none). 원문은 RouteStep.raw 에 남는다.
 import type {
   BackendStatus, InferenceBackend, InferenceRequest, InferenceResponse, ItemCode, PhotoInput, PromptId, Risk,
@@ -58,6 +59,15 @@ export function normalize(v: Verdict, riskMap: Record<ItemCode, Risk>): Verdict 
 export function escalateItem(th: Thresholds, item: ItemCode): boolean {
   const e = th.items?.[item]?.escalate;
   return typeof e === 'boolean' ? e : true;
+}
+
+/**
+ * 11-20 보수적 판정(spec/fb-router-fix-1120.md, 보정 반 20장만 보고 정함). 가벼운 모델(c)과 기기(d)가 갈려 부른 강한 모델이
+ * 판정을 못 냈을 때(503·시간 초과·500·429·형식 오류), d 가 고위험 '문제'이고 c 가 '정상'이면 d 를 남긴다. 그 밖에는 c.
+ * d·c 는 normalize 를 거친 값이라 위험도는 항목에서 나온다.
+ */
+export function keepDeviceOnStrongFail(d: Verdict, c: Verdict): boolean {
+  return d.status === 'problem' && d.risk === 'high' && c.status === 'ok';
 }
 
 const usable = (r: InferenceResponse): r is InferenceResponse & { verdict: Verdict } => r.verdict !== null && !r.error;
@@ -164,7 +174,9 @@ export function createSelfCheckRouter(cfg: SelfCheckConfig): SelfCheckRouter {
     const cn = norm(c.verdict);
     if (cn.item === d.item && cn.risk === d.risk) return t.result(cn, 'cloud', 'none', false);
     const s = await t.call('cloud_strong', prompt, 'second_opinion_split', all, input);
-    return t.result(usable(s) ? norm(s.verdict) : cn, 'cloud', 'none', false);
+    if (usable(s)) return t.result(norm(s.verdict), 'cloud', 'none', false);
+    if (keepDeviceOnStrongFail(d, cn)) return { ...t.result(d, 'device', 'none', false), humanCheck: 'strong_failed_kept_device' };
+    return t.result(cn, 'cloud', 'none', false);
   }
 
   async function judge(photo: PhotoInput, backend: InferenceBackend, opts: RouterOptions): Promise<RoutedResult> {

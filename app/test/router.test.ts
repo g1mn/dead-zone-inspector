@@ -1,7 +1,7 @@
 // FB09 승급 라우터 self_check 시험(spec/fb09-plan.md 1.6 표). 가짜 백엔드, 고정 입력, 임계는 시험 안에서 만든 객체.
 import { describe, expect, it } from 'vitest';
 import type { ItemCode, RouterOptions } from '../src/inference/types';
-import { createSelfCheckRouter, DEFAULT_RISK, escalateItem, type Thresholds } from '../src/router/self_check';
+import { createSelfCheckRouter, DEFAULT_RISK, escalateItem, keepDeviceOnStrongFail, type Thresholds } from '../src/router/self_check';
 import shipped from '../src/router/thresholds.json';
 import { FakeBackend, fakePhoto, type Ans } from './helpers/fake-backend';
 
@@ -160,6 +160,8 @@ describe('self_check: 클라우드 단계', () => {
     const r = await router().judge(fakePhoto(), be, ON);
     expect(r.final?.item).toBe('crack');
     expect(r.pending).toBe('none');
+    expect(r.finalFrom).toBe('cloud');
+    expect(r.humanCheck).toBeUndefined(); // 가벼운 모델도 '문제'라 기기 판정을 남길 이유가 없다
   });
 
   it('9 클라우드가 기기와 같으면 클라우드 판정으로 확정', async () => {
@@ -203,6 +205,136 @@ describe('self_check: 클라우드 단계', () => {
     expect(r.pending).toBe('needs_network');
     expect(r.cloudCalls).toBe(1);
     expect(r.bytesOutImage).toBe(500);
+  });
+});
+
+// 11-20 보수적 판정(spec/fb-router-fix-1120.md): 강한 모델이 답하지 않으면 기기의 고위험 '문제'를 남기고 사람 확인 표시
+describe('self_check: 강한 모델 실패(11-20)', () => {
+  const S_FAILS: Array<[string, Ans]> = [
+    ['503', { error: 'FirebaseError: [503 Service Unavailable] The model is overloaded' }],
+    ['시간 초과', { error: 'AbortError: cloud request timed out' }],
+    ['500', { error: 'FirebaseError: [500 Internal Server Error]' }],
+    ['429', { error: '429 RESOURCE_EXHAUSTED' }],
+    ['던짐', { throws: 'network down' }],
+    ['형식 오류', { raw: 'not json' }],
+  ];
+
+  for (const [name, fail] of S_FAILS) {
+    it(`21 ${name}: 기기 passage 문제(high), 가벼운 모델 정상 -> 기기 판정 유지, 사람 확인`, async () => {
+      const be = new FakeBackend({
+        'device:a': { item: 'passage', status: 'problem' }, 'device:privacy': NO_PRIV,
+        'cloud_light:a': { item: 'passage', status: 'ok' }, 'cloud_strong:a': fail,
+      });
+      const r = await router().judge(fakePhoto('p21', 400), be, ON);
+      expect(r.final).toMatchObject({ item: 'passage', status: 'problem', risk: 'high' });
+      expect(r.finalFrom).toBe('device');
+      expect(r.humanCheck).toBe('strong_failed_kept_device');
+      expect(r.pending).toBe('none');
+      expect(r.offlineComplete).toBe(false);
+      // 던짐은 Trail 이 ranOn none·0바이트로 적는다(응답이 없어 나간 것을 셀 수 없음). 나머지는 가벼운 모델·강한 모델에 같은 사진
+      const thrown = 'throws' in fail;
+      expect(r.cloudCalls).toBe(thrown ? 1 : 2);
+      expect(r.bytesOutImage).toBe(thrown ? 400 : 800);
+      expect(r.steps.map((x) => `${x.target}:${x.reason}`)).toEqual([
+        'device:device_first', 'device:high_risk', 'cloud_light:high_risk', 'cloud_strong:second_opinion_split',
+      ]);
+      expect(r.steps[3].verdict).toBeNull();
+    });
+  }
+
+  it('22 항목이 달라도 같은 규칙: 기기 fire_door 문제, 가벼운 모델 exit_sign 정상 -> 기기 fire_door', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'fire_door', status: 'problem' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { item: 'exit_sign', status: 'ok' }, 'cloud_strong:a': { error: '503' },
+    });
+    const r = await router().judge(fakePhoto(), be, ON);
+    expect(r.final).toMatchObject({ item: 'fire_door', status: 'problem', risk: 'high' });
+    expect(r.humanCheck).toBe('strong_failed_kept_device');
+  });
+
+  it('23 기기 문제가 고위험이 아니면(drain medium) 가벼운 모델 정상 판정', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'drain', status: 'problem' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { item: 'drain', status: 'ok' }, 'cloud_strong:a': { error: '503' },
+    });
+    const r = await router(th(['drain'])).judge(fakePhoto(), be, ON);
+    expect(r.final).toMatchObject({ item: 'drain', status: 'ok', risk: 'none' });
+    expect(r.finalFrom).toBe('cloud');
+    expect(r.humanCheck).toBeUndefined();
+  });
+
+  it('24 기기 정상, 가벼운 모델 문제 -> 가벼운 모델 판정(이미 문제라 바꾸지 않음)', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'exit_sign', status: 'ok' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { item: 'exit_sign', status: 'problem' }, 'cloud_strong:a': { error: '503' },
+    });
+    const r = await router(th(['exit_sign'])).judge(fakePhoto(), be, ON);
+    expect(r.final).toMatchObject({ item: 'exit_sign', status: 'problem', risk: 'high' });
+    expect(r.finalFrom).toBe('cloud');
+    expect(r.humanCheck).toBeUndefined();
+  });
+
+  it('25 강한 모델이 답하면 규칙은 안 걸린다: 강한 모델 정상이면 정상', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'passage', status: 'problem' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { item: 'passage', status: 'ok' }, 'cloud_strong:a': { item: 'passage', status: 'ok' },
+    });
+    const r = await router().judge(fakePhoto(), be, ON);
+    expect(r.final).toMatchObject({ item: 'passage', status: 'ok' });
+    expect(r.finalFrom).toBe('cloud');
+    expect(r.humanCheck).toBeUndefined();
+  });
+
+  it('26 글 설명 승급(text_only)에서도 같은 규칙, 사진 0바이트', async () => {
+    const note = 'Boxes stacked in front of the exit next to a parked car';
+    const be = new FakeBackend({
+      'device:a': { item: 'passage', status: 'problem', note },
+      'cloud_light:text_only': { item: 'passage', status: 'ok' }, 'cloud_strong:text_only': { error: '503' },
+    });
+    const r = await router().judge(fakePhoto(), be, ON);
+    expect(r.final).toMatchObject({ item: 'passage', status: 'problem' });
+    expect(r.humanCheck).toBe('strong_failed_kept_device');
+    expect(r.bytesOutImage).toBe(0);
+    expect(r.steps.filter((x) => x.ranOn === 'cloud').map((x) => x.prompt)).toEqual(['text_only', 'text_only']);
+  });
+
+  it('27 오프라인 대기 뒤 resume 에서도 같은 규칙, 기기 단계는 다시 안 돌림', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'extinguisher_access', status: 'problem' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { item: 'extinguisher_access', status: 'ok' }, 'cloud_strong:a': { error: 'AbortError: cloud request timed out' },
+    });
+    const rt = router();
+    const p = fakePhoto();
+    const first = await rt.judge(p, be, { ...ON, online: false });
+    expect(first.humanCheck).toBeUndefined();
+    const done = await rt.resume(first, p, be, ON);
+    expect(be.count('device', 'a')).toBe(1);
+    expect(done.final).toMatchObject({ item: 'extinguisher_access', status: 'problem', risk: 'high' });
+    expect(done.finalFrom).toBe('device');
+    expect(done.humanCheck).toBe('strong_failed_kept_device');
+    expect(done.pending).toBe('none');
+    expect(await rt.resume(done, p, be, ON)).toBe(done);
+  });
+
+  it('28 가벼운 모델이 실패하면 지금처럼 기기 잠정·대기(규칙과 무관)', async () => {
+    const be = new FakeBackend({
+      'device:a': { item: 'passage', status: 'problem' }, 'device:privacy': NO_PRIV,
+      'cloud_light:a': { error: '503' },
+    });
+    const r = await router().judge(fakePhoto(), be, ON);
+    expect(r.pending).toBe('needs_network');
+    expect(r.humanCheck).toBeUndefined();
+    expect(be.count('cloud_strong')).toBe(0);
+  });
+
+  it('29 keepDeviceOnStrongFail 표: 기기 고위험 문제이고 가벼운 모델 정상일 때만', () => {
+    const v = (item: ItemCode, status: 'ok' | 'problem', risk: 'high' | 'medium' | 'low' | 'none') => ({ item, status, risk, note: '' });
+    expect(keepDeviceOnStrongFail(v('passage', 'problem', 'high'), v('passage', 'ok', 'none'))).toBe(true);
+    expect(keepDeviceOnStrongFail(v('passage', 'problem', 'high'), v('crack', 'ok', 'none'))).toBe(true);
+    expect(keepDeviceOnStrongFail(v('passage', 'problem', 'high'), v('crack', 'problem', 'medium'))).toBe(false);
+    expect(keepDeviceOnStrongFail(v('drain', 'problem', 'medium'), v('drain', 'ok', 'none'))).toBe(false);
+    expect(keepDeviceOnStrongFail(v('water_leak', 'problem', 'low'), v('water_leak', 'ok', 'none'))).toBe(false);
+    expect(keepDeviceOnStrongFail(v('passage', 'ok', 'none'), v('passage', 'ok', 'none'))).toBe(false);
   });
 });
 

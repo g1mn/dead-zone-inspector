@@ -60,6 +60,7 @@ export function mountDemo(root: HTMLElement, deps: DemoPageDeps, t: Translate): 
         el('span', `badge ran-${r.finalFrom}`, deps.recorded ? t('ranOn.replay') : t(`ranOn.${r.finalFrom}`)),
       );
       if (r.pending !== 'none') head.append(el('span', 'badge provisional', t('badge.provisional')));
+      if (r.humanCheck) head.append(el('span', 'badge human-check', t('inspect.human')));
       const note = el('p', 'demo-note', f.note);
       note.lang = 'en';
       const steps = el('ul', 'demo-steps');

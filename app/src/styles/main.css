@@ -79,6 +79,7 @@ button:disabled { opacity: 0.6; cursor: default; }
 .badge.ran-cloud { border-color: var(--accent); }
 .badge.ran-replay { border-style: dashed; }
 .badge.provisional { border-color: var(--warn); color: var(--warn); }
+.badge.human-check { border-color: var(--risk-high); color: var(--risk-high); }
 .badge.privacy { border-color: var(--risk-medium); }
 
 .banners { margin: 12px 0; }

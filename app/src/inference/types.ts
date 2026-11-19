@@ -93,6 +93,7 @@ export interface RoutedResult {
   bytesOutImage: number;              // steps 합
   bytesOutText: number;               // steps 합
   offlineComplete: boolean;           // 클라우드 없이 final 이 나왔다
+  humanCheck?: 'strong_failed_kept_device'; // 11-20: 강한 모델 무응답으로 기기의 고위험 '문제' 판정을 남겼다. 화면은 '사람 확인' 배지(spec/fb-router-fix-1120.md)
 }
 
 export interface RouterOptions { mode: 'hybrid' | 'device_only' | 'cloud_only'; online: boolean; cloudEnabled: boolean }

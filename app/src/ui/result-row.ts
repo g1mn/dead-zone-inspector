@@ -28,6 +28,7 @@ export function resultRow(r: RoutedResult | null, o: RowOpts): HTMLElement {
     if (o.recorded) badges.push(h('span', { class: 'badge ran-replay' }, t('ranOn.replay')));
     badges.push(h('span', { class: `badge ran-${r.finalFrom}` }, t(`ranOn.${r.finalFrom}`)));
     if (r.pending !== 'none' && f) badges.push(h('span', { class: 'badge provisional' }, t('badge.provisional')));
+    if (r.humanCheck && f) badges.push(h('span', { class: 'badge human-check' }, t('inspect.human')));
     if (r.steps.some((s) => s.reason === 'privacy_text_only' || s.reasons?.includes('privacy_text_only'))) badges.push(h('span', { class: 'badge privacy' }, t('privacy.textOnly')));
   }
   const main = h('div', { class: 'row-main' },
