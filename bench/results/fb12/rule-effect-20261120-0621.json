@@ -1,0 +1,369 @@
+{
+ "schema": "fb12-rule-effect/1",
+ "spec": "spec/fb-router-fix-1120.md 5절(sha256 3bd411aeee6f01310b7768761d40e3ddef9c98d95b62d63eae11409f6d39fc39)",
+ "inputs": {
+  "router": {
+   "path": "bench/results/fb12/router-test-r1-20261120-0621.json",
+   "sha256": "b728143850422e12bc95311406ea1991e98d0ed9940ea59f85bccc14ea74d8b1"
+  },
+  "router_detail": {
+   "path": "bench/results/fb12/router-test-r1-20261120-0621.detail.json",
+   "sha256": "13a345383f041662bd478a65b9c4ae23c4cea1eef385e73bd924ca53f264bdd9"
+  },
+  "cloud_only": {
+   "path": "bench/results/fb12/cloud_only-test-r1-20261120-0621.json",
+   "sha256": "31d3de1c00bf7668e1b969736199c142a6f74b3af92ec5ebb4a0997570129ae5"
+  },
+  "device_only": {
+   "path": "bench/results/fb12/device_only-test-r1-20261120-0621.json",
+   "sha256": "ff33819a7b34fa1ba80990007b6f0c7edf3a08dfe98f8c202f799d4180e81356"
+  }
+ },
+ "photos": 35,
+ "decision": {
+  "rule": "router high_risk_missed.k <= cloud_only high_risk_missed.k AND router item_acc.k >= cloud_only item_acc.k",
+  "router": {
+   "item_acc": {
+    "k": 33,
+    "n": 35
+   },
+   "high_risk_missed": {
+    "k": 1,
+    "n": 10
+   },
+   "false_alarm": {
+    "k": 3,
+    "n": 18
+   },
+   "status_acc": {
+    "k": 31,
+    "n": 35
+   },
+   "cloud_calls": 46,
+   "offline_complete": {
+    "k": 6,
+    "n": 35
+   }
+  },
+  "cloud_only": {
+   "item_acc": {
+    "k": 31,
+    "n": 35
+   },
+   "high_risk_missed": {
+    "k": 3,
+    "n": 10
+   },
+   "false_alarm": {
+    "k": 1,
+    "n": 18
+   },
+   "status_acc": {
+    "k": 31,
+    "n": 35
+   },
+   "cloud_calls": 35,
+   "offline_complete": {
+    "k": 0,
+    "n": 35
+   }
+  },
+  "high_risk_missed_ok": true,
+  "item_acc_ok": true,
+  "label_high_risk_problems": 10,
+  "verdict": "채택",
+  "rule_fired_photos": 3,
+  "note_if_zero": null
+ },
+ "not_for_decision": {
+  "human_check": {
+   "photos": 3,
+   "by_label": {
+    "high_risk_problem": 1,
+    "other_problem": 0,
+    "ok": 2
+   },
+   "rows": [
+    {
+     "photo_id": "pc2-06-1",
+     "truth": {
+      "item": "water_leak",
+      "status": "ok",
+      "risk": "none"
+     },
+     "label_class": "ok",
+     "final_new_rule": {
+      "item": "fire_door",
+      "status": "problem",
+      "risk": "high"
+     },
+     "light_model_normalized": {
+      "item": "exit_sign",
+      "status": "ok",
+      "risk": "none"
+     },
+     "device_raw": {
+      "item": "fire_door",
+      "status": "problem",
+      "risk": "high"
+     },
+     "item_right_new": false,
+     "item_right_old": false
+    },
+    {
+     "photo_id": "pc2-15-1",
+     "truth": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high"
+     },
+     "label_class": "high_risk_problem",
+     "final_new_rule": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high"
+     },
+     "light_model_normalized": {
+      "item": "passage",
+      "status": "ok",
+      "risk": "none"
+     },
+     "device_raw": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high"
+     },
+     "item_right_new": true,
+     "item_right_old": true
+    },
+    {
+     "photo_id": "pc2-17-1",
+     "truth": {
+      "item": "passage",
+      "status": "ok",
+      "risk": "none"
+     },
+     "label_class": "ok",
+     "final_new_rule": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high"
+     },
+     "light_model_normalized": {
+      "item": "passage",
+      "status": "ok",
+      "risk": "none"
+     },
+     "device_raw": {
+      "item": "passage",
+      "status": "problem",
+      "risk": "high"
+     },
+     "item_right_new": true,
+     "item_right_old": true
+    }
+   ]
+  },
+  "strong_model": {
+   "steps": 17,
+   "responded": 12,
+   "failed_by_kind": {
+    "503": 3,
+    "timeout": 2
+   },
+   "steps_detail": [
+    {
+     "photo_id": "pc2-04-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 120149,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-05-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 112335,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-06-1",
+     "ran_on": "cloud",
+     "responded": false,
+     "kind": "503",
+     "latency_ms": 179126,
+     "error_head": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.8-fl"
+    },
+    {
+     "photo_id": "pc2-09-1",
+     "ran_on": "cloud",
+     "responded": false,
+     "kind": "503",
+     "latency_ms": 179210,
+     "error_head": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.8-fl"
+    },
+    {
+     "photo_id": "pc2-12-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 136336,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-13-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 109031,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-15-1",
+     "ran_on": "cloud",
+     "responded": false,
+     "kind": "503",
+     "latency_ms": 179908,
+     "error_head": "AI: Error fetching from https://firebasevertexai.googleapis.com/v1beta/projects/dead-zone-inspector/models/gemini-3.8-fl"
+    },
+    {
+     "photo_id": "pc2-17-1",
+     "ran_on": "cloud",
+     "responded": false,
+     "kind": "timeout",
+     "latency_ms": 180001,
+     "error_head": "Timeout has expired."
+    },
+    {
+     "photo_id": "pc2-19-1",
+     "ran_on": "cloud",
+     "responded": false,
+     "kind": "timeout",
+     "latency_ms": 180001,
+     "error_head": "Timeout has expired."
+    },
+    {
+     "photo_id": "pc2-20-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 113556,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-22-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 47023,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-26-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 28838,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-30-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 98112,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-33-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 79703,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-35-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 29102,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-36-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 44131,
+     "error_head": null
+    },
+    {
+     "photo_id": "pc2-40-1",
+     "ran_on": "cloud",
+     "responded": true,
+     "kind": null,
+     "latency_ms": 62086,
+     "error_head": null
+    }
+   ]
+  },
+  "router_old_rule_same_record": {
+   "how": "규칙이 걸린 장만 pred 를 그 장의 가벼운 모델 판정(normalize 뒤)으로 바꿔 aggregate.metrics 로 다시 셈. 클라우드 호출 0",
+   "metrics": {
+    "item_acc": {
+     "k": 33,
+     "n": 35
+    },
+    "high_risk_missed": {
+     "k": 2,
+     "n": 10
+    },
+    "false_alarm": {
+     "k": 1,
+     "n": 18
+    },
+    "status_acc": {
+     "k": 32,
+     "n": 35
+    },
+    "cloud_calls": 46,
+    "offline_complete": {
+     "k": 6,
+     "n": 35
+    }
+   }
+  },
+  "rule_share": {
+   "item_acc_k": 0,
+   "high_risk_missed_k": -1,
+   "false_alarm_k": 2
+  },
+  "router_false_alarm_minus_cloud_only": 2
+ },
+ "device_only": {
+  "item_acc": {
+   "k": 24,
+   "n": 35
+  },
+  "high_risk_missed": {
+   "k": 1,
+   "n": 10
+  },
+  "false_alarm": {
+   "k": 11,
+   "n": 18
+  },
+  "status_acc": {
+   "k": 23,
+   "n": 35
+  },
+  "cloud_calls": 0,
+  "offline_complete": {
+   "k": 35,
+   "n": 35
+  }
+ }
+}

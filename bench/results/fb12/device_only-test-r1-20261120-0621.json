@@ -1,0 +1,861 @@
+{
+ "schema": "dzi-bench/1",
+ "sample": false,
+ "run_id": "20261120-0621-test",
+ "started": "2026-11-19T21:22:07.988Z",
+ "condition": "device_only",
+ "dataset": "public-cc",
+ "machine": {
+  "cpu": "AMD EPYC 7763 64-Core Processor x2",
+  "ram_gb": 4.1,
+  "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+  "chrome": "Chrome/150.0.7871.128"
+ },
+ "models": {
+  "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east)",
+  "cloud_light": "gemini-3.5-flash-lite",
+  "cloud_strong": "gemini-3.8-flash"
+ },
+ "rows": [
+  {
+   "photo_id": "pc2-01-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9541,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-02-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9699,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-04-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9194,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-05-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9359,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-06-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9560,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-07-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9221,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-08-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9238,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-09-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9368,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-10-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9482,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-12-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 10747,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-13-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9115,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-14-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9199,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-15-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9196,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-16-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9588,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-17-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9401,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-19-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9473,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-20-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9972,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-22-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 9467,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-23-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14745,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-25-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14208,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-26-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14380,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-27-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14066,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-28-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14290,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-29-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14397,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-30-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 13172,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-31-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14038,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-32-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14011,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-33-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14285,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-34-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 13949,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-35-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 13661,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-36-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 15577,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-37-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14188,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-38-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14352,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-39-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 13861,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-40-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 14256,
+   "offline_complete": true,
+   "reasons": [
+    "mode_device_only"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,928 @@
+{
+ "schema": "dzi-bench/1",
+ "sample": false,
+ "run_id": "20261120-0621-test",
+ "started": "2026-11-19T21:25:53.535Z",
+ "condition": "router",
+ "dataset": "public-cc",
+ "machine": {
+  "cpu": "AMD EPYC 7763 64-Core Processor x2",
+  "ram_gb": 4.1,
+  "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+  "chrome": "Chrome/150.0.7871.128"
+ },
+ "models": {
+  "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east)",
+  "cloud_light": "gemini-3.5-flash-lite",
+  "cloud_strong": "gemini-3.8-flash"
+ },
+ "rows": [
+  {
+   "photo_id": "pc2-01-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 212188,
+   "text_bytes_out": 0,
+   "latency_ms": 16833,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-02-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 74294,
+   "text_bytes_out": 0,
+   "latency_ms": 16630,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-04-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 425568,
+   "text_bytes_out": 0,
+   "latency_ms": 136762,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-05-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 133584,
+   "text_bytes_out": 0,
+   "latency_ms": 128572,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-06-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 366662,
+   "text_bytes_out": 0,
+   "latency_ms": 196026,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-07-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 0,
+   "text_bytes_out": 72,
+   "latency_ms": 16806,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "privacy_text_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-08-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 77363,
+   "text_bytes_out": 0,
+   "latency_ms": 17126,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-09-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 255594,
+   "text_bytes_out": 0,
+   "latency_ms": 197058,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-10-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 101058,
+   "text_bytes_out": 0,
+   "latency_ms": 17403,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-12-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_gauge",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 161164,
+   "text_bytes_out": 0,
+   "latency_ms": 156355,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-13-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 175818,
+   "text_bytes_out": 0,
+   "latency_ms": 125474,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-14-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 249273,
+   "text_bytes_out": 0,
+   "latency_ms": 16962,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-15-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 288736,
+   "text_bytes_out": 0,
+   "latency_ms": 196857,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-16-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 18848,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-17-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 116014,
+   "text_bytes_out": 0,
+   "latency_ms": 197035,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-19-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 299098,
+   "text_bytes_out": 0,
+   "latency_ms": 197284,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-20-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 391658,
+   "text_bytes_out": 0,
+   "latency_ms": 131773,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-22-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 259194,
+   "text_bytes_out": 0,
+   "latency_ms": 66617,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-23-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 264972,
+   "text_bytes_out": 0,
+   "latency_ms": 24513,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-25-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 28600,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-26-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 326802,
+   "text_bytes_out": 0,
+   "latency_ms": 54656,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-27-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 0,
+   "text_bytes_out": 69,
+   "latency_ms": 23832,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy",
+    "privacy_text_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-28-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 0,
+   "text_bytes_out": 72,
+   "latency_ms": 23856,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy",
+    "privacy_text_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-29-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 28678,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-30-1",
+   "walk": false,
+   "truth": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "passage",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 344130,
+   "text_bytes_out": 0,
+   "latency_ms": 120903,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-31-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "problem",
+    "risk": "low"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 25946,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-32-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 0,
+   "text_bytes_out": 68,
+   "latency_ms": 23481,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "privacy_text_only"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-33-1",
+   "walk": false,
+   "truth": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "water_leak",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 287230,
+   "text_bytes_out": 0,
+   "latency_ms": 103904,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-34-1",
+   "walk": false,
+   "truth": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "drain",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 99259,
+   "text_bytes_out": 0,
+   "latency_ms": 24204,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-35-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 221044,
+   "text_bytes_out": 0,
+   "latency_ms": 67289,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "mismatch",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-36-1",
+   "walk": false,
+   "truth": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "pred": {
+    "item": "fire_door",
+    "status": "problem",
+    "risk": "high"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 142044,
+   "text_bytes_out": 0,
+   "latency_ms": 69048,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-37-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 26018,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-38-1",
+   "walk": false,
+   "truth": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "exit_sign",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 1,
+   "image_bytes_out": 44358,
+   "text_bytes_out": 0,
+   "latency_ms": 24131,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "low_item_accuracy"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-39-1",
+   "walk": false,
+   "truth": {
+    "item": "crack",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "crack",
+    "status": "problem",
+    "risk": "medium"
+   },
+   "ran_on": "device",
+   "cloud_calls": 0,
+   "image_bytes_out": 0,
+   "text_bytes_out": 0,
+   "latency_ms": 26078,
+   "offline_complete": true,
+   "reasons": [
+    "device_first"
+   ],
+   "error": null
+  },
+  {
+   "photo_id": "pc2-40-1",
+   "walk": false,
+   "truth": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "pred": {
+    "item": "extinguisher_access",
+    "status": "ok",
+    "risk": "none"
+   },
+   "ran_on": "mixed",
+   "cloud_calls": 2,
+   "image_bytes_out": 156508,
+   "text_bytes_out": 0,
+   "latency_ms": 86251,
+   "offline_complete": false,
+   "reasons": [
+    "device_first",
+    "high_risk",
+    "low_item_accuracy",
+    "second_opinion_split"
+   ],
+   "error": null
+  }
+ ]
+}

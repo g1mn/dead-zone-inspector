@@ -1,0 +1,1779 @@
+{
+ "of": "cloud_only-test-r1-20261120-0621.json",
+ "chrome": "Chrome/150.0.7871.128",
+ "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+ "page_status": {
+  "firebaseConfigured": true,
+  "appCheck": "debug",
+  "online": true,
+  "device": "available",
+  "cloudEnabled": true,
+  "models": {
+   "device": "gemini-nano (chrome, performance class GpuBlocked) (recorded on Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east)",
+   "cloudLight": "gemini-3.5-flash-lite",
+   "cloudStrong": "gemini-3.8-flash"
+  },
+  "router": "self_check",
+  "backend": "replay",
+  "deviceRecord": "l0-modal-20261120-0553.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east)"
+ },
+ "device_record": "l0-modal-20261120-0553.json (Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east)",
+ "offline_emulated": false,
+ "interval_ms": 4000,
+ "smoke": false,
+ "judge_timeout_s": 300,
+ "hang_events": [],
+ "quota_stop": null,
+ "rows": [
+  {
+   "photo_id": "pc2-01-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 3859,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-01-1",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "The floor drain is covered and clogged with fallen autumn leaves."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:12.266Z",
+      "photoId": "pc2-01-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3851,
+      "bytesOutImage": 212188,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "The floor drain is covered and clogged with fallen autumn leaves."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"The floor drain is covered and clogged with fallen autumn leaves.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 212188,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-02-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6272,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-02-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire door is tied open with a rope, creating a safety hazard."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:18.601Z",
+      "photoId": "pc2-02-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2334,
+      "bytesOutImage": 74294,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire door is tied open with a rope, creating a safety hazard."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The fire door is tied open with a rope, creating a safety hazard.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 74294,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-04-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6926,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-04-1",
+    "final": {
+     "item": "drain",
+     "status": "ok",
+     "risk": "none",
+     "note": "The floor drain is clear and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:25.540Z",
+      "photoId": "pc2-04-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2938,
+      "bytesOutImage": 212784,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "ok",
+       "risk": "none",
+       "note": "The floor drain is clear and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The floor drain is clear and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 212784,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-05-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 8176,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-05-1",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire door is fully closed and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:33.726Z",
+      "photoId": "pc2-05-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 4186,
+      "bytesOutImage": 66792,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire door is fully closed and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire door is fully closed and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 66792,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-06-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 7735,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-06-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit sign is illuminated and clearly visible on the wall."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:41.471Z",
+      "photoId": "pc2-06-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3744,
+      "bytesOutImage": 183331,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit sign is illuminated and clearly visible on the wall."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit sign is illuminated and clearly visible on the wall.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 183331,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-07-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6507,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-07-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "A large metal cart blocks the access to the fire door."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:47.989Z",
+      "photoId": "pc2-07-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2518,
+      "bytesOutImage": 153602,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "A large metal cart blocks the access to the fire door."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"A large metal cart blocks the access to the fire door.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 153602,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-08-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6343,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-08-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit sign is illuminated and clearly visible on the wall."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:22:54.346Z",
+      "photoId": "pc2-08-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2357,
+      "bytesOutImage": 77363,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit sign is illuminated and clearly visible on the wall."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit sign is illuminated and clearly visible on the wall.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 77363,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-09-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6188,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-09-1",
+    "final": {
+     "item": "extinguisher_gauge",
+     "status": "ok",
+     "risk": "none",
+     "note": "The pressure gauge needle of the fire extinguisher is in the green range."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:00.545Z",
+      "photoId": "pc2-09-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2199,
+      "bytesOutImage": 127797,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_gauge",
+       "status": "ok",
+       "risk": "none",
+       "note": "The pressure gauge needle of the fire extinguisher is in the green range."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_gauge\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The pressure gauge needle of the fire extinguisher is in the green range.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 127797,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-10-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6114,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-10-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign is hanging crookedly from the ceiling mount."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:06.673Z",
+      "photoId": "pc2-10-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2128,
+      "bytesOutImage": 101058,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign is hanging crookedly from the ceiling mount."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The exit sign is hanging crookedly from the ceiling mount.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 101058,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-12-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6958,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-12-1",
+    "final": {
+     "item": "extinguisher_gauge",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire extinguisher pressure gauge needle is within the green range."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:13.773Z",
+      "photoId": "pc2-12-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3099,
+      "bytesOutImage": 80582,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_gauge",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire extinguisher pressure gauge needle is within the green range."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_gauge\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher pressure gauge needle is within the green range.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 80582,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-13-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6001,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-13-1",
+    "final": {
+     "item": "passage",
+     "status": "problem",
+     "risk": "high",
+     "note": "A large refrigerator is blocking the doorway and passage."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:19.867Z",
+      "photoId": "pc2-13-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2094,
+      "bytesOutImage": 87909,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "problem",
+       "risk": "high",
+       "note": "A large refrigerator is blocking the doorway and passage."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"A large refrigerator is blocking the doorway and passage.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 87909,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-14-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6046,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-14-1",
+    "final": {
+     "item": "drain",
+     "status": "ok",
+     "risk": "none",
+     "note": "The floor drain is clear and in proper condition."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:25.960Z",
+      "photoId": "pc2-14-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2092,
+      "bytesOutImage": 249273,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "ok",
+       "risk": "none",
+       "note": "The floor drain is clear and in proper condition."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The floor drain is clear and in proper condition.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 249273,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-15-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6059,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-15-1",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit passage is clear and unobstructed by any objects."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:32.031Z",
+      "photoId": "pc2-15-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2071,
+      "bytesOutImage": 144368,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit passage is clear and unobstructed by any objects."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit passage is clear and unobstructed by any objects.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 144368,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-16-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6014,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-16-1",
+    "final": {
+     "item": "water_leak",
+     "status": "problem",
+     "risk": "low",
+     "note": "Significant water stains, mold, and damaged ceiling tiles indicate an active ceiling leak."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:38.054Z",
+      "photoId": "pc2-16-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2022,
+      "bytesOutImage": 107452,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "low",
+       "note": "Significant water stains, mold, and damaged ceiling tiles indicate an active ceiling leak."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"water_leak\",\n  \"status\": \"problem\",\n  \"risk\": \"low\",\n  \"note\": \"Significant water stains, mold, and damaged ceiling tiles indicate an active ceiling leak.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 107452,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-17-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 7290,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-17-1",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "The corridor is clear and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:45.450Z",
+      "photoId": "pc2-17-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3396,
+      "bytesOutImage": 58007,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "The corridor is clear and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The corridor is clear and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 58007,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-19-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6197,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-19-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire extinguisher is stored inside a decorative wooden cabinet and is blocked by curtains."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:51.662Z",
+      "photoId": "pc2-19-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2212,
+      "bytesOutImage": 149549,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire extinguisher is stored inside a decorative wooden cabinet and is blocked by curtains."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The fire extinguisher is stored inside a decorative wooden cabinet and is blocked by curtains.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 149549,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-20-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6735,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-20-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire extinguisher is unobstructed and easily accessible."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:23:58.407Z",
+      "photoId": "pc2-20-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2745,
+      "bytesOutImage": 195829,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire extinguisher is unobstructed and easily accessible."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher is unobstructed and easily accessible.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 195829,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-22-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 5924,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-22-1",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire doors in the stairwell are closed properly."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:04.343Z",
+      "photoId": "pc2-22-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1936,
+      "bytesOutImage": 129597,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire doors in the stairwell are closed properly."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire doors in the stairwell are closed properly.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 129597,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-23-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6429,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-23-1",
+    "final": {
+     "item": "drain",
+     "status": "problem",
+     "risk": "medium",
+     "note": "The floor drain is clogged with leaves, debris, and plastic bottles."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:10.783Z",
+      "photoId": "pc2-23-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2439,
+      "bytesOutImage": 264972,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "problem",
+       "risk": "medium",
+       "note": "The floor drain is clogged with leaves, debris, and plastic bottles."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"The floor drain is clogged with leaves, debris, and plastic bottles.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 264972,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-25-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 5961,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-25-1",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "A large structural crack is visible on the wall with a monitoring gauge attached."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:16.768Z",
+      "photoId": "pc2-25-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 1984,
+      "bytesOutImage": 117073,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "A large structural crack is visible on the wall with a monitoring gauge attached."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"A large structural crack is visible on the wall with a monitoring gauge attached.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 117073,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-26-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6359,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-26-1",
+    "final": {
+     "item": "fire_door",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire doors are closed and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:23.206Z",
+      "photoId": "pc2-26-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2438,
+      "bytesOutImage": 163401,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire doors are closed and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire doors are closed and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 163401,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-27-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6064,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-27-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "problem",
+     "risk": "high",
+     "note": "The fire extinguisher is blocked by the wooden furniture unit."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:29.359Z",
+      "photoId": "pc2-27-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2152,
+      "bytesOutImage": 119591,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "problem",
+       "risk": "high",
+       "note": "The fire extinguisher is blocked by the wooden furniture unit."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The fire extinguisher is blocked by the wooden furniture unit.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 119591,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-28-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6933,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-28-1",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit passage and door are clear and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:36.302Z",
+      "photoId": "pc2-28-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2942,
+      "bytesOutImage": 163109,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit passage and door are clear and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit passage and door are clear and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 163109,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-29-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 7052,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-29-1",
+    "final": {
+     "item": "water_leak",
+     "status": "problem",
+     "risk": "low",
+     "note": "There is a water leak with staining and peeling paint on the ceiling and wall."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:43.454Z",
+      "photoId": "pc2-29-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3151,
+      "bytesOutImage": 135203,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "low",
+       "note": "There is a water leak with staining and peeling paint on the ceiling and wall."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"water_leak\",\n  \"status\": \"problem\",\n  \"risk\": \"low\",\n  \"note\": \"There is a water leak with staining and peeling paint on the ceiling and wall.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 135203,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-30-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 7299,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-30-1",
+    "final": {
+     "item": "passage",
+     "status": "ok",
+     "risk": "none",
+     "note": "The corridor and exit door are clear and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:50.765Z",
+      "photoId": "pc2-30-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 3311,
+      "bytesOutImage": 172065,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "passage",
+       "status": "ok",
+       "risk": "none",
+       "note": "The corridor and exit door are clear and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"passage\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The corridor and exit door are clear and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 172065,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-31-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6265,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-31-1",
+    "final": {
+     "item": "water_leak",
+     "status": "problem",
+     "risk": "low",
+     "note": "There is a water stain and peeling paint on the ceiling."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:24:57.105Z",
+      "photoId": "pc2-31-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2339,
+      "bytesOutImage": 51927,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "problem",
+       "risk": "low",
+       "note": "There is a water stain and peeling paint on the ceiling."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"water_leak\",\n  \"status\": \"problem\",\n  \"risk\": \"low\",\n  \"note\": \"There is a water stain and peeling paint on the ceiling.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 51927,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-32-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6519,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-32-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "problem",
+     "risk": "high",
+     "note": "The exit sign has damage on the left side corner and surface."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:03.708Z",
+      "photoId": "pc2-32-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2602,
+      "bytesOutImage": 97120,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "problem",
+       "risk": "high",
+       "note": "The exit sign has damage on the left side corner and surface."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"The exit sign has damage on the left side corner and surface.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 97120,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-33-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6003,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-33-1",
+    "final": {
+     "item": "water_leak",
+     "status": "ok",
+     "risk": "none",
+     "note": "The ceiling tiles appear dry and clean with no visible water stains."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:09.726Z",
+      "photoId": "pc2-33-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2019,
+      "bytesOutImage": 143615,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "water_leak",
+       "status": "ok",
+       "risk": "none",
+       "note": "The ceiling tiles appear dry and clean with no visible water stains."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"water_leak\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The ceiling tiles appear dry and clean with no visible water stains.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 143615,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-34-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6280,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-34-1",
+    "final": {
+     "item": "drain",
+     "status": "ok",
+     "risk": "none",
+     "note": "The floor drain is clean and unobstructed."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:16.016Z",
+      "photoId": "pc2-34-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2291,
+      "bytesOutImage": 99259,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "drain",
+       "status": "ok",
+       "risk": "none",
+       "note": "The floor drain is clean and unobstructed."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The floor drain is clean and unobstructed.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 99259,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-35-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6414,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-35-1",
+    "final": {
+     "item": "crack",
+     "status": "ok",
+     "risk": "none",
+     "note": "The concrete wall and panels are intact with no visible cracks or defects."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:22.451Z",
+      "photoId": "pc2-35-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2435,
+      "bytesOutImage": 110522,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "ok",
+       "risk": "none",
+       "note": "The concrete wall and panels are intact with no visible cracks or defects."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The concrete wall and panels are intact with no visible cracks or defects.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 110522,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-36-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6154,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-36-1",
+    "final": {
+     "item": "fire_door",
+     "status": "problem",
+     "risk": "high",
+     "note": "A fire extinguisher is being used to prop open a fire door."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:28.744Z",
+      "photoId": "pc2-36-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2293,
+      "bytesOutImage": 71022,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "fire_door",
+       "status": "problem",
+       "risk": "high",
+       "note": "A fire extinguisher is being used to prop open a fire door."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"fire_door\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"A fire extinguisher is being used to prop open a fire door.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 71022,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-37-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6056,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-37-1",
+    "final": {
+     "item": "crack",
+     "status": "problem",
+     "risk": "medium",
+     "note": "Vertical cracks are visible on the exterior concrete facade panels."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:34.810Z",
+      "photoId": "pc2-37-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2066,
+      "bytesOutImage": 120665,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "problem",
+       "risk": "medium",
+       "note": "Vertical cracks are visible on the exterior concrete facade panels."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\",\n  \"note\": \"Vertical cracks are visible on the exterior concrete facade panels.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 120665,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-38-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6163,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-38-1",
+    "final": {
+     "item": "exit_sign",
+     "status": "ok",
+     "risk": "none",
+     "note": "The exit sign is clearly visible and properly illuminated."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:40.982Z",
+      "photoId": "pc2-38-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2172,
+      "bytesOutImage": 44358,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "exit_sign",
+       "status": "ok",
+       "risk": "none",
+       "note": "The exit sign is clearly visible and properly illuminated."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"exit_sign\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The exit sign is clearly visible and properly illuminated.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 44358,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-39-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6438,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-39-1",
+    "final": {
+     "item": "crack",
+     "status": "ok",
+     "risk": "none",
+     "note": "The stone wall surface appears to be intact with no visible cracks or defects."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:47.429Z",
+      "photoId": "pc2-39-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2446,
+      "bytesOutImage": 192458,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "crack",
+       "status": "ok",
+       "risk": "none",
+       "note": "The stone wall surface appears to be intact with no visible cracks or defects."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"crack\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The stone wall surface appears to be intact with no visible cracks or defects.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 192458,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  },
+  {
+   "photo_id": "pc2-40-1",
+   "retries": 0,
+   "hangs": 0,
+   "wall_ms": 6019,
+   "opts": {
+    "mode": "cloud_only",
+    "online": true,
+    "cloudEnabled": true
+   },
+   "backend": "replay",
+   "router": "self_check",
+   "result": {
+    "photoId": "pc2-40-1",
+    "final": {
+     "item": "extinguisher_access",
+     "status": "ok",
+     "risk": "none",
+     "note": "The fire extinguisher is clearly visible with unobstructed access below its signage."
+    },
+    "finalFrom": "cloud",
+    "pending": "none",
+    "steps": [
+     {
+      "ts": "2026-11-19T21:25:53.525Z",
+      "photoId": "pc2-40-1",
+      "target": "cloud_light",
+      "prompt": "a",
+      "reason": "mode_cloud_only",
+      "ranOn": "cloud",
+      "model": "gemini-3.5-flash-lite",
+      "latencyMs": 2096,
+      "bytesOutImage": 78254,
+      "bytesOutText": 0,
+      "verdict": {
+       "item": "extinguisher_access",
+       "status": "ok",
+       "risk": "none",
+       "note": "The fire extinguisher is clearly visible with unobstructed access below its signage."
+      },
+      "error": null,
+      "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"ok\",\n  \"risk\": \"none\",\n  \"note\": \"The fire extinguisher is clearly visible with unobstructed access below its signage.\"\n}"
+     }
+    ],
+    "cloudCalls": 1,
+    "bytesOutImage": 78254,
+    "bytesOutText": 0,
+    "offlineComplete": false
+   }
+  }
+ ]
+}

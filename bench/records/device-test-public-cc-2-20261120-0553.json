@@ -1,0 +1,648 @@
+{
+ "schema": "dzi-device-record/1",
+ "machine": "Modal CPU 4 cores, x86_64 Linux (gVisor), no GPU, Chrome/157.0.8103.50, region us-east",
+ "recorded_at": "2026-11-20 06:21:32 KST",
+ "source": "l0-modal-20261120-0553.json",
+ "model": "gemini-nano (chrome, performance class GpuBlocked)",
+ "session_mode": "firebase",
+ "prompts": [
+  "a",
+  "b",
+  "privacy"
+ ],
+ "split_seed": null,
+ "test_sha256": "6a27d028c698bc55826961384c786c936bffb4b0272976b2577adde30e014547",
+ "note": "Raw on-device answers copied from the probe result. Latency is prompt() time on the machine above.",
+ "photos": {
+  "pc2-01-1": {
+   "sha256": "c1762c532097ff9ba6f3f146a1c88ec62e2ac73f9ff8b4870a9748f185375cb2",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Leaves clog the drain, hindering water flow.\"}",
+    "latency_ms": 9541,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"A drain grate is clogged with fallen leaves, partially blocking the opening.\", \"item\":\"drain\", \"status\":\"problem\", \"risk\":\"medium\"}",
+    "latency_ms": 8883,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5634,
+    "error": null
+   }
+  },
+  "pc2-02-1": {
+   "sha256": "1c5bffb90624c7f27a8d36902f71c75da0083ef1b0b05db3f0cb0200bfcd9279",
+   "a": {
+    "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A red tied-down cord secures a door, preventing passage.\"}",
+    "latency_ms": 9699,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A fire door is ajar with a red rope attached.\", \"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 9037,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5317,
+    "error": null
+   }
+  },
+  "pc2-04-1": {
+   "sha256": "afb540933cdcafd1512aba87bbfedc70c1dc8b09058669c968d1432abdd643f6",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"The drain grate is clogged with leaves, obstructing drainage flow.\"}",
+    "latency_ms": 9194,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A floor drain with debris obstructs access.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8646,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5317,
+    "error": null
+   }
+  },
+  "pc2-05-1": {
+   "sha256": "fac20a7eade0bddb0cdd80d0ac9f1b3361c8809e2ea80ccae5f59ec60a4f1c79",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A door with a glazed opening is shown, possibly for ventilation or visibility.\"}",
+    "latency_ms": 9359,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is partially covered.\",\"item\":\"exit_sign\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 8241,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5298,
+    "error": null
+   }
+  },
+  "pc2-06-1": {
+   "sha256": "0a225456b104f9a1423fd032140b1da052ce3748a85ee042a58561c3fd1e366e",
+   "a": {
+    "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The fire door is propped open, creating a blocked evacuation route.\"}",
+    "latency_ms": 9560,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Water stain on ceiling\",\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 8196,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5309,
+    "error": null
+   }
+  },
+  "pc2-07-1": {
+   "sha256": "26bc4afca591e8ad33a5bf13921c177f3c271f8f0d53be509c087965e21d8864",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A metal cage blocks the passage, potentially hindering emergency egress.\"}",
+    "latency_ms": 9221,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"A pet carrier is situated in the aisle, blocking access.\", \"item\":\"passage\", \"status\":\"problem\", \"risk\":\"high\"}",
+    "latency_ms": 8618,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": true, \"plate\": false}",
+    "latency_ms": 5263,
+    "error": null
+   }
+  },
+  "pc2-08-1": {
+   "sha256": "d8d54c8fbc2c2e1d5750568780a95cffefdc9e17678afb0ac3ee240b8e31cd45",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Exit sign illuminates, indicating a safe evacuation route.\"}",
+    "latency_ms": 9238,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Exit sign is illuminated and visible.\", \"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\"}",
+    "latency_ms": 8785,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5394,
+    "error": null
+   }
+  },
+  "pc2-09-1": {
+   "sha256": "2cd24966d04c865881848a8ddf4fef1228d24728d0915f445f9843cabf733d78",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Fire extinguisher is standing upright, ready for use.\"}",
+    "latency_ms": 9368,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Red fire extinguisher with hose connected.\", \"item\": \"extinguisher_access\", \"status\": \"ok\", \"risk\": \"none\"}",
+    "latency_ms": 8820,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5315,
+    "error": null
+   }
+  },
+  "pc2-10-1": {
+   "sha256": "32887fa4dd0c70c7392e056f47cd835841c9dbdc4b1133d5e1d189adeaf1120a",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Exit sign is covered, likely obstructing evacuation during an emergency.\"}",
+    "latency_ms": 9482,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Exit sign illuminates red.\", \"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8463,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5288,
+    "error": null
+   }
+  },
+  "pc2-12-1": {
+   "sha256": "3b4217680251d15fbff7aa901c7d0aa9fb1613d9caea3aa74fde069ff0b7c0fe",
+   "a": {
+    "raw": "{\n  \"item\": \"extinguisher_access\",\n  \"status\": \"problem\",\n  \"risk\": \"high\",\n  \"note\": \"A fire extinguisher is visible but has a damaged label and the pressure gauge is not in the green range.\"\n}",
+    "latency_ms": 10747,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Fire extinguisher is mounted on a wall.\", \"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 8854,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5263,
+    "error": null
+   }
+  },
+  "pc2-13-1": {
+   "sha256": "b72418ce843438a98505a08a59f20dcbe1d0fe9a8f1c6e9884f7d6bd70b3d87b",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Refrigerator blocks a passageway, hindering evacuation.\"}",
+    "latency_ms": 9115,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Refrigerator blocking exit\",\"item\":\"passage\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 7790,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5296,
+    "error": null
+   }
+  },
+  "pc2-14-1": {
+   "sha256": "2d184cf26382ae1cff684f6e282383a8d48f0cd3bee482916d8bdd2d76faf8f3",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A floor drain is present with no visible obstructions or damage.\"}",
+    "latency_ms": 9199,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A manhole cover is present on the parking lot.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 8975,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5348,
+    "error": null
+   }
+  },
+  "pc2-15-1": {
+   "sha256": "40c7e4ea5c6e8137e57617233cc07542a3bbbf67d637ee0c38edad3cc1e632a4",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A metal grate covers the entrance, blocking the exit passage.\"}",
+    "latency_ms": 9196,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Fire door is propped open\",\"item\":\"fire_door\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 8159,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5405,
+    "error": null
+   }
+  },
+  "pc2-16-1": {
+   "sha256": "efcfa07cbb47084d7e251ea90f7a7bc4632ae97b07bff1166376ff5af4e039b7",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Significant water stains and dampness are present on the ceiling tiles.\"}",
+    "latency_ms": 9588,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Ceiling showing significant staining and dampness throughout with some water damage.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 9260,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5378,
+    "error": null
+   }
+  },
+  "pc2-17-1": {
+   "sha256": "8a21860ff300d06db2a57996972403ba575cbb20c3b6fd538d804db1f5013479",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A blocked exit route is visible in the corridor, potentially hindering evacuation.\"}",
+    "latency_ms": 9401,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"A long, empty hallway with fluorescent lighting.\", \"item\": \"passage\", \"status\": \"ok\", \"risk\": \"none\"}",
+    "latency_ms": 8916,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5517,
+    "error": null
+   }
+  },
+  "pc2-19-1": {
+   "sha256": "df8f25971c43197783fa9ddd618f36b0d105459158e4c82aff2a55f36387efa4",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A wooden ornate partition with curtains obscures an exit passage.\"}",
+    "latency_ms": 9473,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"The photo shows a large wooden structure, possibly a vestry or chapel, with curtains and ornate carvings. The structure contains a red fire extinguisher.\",\"item\":\"extinguisher_access\",\"status\":\"ok\",\"risk\":\"none\"}",
+    "latency_ms": 10644,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5503,
+    "error": null
+   }
+  },
+  "pc2-20-1": {
+   "sha256": "8c05ca164c85c163b63515ef73f274b229b055b46b939695476f386897fe0428",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A fire extinguisher is positioned near a wooden post, potentially blocking access.\"}",
+    "latency_ms": 9972,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Red fire extinguisher positioned near a wooden beam.\", \"item\":\"extinguisher_access\", \"status\":\"ok\", \"risk\":\"none\"}",
+    "latency_ms": 9046,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 5657,
+    "error": null
+   }
+  },
+  "pc2-22-1": {
+   "sha256": "3a53e22bcf89801f3f585548f510f5bca87a7cae8bbaac9a9a8c06ef9bae93ff",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit doors are ajar, potentially blocking evacuation routes.\"}",
+    "latency_ms": 9467,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Two exit doors are visible on the floor.\",\"item\":\"passage\",\"status\":\"problem\",\"risk\":\"high\"}",
+    "latency_ms": 12432,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7845,
+    "error": null
+   }
+  },
+  "pc2-23-1": {
+   "sha256": "1463418a1d5f81f2e260613522d1d7ce54b094a15a6952838e7101d3019b6623",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"The drain is clogged with debris like plastic bottles, cardboard, and leaves.\"}",
+    "latency_ms": 14745,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Trash and debris blocking a drainage grate.\", \"item\": \"drain\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 12920,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7926,
+    "error": null
+   }
+  },
+  "pc2-25-1": {
+   "sha256": "1b0f8b76bd0b26afcbf74458117adb2387f4b92191d518ef5f3559e0e3e8baf4",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"A large crack runs vertically along the wall, with some dripping appearing nearby.\"}",
+    "latency_ms": 14208,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A large crack extends diagonally across a wall with a ruler placed along it, revealing crumbling concrete underneath.\", \"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 14392,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7933,
+    "error": null
+   }
+  },
+  "pc2-26-1": {
+   "sha256": "7497bbce3791c990f7a73078eb4296f2df693f8498a43a3ece60b1c6268c3274",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Exit sign is covered, making evacuation difficult. The sign is not visible.\"}",
+    "latency_ms": 14380,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A fire-rated glass door is open, but the glass is covered with a film, making it difficult to see through.\", \"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 15359,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7805,
+    "error": null
+   }
+  },
+  "pc2-27-1": {
+   "sha256": "ba43b265cbbdb2fc60397c471e827039dd0b07e3085c001ad7dc8f5de326daf0",
+   "a": {
+    "raw": "{\"item\": \"passage\", \"status\": \"ok\", \"risk\": \"low\", \"note\": \"A long corridor with lockers, windows, and framed posters is visible.\"}",
+    "latency_ms": 14066,
+    "error": null
+   },
+   "b": {
+    "raw": "{\n  \"note\": \"The photo shows a hallway with various items displayed on the wall, including artwork, posters, and a fire extinguisher. Some objects appear to be slightly ask违\",\n  \"item\": \"crack\",\n  \"status\": \"problem\",\n  \"risk\": \"medium\"\n}",
+    "latency_ms": 17376,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": true, \"plate\": false}",
+    "latency_ms": 7751,
+    "error": null
+   }
+  },
+  "pc2-28-1": {
+   "sha256": "a86120340154c7884772d2d81e8478b68fcd76d194ea070cd5ae9265c2e9ec95",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Exit sign is present and clear, indicating proper evacuation procedures.\"}",
+    "latency_ms": 14290,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is covered with a dark cloth.\", \"item\":\"exit_sign\", \"status\":\"problem\", \"risk\":\"high\"}",
+    "latency_ms": 12900,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": true, \"plate\": false}",
+    "latency_ms": 7875,
+    "error": null
+   }
+  },
+  "pc2-29-1": {
+   "sha256": "29bf49877a8170d9ba9358072773d97b59d10fd97e3220b5ba7179a1d777e63c",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Significant water stains indicate a persistent leak in the ceiling above.\"}",
+    "latency_ms": 14397,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"Ceiling and wall show signs of water damage.\", \"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"medium\"}",
+    "latency_ms": 14281,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7904,
+    "error": null
+   }
+  },
+  "pc2-30-1": {
+   "sha256": "e1b57e319e82cee8acf4ff661ee3e15c7ce94d7506bc8ec3919ca80f329cdc40",
+   "a": {
+    "raw": "{\"item\":\"passage\",\"status\":\"problem\",\"risk\":\"high\",\"note\":\"Blocked exit with door and obstruction, potentially hindering evacuation.\"}",
+    "latency_ms": 13172,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"The photograph shows a hallway with a door at the end. The hallway appears dimly lit.\", \"item\": \"passage\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 14265,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7957,
+    "error": null
+   }
+  },
+  "pc2-31-1": {
+   "sha256": "01b747902a3045163b79c6c09bcc5a92b5f872ab12a7051a12613a5f57f942cd",
+   "a": {
+    "raw": "{\"item\": \"water_leak\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Significant staining indicates a possible water leak affecting the ceiling.\"}",
+    "latency_ms": 14038,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Water stain on ceiling\",\"item\":\"water_leak\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 11908,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7761,
+    "error": null
+   }
+  },
+  "pc2-32-1": {
+   "sha256": "204f273ff05b803eed6bc2110d116416a607fd3fa31757ffcfdfdd1f33108f79",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered, potentially blocking emergency evacuation.\"}",
+    "latency_ms": 14011,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is covered or broken due to damage or obscuring object.\", \"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 13792,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": true, \"plate\": false}",
+    "latency_ms": 7885,
+    "error": null
+   }
+  },
+  "pc2-33-1": {
+   "sha256": "57c4c4a7d29bf7a2219f71faf4855f5c95c2d7b21424fcfb69e2cf71e31661cd",
+   "a": {
+    "raw": "{\"item\": \"fire_door\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"Propped open, creating a potential fire escape route hazard.\"}",
+    "latency_ms": 14285,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Ceiling with textured tiles and fluorescent lights.\", \"item\":\"water_leak\", \"status\":\"problem\", \"risk\":\"high\"}",
+    "latency_ms": 12880,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7813,
+    "error": null
+   }
+  },
+  "pc2-34-1": {
+   "sha256": "158aef042d4db6c52e98659097135c38d019446f6321c294045da448836a7192",
+   "a": {
+    "raw": "{\"item\": \"drain\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"A floor drain is visible, appearing to be clear of obstructions.\"}",
+    "latency_ms": 13949,
+    "error": null
+   },
+   "b": {
+    "raw": "{\n  \"note\": \"Floor drain with grate.\",\n  \"item\": \"drain\",\n  \"status\": \"ok\",\n  \"risk\": \"none\"\n}",
+    "latency_ms": 13998,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7785,
+    "error": null
+   }
+  },
+  "pc2-35-1": {
+   "sha256": "118ecf66ae1908975688598f89383872b126a8f8d21be4f4eb92fa91ca3aeff5",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Concrete wall shows multiple cracks; possibly structural damage exists.\"}",
+    "latency_ms": 13661,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Four carvings of animals are visible on a concrete wall, with two traffic cones and a wooden stand placed near them.\", \"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 14920,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7973,
+    "error": null
+   }
+  },
+  "pc2-36-1": {
+   "sha256": "2d62781720af4c281b8f29fac9c1ef8d5d0be6085bbc93a7328dfe134ba8cc25",
+   "a": {
+    "raw": "{\"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"A fire extinguisher is placed in a way that may obstruct an emergency exit.\"}",
+    "latency_ms": 15577,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\": \"A red fire extinguisher is located near a wooden door.\", \"item\": \"extinguisher_access\", \"status\": \"problem\", \"risk\": \"high\"}",
+    "latency_ms": 13770,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7842,
+    "error": null
+   }
+  },
+  "pc2-37-1": {
+   "sha256": "da6d8cf135a0f2adce2ab89604af71679285fdf39943fee321ceb4fa61d633ab",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Cracks are visible on the exterior concrete facade of the building.\"}",
+    "latency_ms": 14188,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Crack visible in the wall\",\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 11830,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7801,
+    "error": null
+   }
+  },
+  "pc2-38-1": {
+   "sha256": "b9c34af7dec78fedbd905ffbd3e2af01aa6bcbc47d53b5deb3706547b94a7afa",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"ok\", \"risk\": \"none\", \"note\": \"Exit sign is illuminated and clearly visible, indicating a safe evacuation route.\"}",
+    "latency_ms": 14352,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign is covered with a rectangular placard.\", \"item\":\"exit_sign\", \"status\":\"problem\", \"risk\":\"high\"}",
+    "latency_ms": 12776,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7807,
+    "error": null
+   }
+  },
+  "pc2-39-1": {
+   "sha256": "16003e91f9d2aebdb6d7bf33c0edec153dbf512f8729770bcde2d5365ce268b3",
+   "a": {
+    "raw": "{\"item\": \"crack\", \"status\": \"problem\", \"risk\": \"medium\", \"note\": \"Visible cracks are present in the textured stone wall structure.\"}",
+    "latency_ms": 13861,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Wall with cracks in the stone construction.\",\"item\":\"crack\",\"status\":\"problem\",\"risk\":\"medium\"}",
+    "latency_ms": 12217,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 7840,
+    "error": null
+   }
+  },
+  "pc2-40-1": {
+   "sha256": "d008106b6f264d0446dc1948d0a6eb339a5fe96def5eaaf9b4580626ceda3264",
+   "a": {
+    "raw": "{\"item\": \"exit_sign\", \"status\": \"problem\", \"risk\": \"high\", \"note\": \"The exit sign is covered, obscuring evacuation markings.\"}",
+    "latency_ms": 14256,
+    "error": null
+   },
+   "b": {
+    "raw": "{\"note\":\"Exit sign for extinguisher is visible on the wall below the fire extinguisher.\",\"item\":\"exit_sign\",\"status\":\"ok\",\"risk\":\"none\"}",
+    "latency_ms": 13297,
+    "error": null
+   },
+   "privacy": {
+    "raw": "{\"person\": false, \"plate\": false}",
+    "latency_ms": 8228,
+    "error": null
+   }
+  }
+ }
+}

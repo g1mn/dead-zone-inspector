@@ -1,0 +1,58 @@
+{
+ "what": "fb12 결과 파일 3개(device_only·cloud_only·router, run 20261120-0621)의 machine 칸 보정 기록. 이 파일 이름은 집계 입력 glob '*-test-r?-*.json' 에 걸리지 않는다",
+ "at": "2026-11-20 07:0x KST",
+ "why": "run-bench.mjs machineInfo() 는 node 가 도는 곳(맥)의 cpu·ram·os 를 적고 chrome 값만 실제 Chrome 에서 받는다. 이 실행은 --chrome 원격 래퍼로 Chrome 을 서버 vipart-dev 에서 띄웠으므로(7e9ae45 note-router-20261117-2141.json 과 같은 방식) cpu·ram_gb·os 를 Chrome 이 실제로 돈 서버 값으로 바꿨다. rows·models·run_id 등 다른 칸은 그대로",
+ "server_facts": "vipart-dev(Azure) 11-20 07:0x KST: lscpu 'AMD EPYC 7763 64-Core Processor' CPU(s) 2, /proc/meminfo MemTotal 4000360 kB(=4.1 GB, machineInfo 와 같은 1e9 나눗셈), /etc/os-release 'Ubuntu 24.04.4 LTS', uname -r 7.0.0-1017-azure x86_64, google-chrome --version 'Google Chrome 150.0.7871.128'",
+ "how_run": "node bench/run-bench.mjs --app-dist app/dist-bench-fb12 --split test --fb11 --conditions device,cloud,router --reps 1 --device-record bench/records/device-test-public-cc-2-20261120-0553.json --images field/public-cc-2/images --labels field/public-cc-2/labels.json --split-file field/public-cc-2/split.json --manifest field/public-cc-2/manifest.json --quota-retries 0 --stop-on-quota --interval-ms 4000 --judge-timeout-s 300 --out bench/results/fb12 --chrome <원격 래퍼>. 실행기 node(정적 서버·CDP)는 맥, Chrome 은 서버. CDP 9341 은 ssh -L, 맥 정적 서버는 ssh -R. 측정 빌드(App Check 디버그 토큰 포함)는 서버 디스크에 복사하지 않았고 터널로만 읽혔다. 서버 Chrome 프로필(250M)은 실행 직후 지웠다",
+ "dataset_note": "파일의 dataset 칸은 'public-cc'(검사기가 field·public-cc 만 받음)이지만 사진·라벨·split 은 field/public-cc-2(35장, test_sha256 6a27d028…)다",
+ "files": {
+  "device_only-test-r1-20261120-0621.json": {
+   "original_machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "original_sha256": "398112161afb121fcbb8bf1f250211eccb7b87427b007e9b7cf783edfc77232d",
+   "corrected_machine": {
+    "cpu": "AMD EPYC 7763 64-Core Processor x2",
+    "ram_gb": 4.1,
+    "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "corrected_sha256": "ff33819a7b34fa1ba80990007b6f0c7edf3a08dfe98f8c202f799d4180e81356"
+  },
+  "cloud_only-test-r1-20261120-0621.json": {
+   "original_machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "original_sha256": "8cbaa4fde4aa5440abb28c4be825b500d2c284375db4e1c442b2089635aca137",
+   "corrected_machine": {
+    "cpu": "AMD EPYC 7763 64-Core Processor x2",
+    "ram_gb": 4.1,
+    "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "corrected_sha256": "31d3de1c00bf7668e1b969736199c142a6f74b3af92ec5ebb4a0997570129ae5"
+  },
+  "router-test-r1-20261120-0621.json": {
+   "original_machine": {
+    "cpu": "Apple M3 x8 (Mac15,12)",
+    "ram_gb": 8.6,
+    "os": "macOS 27.2.1 arm64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "original_sha256": "df9a78537ab03e69afbbf66b722f0aa5d9ba89a51be7d0a2bcc7a33b67ca1366",
+   "corrected_machine": {
+    "cpu": "AMD EPYC 7763 64-Core Processor x2",
+    "ram_gb": 4.1,
+    "os": "Ubuntu 24.04.4 LTS, kernel 7.0.0-1017-azure x64",
+    "chrome": "Chrome/150.0.7871.128"
+   },
+   "corrected_sha256": "b728143850422e12bc95311406ea1991e98d0ed9940ea59f85bccc14ea74d8b1"
+  }
+ }
+}
