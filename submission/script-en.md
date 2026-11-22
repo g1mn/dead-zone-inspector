@@ -4,7 +4,7 @@ Target length: 149 s (our limit 170 s). English narration (TTS), on-screen text 
 
 Number rules: every number in on-screen text or narration comes from `bench/summary.json` and carries a `[[k: ...]]` note, or from a product file with a `[[src: ...]]` note. `len:` is the length of a list, `/1000:1:` divides by 1000 and rounds to one decimal. FB14 strips the notes before rendering. When `bench/summary.json` changes (cloud and router runs), run the number check again and update the lines; never type a number by hand. Check: `python3 -I check-text.py <repo>` (FB12 scratchpad copy, see task-FB12.json).
 
-Scene s06 uses the router numbers on all 36 test photos (`conditions.router.test.*`; 23 photos measured on 11-16 and 13 on 11-17). The renderer stops on a missing key.
+Scene s06 (v2d cut, November 22) compares the router with cloud only on the 35 new test photos measured on November 20, with the current router (`cc2.conditions.*.test.*`, read from `bench/summary-cc2.json`; `video/final/prep.py` puts that file under the `cc2` key). The other number bars stay on the earlier 36-photo set (`conditions.*`). The renderer stops on a missing key.
 
 ## Footage plan
 
@@ -25,7 +25,7 @@ No on-site recording (approvals U6 default: 0-minute alternative).
 Added on November 18 for the v2c cut, so the video says what the app is and how a photo moves before the live run. Words and steps are in `video/final/v2c/intro.json`; the facts follow the README flow figure and "How the hybrid works". No numbers of its own.
 
 - Footage: first frame of the s01 recording, dimmed, under a dark panel. The number bar, result row and "Live run" tag are the same as in s01 and carry straight into it. The panel lifts in the last 0.35 s.
-- On screen (panel): Dead-Zone Inspector · Device first, cloud with a reason. Lanes "On the device" and "In the cloud". Each step appears when its part of the narration starts: 1 Inspector adds a photo (in a basement, plant room or tunnel) · 2 Gemini Nano answers (item, OK or problem, short note; ONLY_ON_DEVICE) · 3 Self-check (same photo, second prompt) · 4 Reason to escalate? (high risk, disagreement or a weak item; no: row final, offline) · 5 Cloud check (light model; a stronger one decides when they disagree; ONLY_IN_CLOUD; no signal: waits in a queue).
+- On screen (panel): brand mark and wordmark (brand kit of November 20, `brand/`) · Offline safety checks on the device, cloud only when it has a reason. Lanes "On the device" and "In the cloud". Each step appears when its part of the narration starts: 1 Inspector adds a photo (in a basement, plant room or tunnel) · 2 Gemini Nano answers (item, OK or problem, short note; ONLY_ON_DEVICE) · 3 Self-check (same photo, second prompt) · 4 Reason to escalate? (high risk, disagreement or a weak item; no: row final, offline) · 5 Cloud check (light model; a stronger one decides when they disagree; ONLY_IN_CLOUD; no signal: waits in a queue).
 - Narration (L0, at 0.5 s): "Dead-Zone Inspector fills safety checklists where there is no signal: Gemini Nano in Chrome answers, then checks itself. If there is a reason, the router asks the cloud."
 
 ### s01_hook · 10 s · 0:00-0:10
@@ -68,10 +68,10 @@ Added on November 18 for the v2c cut, so the video says what the app is and how 
 
 ### s06_cloud · 14 s · 1:17-1:31
 
-- Footage: screen, back online. The queue drains; one row shows the light cloud model's answer, one row shows a split and the stronger model's final answer. Needs the cloud path (A3). Without it: animate the routing diagram from s10 instead and use the fallback caption.
-- Zoom: 4.0-5.2 s, 1.5x on the "Cloud" chip.
-- On screen (number bar, 0.5-13.6 s): 36 held-out photos: false alarms, device alone 38/63 (3 runs) · after the cloud check 3/21 · right item 29/36, cloud only 31/36 [[k: conditions.router.test.photos, conditions.device_only.test.false_alarm.k, conditions.device_only.test.false_alarm.n, len:conditions.device_only.reps, conditions.router.test.false_alarm.k, conditions.router.test.false_alarm.n, conditions.router.test.item_acc.k, conditions.router.test.item_acc.n, conditions.cloud_only.test.item_acc.k, conditions.cloud_only.test.item_acc.n]]
-- On screen (footnote, 0.5-13.6 s, small): Router run on 36 photos; on-device steps replayed from the recorded run, cloud steps live [[k: conditions.router.test.photos]]
+- Footage (v2d): judge mode replay of the November 20 router run on the 35 new photos (`app/public/replay/run-public-cc-2-test-20261120.json`, recorded by `video/final/capture/capture-judge.mjs` into `capture/v2d-judge`, no model call). Row `pc2-26-1`: the device flags a problem, the light cloud model says OK, the stronger one decides: problem. Row `pc2-15-1`: the stronger model returns HTTP 503, so the device's high-risk problem stays and the row shows "Person checks". The rows in between scroll past and are credited on the end card.
+- Boxes: device step 2.1-4.9 s ("device: problem"), the two cloud steps 5.1-8.1 s ("light model said OK, the stronger model decides: problem"), the failed stronger step and the "Person checks" badge 9.0-13.4 s ("stronger model did not answer: the device's problem stays").
+- On screen (number bar, 0.5-13.6 s): 35 new held-out photos, router vs cloud only: high-risk missed 1/10 vs 3/10 · right item 33/35 vs 31/35 · false alarms 3/18 vs 1/18 [[k: cc2.conditions.router.test.photos, cc2.conditions.router.test.high_risk_missed.k, cc2.conditions.router.test.high_risk_missed.n, cc2.conditions.cloud_only.test.high_risk_missed.k, cc2.conditions.cloud_only.test.high_risk_missed.n, cc2.conditions.router.test.item_acc.k, cc2.conditions.router.test.item_acc.n, cc2.conditions.cloud_only.test.item_acc.k, cc2.conditions.cloud_only.test.item_acc.n, cc2.conditions.router.test.false_alarm.k, cc2.conditions.router.test.false_alarm.n, cc2.conditions.cloud_only.test.false_alarm.k, cc2.conditions.cloud_only.test.false_alarm.n]]
+- On screen (tag, small): Judge mode replay of the Nov 20 run: device steps recorded, cloud calls made live
 - Narration (L6, at 0.5 s): "Back in signal, only the queued photos go up. A light Gemini model in the cloud reviews them, and a stronger one decides when they disagree."
 
 ### s07_text_only · 12 s · 1:31-1:43
@@ -103,7 +103,7 @@ Added on November 18 for the v2c cut, so the video says what the app is and how 
 
 ### s11_end · 9 s · 2:20-2:29
 
-- Footage: end card. App URL, repository URL, "Built with Firebase AI Logic", a credit line for every CC photo shown.
+- Footage: end card with the brand mark, wordmark and tagline, "Built with Firebase AI Logic", where the links are, a credit line for every CC photo shown (s06 rows that scroll past included) and "Logo art: AI-generated image (FLUX.1 schnell)".
 - On screen (caption, 0.5-8.6 s): Dead-Zone Inspector · [app_url] · [repo_url]
 - Narration (L11, at 0.5 s): "Dead-Zone Inspector. Built with Firebase AI Logic."
 

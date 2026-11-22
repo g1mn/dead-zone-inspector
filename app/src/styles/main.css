@@ -14,6 +14,7 @@
   --risk-low: #f5d547;
   --risk-none: #8a979e;
   --focus: #ffd166;
+  --brand-accent: #ffd166;
   color-scheme: dark;
 }
 [data-theme="light"] {
@@ -32,6 +33,7 @@
   --risk-low: #8a6d00;
   --risk-none: #66737a;
   --focus: #b35c00;
+  --brand-accent: #966000;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -54,7 +56,9 @@ h2 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .top { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--line); }
-.brand { font-weight: 700; font-size: 1.1rem; color: var(--fg); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; color: var(--fg); text-decoration: none; letter-spacing: -0.01em; }
+.brand-mark { width: 28px; height: 28px; border-radius: 6px; flex: none; }
+.brand-accent { color: var(--brand-accent); }
 .top-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .nav { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .nav a { text-decoration: none; padding: 6px 2px; }

@@ -1,6 +1,6 @@
 """FB14 렌더 준비: 숫자·결과 줄 값·내레이션 문장을 원자료에서만 채운다(손으로 적은 숫자 0).
   python3 -I prep.py <repo 폴더> <inputs 폴더>
-읽는 것: <repo>/bench/summary.json, <repo>/app/src/locales/*.json, <inputs>/capture-results.json(cards.py 가 녹화 session.json 에서 만든 것)
+읽는 것: <repo>/bench/summary.json(+ 있으면 summary-cc2.json 을 cc2 칸으로), <repo>/app/src/locales/*.json, <inputs>/capture-results.json(cards.py 가 녹화 session.json 에서 만든 것)
 쓰는 것: <inputs>/summary.json(사본), <inputs>/results.json(결과 줄 값·언어 수), tts/lines.filled.json
 멈춤(종료 2): 내레이션이 말하는 사실과 녹화 결과가 다를 때(예: 비상구가 고위험·대기열이 아님), 숫자 키가 없을 때, em dash
 """
@@ -24,8 +24,13 @@ def die(m):
     sys.exit(2)
 
 
-shutil.copyfile(os.path.join(repo, "bench/summary.json"), os.path.join(inp, "summary.json"))
-S = json.load(open(os.path.join(inp, "summary.json"), encoding="utf-8"))
+# 11-22 v2d: 새 35장 집계(bench/summary-cc2.json, 11-20 측정)가 있으면 inputs/summary.json 의 "cc2" 칸에 넣는다.
+# 숫자 키 'cc2.conditions...' 가 그 칸을 읽는다(render.py dig 그대로). 옛 키(conditions...)는 36장 집계 그대로
+S = json.load(open(os.path.join(repo, "bench/summary.json"), encoding="utf-8"))
+cc2 = os.path.join(repo, "bench/summary-cc2.json")
+if os.path.exists(cc2):
+    S["cc2"] = json.load(open(cc2, encoding="utf-8"))
+json.dump(S, open(os.path.join(inp, "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 cfg = json.load(open(os.path.join(HERE, "scenes.json"), encoding="utf-8"))
 vals = {}
 for k, p in cfg["numbers"].items():

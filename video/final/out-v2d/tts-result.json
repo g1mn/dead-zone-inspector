@@ -1,0 +1,120 @@
+{
+ "schema": "dzi-tts-result/1",
+ "made_at": "2026-11-22T13:33:35+0000",
+ "host": "devbase",
+ "machine": "aarch64",
+ "engine": "kokoro-onnx unknown, model kokoro-v1.0.onnx",
+ "speed": 0.9,
+ "lang": "en-us",
+ "model_load_s": 1.02,
+ "rows": [
+  {
+   "id": "L0",
+   "voice": "af_heart",
+   "file": "L0.wav",
+   "sr": 24000,
+   "audio_s": 11.243,
+   "synth_s": 24.01,
+   "chars": 169
+  },
+  {
+   "id": "L1",
+   "voice": "af_heart",
+   "file": "L1.wav",
+   "sr": 24000,
+   "audio_s": 11.733,
+   "synth_s": 25.09,
+   "chars": 170
+  },
+  {
+   "id": "L2",
+   "voice": "af_heart",
+   "file": "L2.wav",
+   "sr": 24000,
+   "audio_s": 10.923,
+   "synth_s": 23.21,
+   "chars": 166
+  },
+  {
+   "id": "L3",
+   "voice": "af_heart",
+   "file": "L3.wav",
+   "sr": 24000,
+   "audio_s": 16.171,
+   "synth_s": 33.19,
+   "chars": 206
+  },
+  {
+   "id": "L4",
+   "voice": "af_heart",
+   "file": "L4.wav",
+   "sr": 24000,
+   "audio_s": 16.171,
+   "synth_s": 33.61,
+   "chars": 193
+  },
+  {
+   "id": "L5",
+   "voice": "af_heart",
+   "file": "L5.wav",
+   "sr": 24000,
+   "audio_s": 20.715,
+   "synth_s": 40.9,
+   "chars": 296
+  },
+  {
+   "id": "L6",
+   "voice": "af_heart",
+   "file": "L6.wav",
+   "sr": 24000,
+   "audio_s": 9.28,
+   "synth_s": 19.81,
+   "chars": 140
+  },
+  {
+   "id": "L7",
+   "voice": "af_heart",
+   "file": "L7.wav",
+   "sr": 24000,
+   "audio_s": 10.261,
+   "synth_s": 21.69,
+   "chars": 164
+  },
+  {
+   "id": "L8",
+   "voice": "af_heart",
+   "file": "L8.wav",
+   "sr": 24000,
+   "audio_s": 10.688,
+   "synth_s": 23.49,
+   "chars": 146
+  },
+  {
+   "id": "L9",
+   "voice": "af_heart",
+   "file": "L9.wav",
+   "sr": 24000,
+   "audio_s": 5.333,
+   "synth_s": 12.01,
+   "chars": 80
+  },
+  {
+   "id": "L10",
+   "voice": "af_heart",
+   "file": "L10.wav",
+   "sr": 24000,
+   "audio_s": 10.069,
+   "synth_s": 21.19,
+   "chars": 152
+  },
+  {
+   "id": "L11",
+   "voice": "af_heart",
+   "file": "L11.wav",
+   "sr": 24000,
+   "audio_s": 3.84,
+   "synth_s": 9.0,
+   "chars": 50
+  }
+ ]
+}

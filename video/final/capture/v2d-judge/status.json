@@ -1,0 +1,34 @@
+{
+ "schema": "dzi-v2-judge-capture/1",
+ "started": "2026-11-22T12:15:36.206Z",
+ "site": "/Users/g1mn/work/firebase-2026/app/dist-raise1122",
+ "rows": [
+  "pc2-26-1",
+  "pc2-15-1"
+ ],
+ "chrome": "Chrome/158.0.8127.37",
+ "rows_on_page": 35,
+ "lang": "en en-US",
+ "images": 36,
+ "zoom": 1.3,
+ "dpr": "1.5 1280x720",
+ "scroll_first": 4890,
+ "top_first": 110,
+ "top_at_cast_start": 110,
+ "top_before_open_pc2-26-1": 110,
+ "scrolly_before_open_pc2-26-1": "4890 9039",
+ "top_before_open_pc2-15-1": 110,
+ "scrolly_before_open_pc2-15-1": "3217 9279",
+ "stop": {
+  "stopped": true,
+  "pid": 79658
+ },
+ "frames": 83,
+ "ended": "2026-11-22T12:16:03.055Z",
+ "log": [
+  "2026-11-22T12:15:49.194Z mark cast.start",
+  "2026-11-22T12:15:50.911Z mark row.pc2-26-1.open",
+  "2026-11-22T12:15:57.663Z mark row.pc2-15-1.open",
+  "2026-11-22T12:16:02.466Z mark end"
+ ]
+}

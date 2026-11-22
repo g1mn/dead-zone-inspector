@@ -1,0 +1,9 @@
+{
+ "from": "v2d-judge",
+ "content_s": 13.27,
+ "padded_to": 14.0,
+ "rows_opened_at_s": {
+  "row.pc2-26-1.open": 1.72,
+  "row.pc2-15-1.open": 8.47
+ }
+}

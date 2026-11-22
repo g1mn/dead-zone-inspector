@@ -20,7 +20,7 @@
  },
  "header": {
   "name": "Dead-Zone Inspector",
-  "tagline": "Device first, cloud with a reason"
+  "tagline": "Offline safety checks on the device, cloud only when it has a reason"
  },
  "lanes": ["On the device", "In the cloud"],
  "steps": [

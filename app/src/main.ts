@@ -38,6 +38,12 @@ function setTheme(th: 'dark' | 'light'): void {
   render();
 }
 
+/** 브랜드 워드마크(11-20 키트): 'Dead-Zone ' 은 글자색, 'Inspector' 는 강조색. 이름이 다르게 번역되면 그대로 한 덩어리로 */
+function brandName(name: string): (HTMLElement | string)[] {
+  const i = name.lastIndexOf(' ');
+  return i > 0 ? [name.slice(0, i + 1), h('span', { class: 'brand-accent' }, name.slice(i + 1))] : [name];
+}
+
 function header(): HTMLElement {
   const st = cachedStatus();
   const lang = h('select', { id: 'lang', 'aria-label': t('settings.language') }, ...LOCALES.map((l) => h('option', { value: l, selected: document.documentElement.lang === l }, LOCALE_NAMES[l])));
@@ -45,7 +51,9 @@ function header(): HTMLElement {
   const theme = h('button', { type: 'button', id: 'theme-toggle', onclick: () => setTheme(settings.theme === 'dark' ? 'light' : 'dark') }, settings.theme === 'dark' ? t('settings.themeLight') : t('settings.themeDark'));
   const online = navigator.onLine;
   return h('header', { class: 'top' },
-    h('a', { class: 'brand', href: '#/' }, t('app.name')),
+    h('a', { class: 'brand', href: '#/' },
+      h('img', { class: 'brand-mark', src: '/icons/icon-192.png', alt: '', width: '28', height: '28' }),
+      ...brandName(t('app.name'))),
     h('div', { class: 'top-tools' },
       h('span', { class: `chip ${online ? 'ok' : 'warn'}`, id: 'net' }, online ? t('net.online') : t('net.offline')),
       h('span', { class: 'chip', id: 'device-chip' }, `${t('chip.device')}: ${st ? t(`device.${st.device}`) : '-'}`),

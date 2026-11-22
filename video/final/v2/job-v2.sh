@@ -5,6 +5,8 @@
 # 11-17: 결과 폴더에 final-v2.mp4 가 이미 있으면 멈춘다(승인 해시에 묶인 판을 덮지 않는다). 다시 렌더는 새 결과 폴더로.
 # 11-18 v2c: RENDER_SCRIPT=final/v2c/render-v2c.sh 로 맨 앞 서비스 소개(s00_intro)를 넣은 판을 같은 방식으로 만든다(결과 폴더 video/final/out-v2c).
 #   그 판은 렌더에 쓴 scenes.json·내레이션 줄(lines.filled.json)·소개 단계 시각(intro-timing.json)도 결과 폴더에 남긴다.
+# 11-22 v2d: RENDER_SCRIPT=final/v2d/render-v2d.sh, 결과 폴더 video/final/out-v2d. 새 35장 집계(bench/summary-cc2.json),
+#   그 사진 출처표(field/public-cc-2/manifest.json), 브랜드 키트(brand/)도 작업 폴더 repo/ 에 넣는다(있을 때만).
 set -euo pipefail
 R=$(cd "$(dirname "$0")/../../.." && pwd)
 J=${1:?작업 폴더}; A=${2:?aidd-log 경로}
@@ -14,6 +16,9 @@ O=${3:-video/final/out-v2}; case "$O" in /*) ;; *) O="$R/$O" ;; esac
 mkdir -p "$J/final" "$J/repo/bench" "$J/repo/app/src/router" "$J/repo/app/src/inference" "$J/repo/field/public-cc/images"
 rsync -a --exclude out/ --exclude 'out-v2*/' --exclude build/ --exclude review/ --exclude '__pycache__/' --exclude 'tts/*.wav' "$R/video/final/" "$J/final/"
 cp "$R/bench/summary.json" "$J/repo/bench/"
+[ -f "$R/bench/summary-cc2.json" ] && cp "$R/bench/summary-cc2.json" "$J/repo/bench/"
+[ -f "$R/field/public-cc-2/manifest.json" ] && { mkdir -p "$J/repo/field/public-cc-2"; cp "$R/field/public-cc-2/manifest.json" "$J/repo/field/public-cc-2/"; }
+[ -d "$R/brand" ] && { mkdir -p "$J/repo/brand"; cp "$R/brand/mark-512.png" "$R/brand/wordmark-dark.svg" "$R/brand/tagline.txt" "$J/repo/brand/"; }
 cp -r "$R/app/src/locales" "$J/repo/app/src/"
 cp "$R/app/src/router/self_check.ts" "$J/repo/app/src/router/"
 cp "$R/app/src/inference/firebase-hybrid.ts" "$J/repo/app/src/inference/"

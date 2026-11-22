@@ -1,0 +1,60 @@
+{
+ "name": "Dead-Zone Inspector",
+ "roles": {
+  "bg": "배경",
+  "surface": "카드·패널",
+  "text": "본문 글자",
+  "accent": "강조 1(글자로 써도 됨)",
+  "accent2": "강조 2(글자로 써도 됨)",
+  "muted": "보조 글자(작은 라벨)"
+ },
+ "dark": {
+  "bg": "#0f1417",
+  "surface": "#182026",
+  "text": "#e8eef1",
+  "accent": "#ffd166",
+  "accent2": "#4fc3f7"
+ },
+ "light": {
+  "bg": "#ffffff",
+  "surface": "#f6f8f9",
+  "text": "#0f1417",
+  "accent": "#966000",
+  "accent2": "#0b6fa8"
+ },
+ "muted": {
+  "dark": "#9aa8b0",
+  "light": "#4d5a62"
+ },
+ "fill_only": {},
+ "contrast_wcag": {
+  "dark": {
+   "text_on_bg": 15.83,
+   "text_on_surface": 14.08,
+   "accent_on_bg": 12.86,
+   "accent_on_surface": 11.44,
+   "accent2_on_bg": 9.25,
+   "accent2_on_surface": 8.23
+  },
+  "light": {
+   "text_on_bg": 18.54,
+   "text_on_surface": 17.4,
+   "accent_on_bg": 5.29,
+   "accent_on_surface": 4.97,
+   "accent2_on_bg": 5.45,
+   "accent2_on_surface": 5.12
+  },
+  "muted": {
+   "dark": {
+    "on_bg": 7.59,
+    "on_surface": 6.75
+   },
+   "light": {
+    "on_bg": 7.11,
+    "on_surface": 6.67
+   }
+  }
+ },
+ "rule": "제품 앱 theme-color #0f1417과 앱의 호박색 #ffd166 계열을 따름. 하늘색 #4fc3f7은 '클라우드' 지점용으로 키트에서 새로 더함. 11-20: 라이트 accent #a86b00 은 흰 바탕 4.40·surface 4.13 으로 4.5 미달이라 같은 호박 계열 #966000(5.29·4.97)으로 내림",
+ "font": "Pretendard Variable 1.3.9 (SIL OFL 1.1), 워드마크·카드 글자는 윤곽선(path)으로 바꿔 글꼴 없이 보인다"
+}

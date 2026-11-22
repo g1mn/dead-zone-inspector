@@ -144,6 +144,24 @@ def step_html(st, on):
     return body
 
 
+def brand_dir():
+    """브랜드 키트(11-20, mark-1b) 폴더: 서버 작업 폴더는 final/../repo/brand, 저장소에서 바로 돌리면 video/final/../../brand"""
+    for d in (os.path.join(HERE, "..", "repo", "brand"), os.path.join(HERE, "..", "..", "brand")):
+        if os.path.exists(os.path.join(d, "wordmark-dark.svg")):
+            return os.path.abspath(d)
+    return None
+
+
+def brand_head(hd):
+    """11-22 v2d: 제목 줄을 브랜드 마크 + 워드마크(글자 윤곽선 SVG)로. 키트가 없으면 예전 글자 제목"""
+    bd = brand_dir()
+    if not bd:
+        return f"<div class='nm' style='left:{X0}px;top:226px'><i></i>{html.escape(hd['name'])}</div>"
+    mk, wm = "file://" + os.path.join(bd, "mark-512.png"), "file://" + os.path.join(bd, "wordmark-dark.svg")
+    return (f"<img alt='' src='{mk}' style='position:absolute;left:{X0 - 6}px;top:212px;width:66px;height:66px'>"
+            f"<img alt='{html.escape(hd['name'])}' src='{wm}' style='position:absolute;left:{X0 + 70}px;top:218px;height:54px'>")
+
+
 def base_html():
     E = html.escape
     x, y, w, h = PANEL
@@ -151,7 +169,7 @@ def base_html():
     lx2 = box_x(LANE_SPLIT + 1)
     split_x = box_x(LANE_SPLIT + 1) - GAP // 2 - 1
     return (f"<div class='panel' style='left:{x}px;top:{y}px;width:{w}px;height:{h}px'></div>"
-            f"<div class='nm' style='left:{X0}px;top:226px'><i></i>{E(hd['name'])}</div>"
+            + brand_head(hd) +
             f"<div class='tg' style='left:{X0}px;top:294px'>{E(hd['tagline'])}</div>"
             f"<div class='lane' style='left:{X0}px;top:350px'>{E(CFG['lanes'][0])}</div>"
             f"<div class='lane' style='left:{lx2}px;top:350px'>{E(CFG['lanes'][1])}</div>"
@@ -165,6 +183,8 @@ def shot(chrome, name, body, outdir):
         die(f"em dash: {name}")
     open(hp, "w", encoding="utf-8").write(doc)
     png = os.path.join(outdir, f"{name}.png")
+    if os.path.exists(png):
+        os.remove(png)  # 11-22: 옛 그림이 남아 '찍힘'으로 보이지 않게
     r = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                         "--default-background-color=00000000", f"--window-size={W},{H}", f"--screenshot={png}", "file://" + hp],
                        capture_output=True, text=True, timeout=120)

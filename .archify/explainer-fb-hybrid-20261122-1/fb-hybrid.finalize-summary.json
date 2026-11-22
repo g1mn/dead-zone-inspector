@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/candidate.archify.md",
+    "sha256": "23c3567efa5dff33e654a885fcec76def62a162902098b3d39bf0591e4e64171",
+    "bytes": 3429
+  },
+  "artifact": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+    "sha256": "bda03dd7bc8da086039eddd1f06ea7ba64090c34835c8ee3957a35b04bf059e9",
+    "bytes": 518863
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.finalize.json",
+    "summaryReceipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T22:17:26.429Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 617,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

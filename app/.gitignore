@@ -6,3 +6,5 @@ public/replay/photos/
 dist-device-bench/
 # 측정 빌드 사본(App Check 디버그 토큰 포함, 배포·커밋 안 함). 11-20 fb12 측정
 dist-bench-*/
+# 배포 후보 빌드 사본(Hosting 에 올릴 판, 승인 해시는 aidd-log 기록). 11-22: dist-raise1122
+dist-raise*/

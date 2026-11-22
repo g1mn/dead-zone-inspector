@@ -11,11 +11,20 @@ import subprocess
 import sys
 
 repo, cap, out, chrome = sys.argv[1:5]
+# 11-22: 서버 렌더는 out 을 상대 경로 'inputs' 로 넘긴다. 그러면 Chrome 에 file://inputs/... 와 --screenshot=inputs/... 가 넘어가
+# 카드가 새로 찍히지 않고, 미리 있던 11-12 PNG 가 그대로 쓰였다(v2·v2b·v2c·첫 v2d 렌더). 절대 경로로 바꾸고 찍기 전에 옛 PNG 를 지운다
+repo, cap, out = os.path.abspath(repo), os.path.abspath(cap), os.path.abspath(out)
 os.makedirs(os.path.join(out, "cards-html"), exist_ok=True)
 S = json.load(open(os.path.join(repo, "bench/summary.json"), encoding="utf-8"))
 EN = json.load(open(os.path.join(repo, "app/src/locales/en.json"), encoding="utf-8"))
 man = json.load(open(os.path.join(repo, "field/public-cc/manifest.json"), encoding="utf-8"))
 MAN = {r["id"]: r for r in (man.get("rows", man) if isinstance(man, dict) else man)}
+# 11-22 v2d: 새 35장 묶음(public-cc-2) 사진이 s06 심사용 재생 녹화에 나온다. 출처표가 있으면 같은 표로 합친다
+_m2 = os.path.join(repo, "field/public-cc-2/manifest.json")
+if os.path.exists(_m2):
+    MAN.update({r["id"]: r for r in json.load(open(_m2, encoding="utf-8"))["rows"]})
+HERE = os.path.dirname(os.path.abspath(__file__))
+BRAND = next((d for d in (os.path.join(repo, "brand"), os.path.join(HERE, "..", "..", "brand")) if os.path.exists(os.path.join(d, "wordmark-dark.svg"))), None)
 EM = chr(0x2014)  # em dash 검사용(파일에 글자를 직접 두지 않음)
 
 
@@ -57,6 +66,8 @@ def page(name, body, css="", w=1920, h=1080):
         raise SystemExit(f"em dash: {name}")
     open(p, "w", encoding="utf-8").write(doc)
     png = os.path.join(out, f"{name}.png")
+    if os.path.exists(png):
+        os.remove(png)
     r = subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--force-device-scale-factor=1",
                         f"--window-size={w},{h}", f"--screenshot={png}", "file://" + p],
                        capture_output=True, text=True, timeout=120)
@@ -194,20 +205,43 @@ hk = res.get("q-exit-6") or {}
 
 # 5) 사진 출처(영상에 나온 사진 전부)
 shown = ["q-exit-6", "q2-crack-5", "q2-leak-2", "drain-5", "q-passage-1", "q-garage-4", "q-garage-5", "q2-leak-5", "q-door-4"]
+# s06 녹화(capture/v2d-judge)에서 화면에 한 번이라도 보인 줄(지나간 줄 포함, capture-judge.mjs 의 end.seen)
+_jm = os.path.join(HERE, "capture/v2d-judge/marks.json")
+if os.path.exists(_jm):
+    _seen = next((m.get("seen") for m in json.load(open(_jm, encoding="utf-8")) if m["name"] == "end"), None) or []
+    shown += sorted(x for x in _seen if x not in shown)
 cred = [{"id": i, "title": MAN[i]["title"], "author": MAN[i]["author"], "license": MAN[i]["license_raw"], "source": MAN[i]["source_url"]} for i in shown]
 json.dump(cred, open(os.path.join(out, "credits.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 cl = "".join(f"<div>{E(c['title'])} by {E(c['author'])}, {E(c['license'])}, Wikimedia Commons</div>" for c in cred)
+# 11-22 v2d: 끝 카드에 브랜드 키트(11-20, mark-1b: 마크 + 글자 윤곽선 워드마크 + 태그라인 + 호박색 띠). 사진 출처가 늘어 두 단으로
+if BRAND:
+    tag = open(os.path.join(BRAND, "tagline.txt"), encoding="utf-8").read().strip()
+    head = (f"<img class='mk' alt='' src='file://{os.path.join(BRAND, 'mark-512.png')}'>"
+            f"<img class='wm' alt='Dead-Zone Inspector' src='file://{os.path.join(BRAND, 'wordmark-dark.svg')}'>"
+            f"<div class='tg'>{E(tag)}</div>")
+else:
+    head = "<div class='h'>Dead-Zone Inspector</div>"
 page("end", f"""
-<div class='h'>Dead-Zone Inspector</div>
+{head}
 <div class='s'>Built with Firebase AI Logic: Gemini Nano on the device, Gemini in the cloud</div>
 <div class='l'>Live app and source code: links in the description</div>
-<div class='cr'><b>Photos (adapted: resized, cropped, overlays)</b>{cl}</div>
+<div class='cr'><b>Photos (adapted: resized, cropped, overlays)</b><div class='cols'>{cl}</div></div>
+<div class='ai'>Logo art: AI-generated image (FLUX.1 schnell)</div>
+<div class='bar'></div>
 """, """
-.h{position:absolute;left:120px;top:150px;font-size:96px;font-weight:700}
-.s{position:absolute;left:120px;top:290px;font-size:40px;color:var(--mut)}
-.l{position:absolute;left:120px;top:380px;font-size:40px;color:var(--acc);font-weight:700}
-.cr{position:absolute;left:120px;top:560px;width:1680px;font-size:21px;line-height:1.5;color:var(--mut)}
-.cr b{display:block;font-size:24px;color:var(--fg);margin-bottom:6px}
+body{background:#0f1417}
+.h{position:absolute;left:120px;top:110px;font-size:96px;font-weight:700}
+.mk{position:absolute;left:104px;top:84px;width:150px;height:150px}
+.wm{position:absolute;left:276px;top:104px;height:112px}
+.tg{position:absolute;left:120px;top:250px;font-size:38px;color:#e8eef1}
+.s{position:absolute;left:120px;top:322px;font-size:32px;color:var(--mut)}
+.l{position:absolute;left:120px;top:376px;font-size:34px;color:#ffd166;font-weight:700}
+.cr{position:absolute;left:120px;top:470px;width:1680px;font-size:18px;line-height:1.45;color:var(--mut)}
+.cr b{display:block;font-size:22px;color:var(--fg);margin-bottom:8px}
+.cols{column-count:2;column-gap:56px}
+.cols div{break-inside:avoid}
+.ai{position:absolute;right:48px;bottom:34px;font-size:22px;color:var(--mut)}
+.bar{position:absolute;left:0;bottom:0;width:1920px;height:14px;background:#ffd166}
 """)
 
 # 6) 미리보기 3:2(1500x1000): 왼쪽 실제 사진, 오른쪽 녹화에서 나온 실제 결과

@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-11-22T12:19:25.230Z",
+  "specification": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/candidate.archify.md",
+    "sha256": "23c3567efa5dff33e654a885fcec76def62a162902098b3d39bf0591e4e64171",
+    "bytes": 3429
+  },
+  "artifact": {
+    "path": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+    "sha256": "bda03dd7bc8da086039eddd1f06ea7ba64090c34835c8ee3957a35b04bf059e9",
+    "bytes": 518863
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "/Users/g1mn/.nvm/versions/node/v24.15.0/bin/node",
+        "/Users/g1mn/.claude/skills/archify/bin/archify.mjs",
+        "deliver",
+        "explainer",
+        "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/candidate.archify.md",
+        "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "23c3567efa5dff33e654a885fcec76def62a162902098b3d39bf0591e4e64171",
+          "bytes": 3429
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 364,
+      "command": [
+        "/Users/g1mn/.nvm/versions/node/v24.15.0/bin/node",
+        "/Users/g1mn/.claude/skills/archify/bin/archify.mjs",
+        "deliver",
+        "explainer",
+        "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/candidate.archify.md",
+        "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "5bf298f7-e88a-4212-8f5e-c3aad4161e9e",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/candidate.archify.md",
+        "output": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+        "explainer": {
+          "preparedSha256": "e7d501df52e9ddface6d17c453689ca124ac4a986e19d9fe43dbad2675fd711b",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "hybrid-flow",
+              "inline": true,
+              "sha256": "9fb1fa51d2ef24cc7142ccab290cdbfd817ec8dab9b9103bef3d44ea049aa809",
+              "bytes": 1418
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "23c3567efa5dff33e654a885fcec76def62a162902098b3d39bf0591e4e64171",
+          "bytes": 3429
+        },
+        "artifact": {
+          "sha256": "bda03dd7bc8da086039eddd1f06ea7ba64090c34835c8ee3957a35b04bf059e9",
+          "bytes": 518863
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 170,
+      "command": [
+        "/Users/g1mn/.nvm/versions/node/v24.15.0/bin/node",
+        "/Users/g1mn/.claude/skills/archify/bin/archify.mjs",
+        "check",
+        "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "bda03dd7bc8da086039eddd1f06ea7ba64090c34835c8ee3957a35b04bf059e9",
+          "bytes": 518863
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "41 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "1 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "hybrid-flow: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "hybrid-flow",
+              "receipt": {
+                "ok": true,
+                "file": "/var/folders/vy/jncdppd17_x35bt7r8fmjrk80000gp/T/archify-explainer-check-8mHpzV/child.html",
+                "artifact": {
+                  "sha256": "65df184a8cc3f4ad764db57d81ea4c315cb2895f6c5017ad428d6e9450298707",
+                  "bytes": 813378
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": 59,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 6.068515497553018,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 19,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "edge",
+                      "id": "light-to-strong-1",
+                      "from": "light",
+                      "to": "strong"
+                    },
+                    "minimumSourceTextPx": 8,
+                    "minimumProjectedTextPx": 6.068515497553018,
+                    "semanticTextCount": 10
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "5bf298f7-e88a-4212-8f5e-c3aad4161e9e"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.finalize.json",
+    "summaryReceipt": "/Users/g1mn/work/firebase-2026/.archify/explainer-fb-hybrid-20261122-1/fb-hybrid.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-11-22T12:19:25.848Z",
+  "durationMs": 617,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.2.0",
+    "availableVersion": "3.2.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-11-19T22:17:26.429Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

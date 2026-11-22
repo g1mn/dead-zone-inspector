@@ -21,3 +21,7 @@ capture/v2-judge/frames/
 out-v2c/*.mp4
 out-v2c/*.png
 inputs/intro/
+# 11-22 v2d(s06 새 35장 심사용 재생, 브랜드 제목 줄·끝 카드): 같은 규칙
+out-v2d/*.mp4
+out-v2d/*.png
+capture/v2d-judge/frames/

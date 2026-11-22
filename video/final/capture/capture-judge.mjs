@@ -58,6 +58,8 @@ try {
   }
   const scrollTo = (id, smooth) => evaluate(cdp, t, `(() => { const e = document.querySelector('[data-photo="${id}"]'); const y = e.getBoundingClientRect().top + scrollY - ${TOP}; scrollTo({ top: y, behavior: '${smooth ? 'smooth' : 'instant'}' }); return Math.round(y); })()`);
   const topOf = (id) => evaluate(cdp, t, `Math.round(document.querySelector('[data-photo="${id}"]').getBoundingClientRect().top)`);
+  // 11-22: 화면에 조금이라도 보이는 줄(사진 출처를 끝 카드에 빠짐없이 적으려고)
+  const visible = () => evaluate(cdp, t, `[...document.querySelectorAll('[data-photo]')].filter((e) => { const b = e.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight; }).map((e) => e.dataset.photo)`);
   cdp.on((m) => {
     if (m.method !== 'Page.screencastFrame' || m.sessionId !== sid) return;
     const name = `f${String(frames.length + 1).padStart(5, '0')}.jpg`;
@@ -69,31 +71,46 @@ try {
   await sleep(2500);
   // 11-17 시험: headless 는 screencast 전에는 화면을 안 그려, 녹화가 시작되면 위쪽 알림이 사라지며 66px 밀렸다.
   // 그래서 녹화를 먼저 켜고(이 구간은 cast.start 앞이라 영상에 안 쓴다) 위치가 두 번 연속 맞을 때까지 맞춘다
-  let stable = 0;
-  for (let k = 0; k < 20 && stable < 2; k++) {
-    status.scroll_first = await scrollTo(ROWS[0], false);
-    await sleep(1200);
-    status.top_first = await topOf(ROWS[0]);
-    stable = Math.abs(status.top_first - TOP) <= 20 ? stable + 1 : 0;
-  }
-  if (!(Math.abs(status.top_first - TOP) <= 20)) throw new Error(`첫 줄 위치가 맞지 않음: top ${status.top_first}`);
-
+  // 11-22 v2d: 위 알림이 늦게 사라져 첫 줄이 116px 올라간 채로 녹화가 시작됐다. 맞춘 뒤 잠깐 두고 한 번 더 맞춘다(두 번째도 두 번 연속 맞아야 함)
+  const settle = async () => {
+    let stable = 0;
+    for (let k = 0; k < 20 && stable < 2; k++) {
+      status.scroll_first = await scrollTo(ROWS[0], false);
+      await sleep(1200);
+      status.top_first = await topOf(ROWS[0]);
+      stable = Math.abs(status.top_first - TOP) <= 20 ? stable + 1 : 0;
+    }
+    if (!(Math.abs(status.top_first - TOP) <= 20)) throw new Error(`첫 줄 위치가 맞지 않음: top ${status.top_first}`);
+  };
+  await settle();
+  await sleep(2500);
+  await settle();
   await sleep(1200);
-  mark('cast.start');
+  status.top_at_cast_start = await topOf(ROWS[0]);
+  if (!(Math.abs(status.top_at_cast_start - TOP) <= 20)) throw new Error(`녹화 시작 때 첫 줄 위치가 맞지 않음: top ${status.top_at_cast_start}`);
+  const seen = new Set(await visible());
+  mark('cast.start', { visible: [...seen] });
   await sleep(1300);
   for (let i = 0; i < ROWS.length; i++) {
     const id = ROWS[i];
-    if (i) { await scrollTo(id, true); await sleep(1100); }
+    if (i) {
+      await scrollTo(id, true);
+      // 부드럽게 내리는 동안 지나간 줄도 영상에 잠깐 보인다. 끝 카드 사진 출처에 넣으려고 0.1초마다 모은다
+      for (let k = 0; k < 11; k++) { for (const v of await visible()) seen.add(v); await sleep(100); }
+    }
     status[`top_before_open_${id}`] = await topOf(id);
     status[`scrolly_before_open_${id}`] = await evaluate(cdp, t, 'Math.round(scrollY) + " " + document.documentElement.scrollHeight');
     await evaluate(cdp, t, `(() => { document.querySelector('[data-photo="${id}"] details').open = true; return true; })()`);
     await sleep(400);
     const rects = await evaluate(cdp, t, `[...document.querySelectorAll('[data-photo="${id}"] .steps > li')].map((e) => { const b = e.getBoundingClientRect(); return [b.left / innerWidth, b.top / innerHeight, b.width / innerWidth, b.height / innerHeight].map((v) => Math.round(v * 1000) / 1000); })`);
-    mark(`row.${id}.open`, { steps: rects.length, top: await topOf(id), step_rects: rects });
+    const hc = await evaluate(cdp, t, `(() => { const e = document.querySelector('[data-photo="${id}"] .badge.human-check'); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left / innerWidth, b.top / innerHeight, b.width / innerWidth, b.height / innerHeight].map((v) => Math.round(v * 1000) / 1000); })()`);
+    const rowRect = await evaluate(cdp, t, `(() => { const b = document.querySelector('[data-photo="${id}"] .row-main').getBoundingClientRect(); return [b.left / innerWidth, b.top / innerHeight, b.width / innerWidth, b.height / innerHeight].map((v) => Math.round(v * 1000) / 1000); })()`);
+    mark(`row.${id}.open`, { steps: rects.length, top: await topOf(id), step_rects: rects, human_check_rect: hc, row_main_rect: rowRect, visible: await visible() });
     // 화면이 바뀌지 않으면 screencast 프레임이 안 온다. 펼친 뒤 잠깐 다시 그리게 한다
     await sleep(i === ROWS.length - 1 ? 4800 : 5200);
   }
-  mark('end');
+  for (const v of await visible()) seen.add(v);
+  mark('end', { visible: await visible(), seen: [...seen] });
   await cdp.send('Page.stopScreencast', {}, sid).catch(() => {});
   await sleep(300);
 } catch (e) {

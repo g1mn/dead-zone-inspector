@@ -68,7 +68,7 @@ def validate(doc, where):
         errs.append("%s: sample is not a boolean" % where)
     if doc["condition"] not in CONDITIONS:
         errs.append("%s: unknown condition %r" % (where, doc["condition"]))
-    if doc["dataset"] not in ("field", "public-cc"):
+    if doc["dataset"] not in ("field", "public-cc", "public-cc-2"):
         errs.append("%s: unknown dataset %r" % (where, doc["dataset"]))
     for k in ("machine", "models"):
         if not isinstance(doc[k], dict):
@@ -160,7 +160,8 @@ def wilson(k, n):
     den = 1 + Z * Z / n
     mid = (p + Z * Z / (2 * n)) / den
     half = Z * math.sqrt(p * (1 - p) / n + Z * Z / (4 * n * n)) / den
-    return [round(max(0.0, mid - half), 4), round(min(1.0, mid + half), 4)]
+    # 11-22: 4자리에서 6자리로. 4자리로 한 번 반올림한 뒤 표에서 %.1f 로 또 반올림하면 74.046% 가 74.1% 로 보였다(이중 반올림)
+    return [round(max(0.0, mid - half), 6), round(min(1.0, mid + half), 6)]
 
 
 def ratio(k, n, ci=False):
@@ -384,7 +385,7 @@ def cpu_text(cpu):
     return "%s vCPU (CPU model not reported)" % m.group(1) if m else cpu
 
 
-def render_md(s):
+def render_md(s, listed_in="summary.json"):
     head =["Condition", "Set", "Photos", "Item accuracy", "95% CI", "Status accuracy", "High-risk missed",
             "Problem called OK", "False alarm", "Cloud calls", "Image bytes out", "Median latency (ms)",
             "Offline complete"]
@@ -419,15 +420,17 @@ def render_md(s):
                        p["condition"], frac(p["stay_on_device"]), frac(p["stay_on_device_item_right"]),
                        p["stay_on_device_true_high_risk_problem"],
                        ", ".join("%s %d" % (k, v) for k, v in sorted(p["escalate_reasons"].items())) or "none"))
-    seen = []
+    # 11-22: 같은 기계·모델 줄은 하나로 합치고, 그 줄을 쓴 조건을 모두 붙인다(전에는 첫 조건 이름만 붙었다)
+    seen = {}
     for f in s["inputs"]:
         key = (json.dumps(f["machine"], sort_keys=True), json.dumps(f["models"], sort_keys=True))
-        if key in seen:
-            continue
-        seen.append(key)
+        conds = seen.setdefault(key, [f, []])[1]
+        if f["condition"] not in conds:
+            conds.append(f["condition"])
+    for f, conds in seen.values():
         mc, md = f["machine"], f["models"]
         out.append("Machine (%s): %s, %s GB RAM, %s, %s. Models: on-device %s, cloud %s / %s." % (
-            f["condition"], cpu_text(mc.get("cpu")), mc.get("ram_gb"), mc.get("os"), mc.get("chrome"),
+            ", ".join(conds), cpu_text(mc.get("cpu")), mc.get("ram_gb"), mc.get("os"), mc.get("chrome"),
             md.get("device"), md.get("cloud_light"), md.get("cloud_strong")))
     for cond, c in s["conditions"].items():
         sp = c.get("same_photos")
@@ -443,17 +446,19 @@ def render_md(s):
                              frac(b["false_alarm"]), b["cloud_calls"]["sum"], b["image_bytes_out"]["sum"]))
         out.append("Partial: %s covers %d of %d test photos (%d not run yet). On the same %d photos: %s." % (
             cond, sp["photos"], sp["photos"] + miss["count"], miss["count"], sp["photos"], "; ".join(parts)))
-    out.append("All numbers are computed from the input files listed in summary.json.")
+    out.append("All numbers are computed from the input files listed in %s." % listed_in)
     return "\n".join(out) + "\n"
 
 
-def put_readme(path, block):
+def put_readme(path, block, mark="bench"):
+    """README 의 <!-- MARK:start --> ... <!-- MARK:end --> 사이를 바꾼다. 11-22: 표가 둘(새 35장 bench-cc2, 옛 36장 bench)이라 이름을 받는다."""
+    start, end = "<!-- %s:start -->" % mark, "<!-- %s:end -->" % mark
     with open(path, "r", encoding="utf-8") as f:
         text = f.read()
-    a, b = text.find(MARK_START), text.find(MARK_END)
+    a, b = text.find(start), text.find(end)
     if a < 0 or b < a:
-        raise BadInput("%s: markers %s ... %s not found" % (path, MARK_START, MARK_END))
-    new = text[:a + len(MARK_START)] + "\n" + block + text[b:]
+        raise BadInput("%s: markers %s ... %s not found" % (path, start, end))
+    new = text[:a + len(start)] + "\n" + block + text[b:]
     if new != text:
         with open(path, "w", encoding="utf-8") as f:
             f.write(new)
@@ -474,6 +479,7 @@ def main(argv):
     ap.add_argument("--split")
     ap.add_argument("--preview", action="append", default=[])
     ap.add_argument("--readme")
+    ap.add_argument("--readme-mark", default="bench", help="README block name: <!-- NAME:start --> ... <!-- NAME:end -->")
     ap.add_argument("--allow-sample", action="store_true")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--selftest", action="store_true")
@@ -492,12 +498,12 @@ def main(argv):
         if not a.out:
             raise BadInput("--out is required")
         s = aggregate(a.files, a.split, a.allow_sample, a.preview)
-        md = render_md(s)
+        md = render_md(s, os.path.basename(a.out))
         write(a.out, json.dumps(s, indent=1, ensure_ascii=False) + "\n")
         if a.md:
             write(a.md, md)
         if a.readme:
-            put_readme(a.readme, md)
+            put_readme(a.readme, md, a.readme_mark)
         print("wrote %s (%s)" % (a.out, ", ".join("%s %d runs" % (k, len(v["reps"])) for k, v in s["conditions"].items())))
         return 0
     except BadInput as e:
@@ -596,7 +602,7 @@ def selftest():
         eq("dev per_item crack", d["test"]["per_item"]["crack"], {"n": 1, "item_k": 1, "status_k": 1})
         # Wilson 3/5 by hand: p=0.6, z^2=3.841459; den=1+z^2/5=1.768292; mid=(0.6+0.384146)/den=0.556552;
         # half=1.959964*sqrt(0.048+0.038415)/den=0.325827 -> [0.2307, 0.8824]
-        eq("wilson 3/5", d["test"]["item_acc"]["ci95"], [0.2307, 0.8824])
+        eq("wilson 3/5", d["test"]["item_acc"]["ci95"], [0.230724, 0.882379])
         eq("cloud item", c["test"]["item_acc"]["k"], 4)
         eq("cloud calls", (c["test"]["cloud_calls"]["sum"], c["test"]["cloud_calls"]["photos_with_call"]), (5, 4))
         eq("cloud img", (c["test"]["image_bytes_out"]["sum"], c["test"]["image_bytes_out"]["median_per_photo"]), (1000, 250.0))

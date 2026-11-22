@@ -1,0 +1,72 @@
+{
+ "schema": "dzi-tts-lines/1",
+ "note": "v2c: L0(서비스 소개, v2c/intro.json) + FB14 내레이션 11줄. 문장은 submission/script-en.md(FB12) 그대로, 숫자만 {키} 로 두고 prep.py 가 bench/summary.json·녹화 결과에서 채운다(tts/lines.filled.json). 바꾼 곳: L4 'once in 45' -> '{pok_k} of {pok_n} cases', L5 'all 5 were right' -> '{stay_right_k} of {stay_right_n} were right'(숫자를 키에서 받으려고)",
+ "engine": "kokoro-82m v1.0 (kokoro-onnx 0.6.1)",
+ "voice": "af_heart",
+ "alt_voice": "",
+ "speed": 0.9,
+ "lang": "en-us",
+ "lines": [
+  {
+   "id": "L0",
+   "scene": "s00_intro",
+   "text": "Dead-Zone Inspector fills safety checklists where there is no signal: Gemini Nano in Chrome answers, then checks itself. If there is a reason, the router asks the cloud."
+  },
+  {
+   "id": "L1",
+   "scene": "s01_hook",
+   "text": "Basement garages have no signal. With the network off, the model inside Chrome still flags this exit sign. It is high risk, so it also waits in a queue for a cloud check."
+  },
+  {
+   "id": "L2",
+   "scene": "s02_problem",
+   "text": "Facility teams walk garages and plant rooms on a schedule. Their AI tools stop at the stairs, so the photos come back to the office and the report gets written twice."
+  },
+  {
+   "id": "L3",
+   "scene": "s03_device",
+   "text": "Each photo goes to Gemini Nano through Firebase AI Logic, on-device only. It returns a checklist item, OK or problem, and a short note. What a photo cannot prove, like how wide a crack is, goes to a person."
+  },
+  {
+   "id": "L4",
+   "scene": "s04_device_numbers",
+   "text": "We tested the device alone on photos it had never seen, 3 runs each. It called a real problem OK in 1 of 45 cases. But it flagged 38 of 63 fine photos. On its own, it is too jumpy for a report."
+  },
+  {
+   "id": "L5",
+   "scene": "s05_router",
+   "text": "So the router asks the device twice. It sends a photo up when the answers differ, the item is high risk, or the device was weak on that item in calibration. Replaying the held-out photos, 5 of 36 stayed on the device, and 5 of 5 were right. No real high-risk problem stayed without a cloud check."
+  },
+  {
+   "id": "L6",
+   "scene": "s06_cloud",
+   "text": "Back in signal, only the queued photos go up. A light Gemini model in the cloud reviews them, and a stronger one decides when they disagree."
+  },
+  {
+   "id": "L7",
+   "scene": "s07_text_only",
+   "text": "If a person or a number plate may be in the frame, the photo stays on the device and only its text description goes up. We have not measured how well it spots them."
+  },
+  {
+   "id": "L8",
+   "scene": "s08_offline",
+   "text": "On-device checks need no network. All 108 in the test finished without a single network call. Escalations wait in the queue until there is signal."
+  },
+  {
+   "id": "L9",
+   "scene": "s09_report",
+   "text": "One printable report for the building manager, in any of 10 interface languages."
+  },
+  {
+   "id": "L10",
+   "scene": "s10_why_hybrid",
+   "text": "Why hybrid? The device answers where there is no signal and keeps the photos local. The cloud checks only the photos the device should not settle alone."
+  },
+  {
+   "id": "L11",
+   "scene": "s11_end",
+   "text": "Dead-Zone Inspector. Built with Firebase AI Logic."
+  }
+ ],
+ "filled_from": "bench/summary.json + inputs/results.json (prep.py)"
+}
