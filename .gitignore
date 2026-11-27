@@ -28,3 +28,7 @@ spike/l0/cloud/kaggle/out-*/
 bench/results/*/replay/photos/
 # 바꾸기 전 판 사본(추적 안 함)
 .prev-*/
+
+# 공개 저장소: 배포용 Firebase 웹 설정은 firebase-config.example.json 만 추적(11-28 A6)
+app/firebase-config.json
+app/appcheck-config.json
